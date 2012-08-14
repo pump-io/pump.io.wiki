@@ -1,4 +1,4 @@
 This is documentation for the ActivityPump social server.
 
-* [Installation][Installation]
-* [API][API]
+* [Installation](https://github.com/evanp/activitypump/wiki/Installation)
+* [API](https://github.com/evanp/activitypump/wiki/API)
