@@ -8,6 +8,7 @@ To create a plain-text note, POST an activity to the user's feed (`/api/user/fre
         "content": "Hello, World!"
     }
 }
+```json```
 
 The content can be of any length. It can include HTML5.
 
