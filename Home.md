@@ -1,4 +1,9 @@
-This is documentation for the ActivityPump social server.
+This is documentation for the pump.io social server.
 
-* [Installation](https://github.com/evanp/activitypump/wiki/Installation)
-* [API](https://github.com/evanp/activitypump/wiki/API)
+* [[Installation]]
+* [[API]]
+
+Cookbook
+--------
+
+These are some "recipes" for doing interesting things with the server.
