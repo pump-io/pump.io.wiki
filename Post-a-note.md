@@ -1,4 +1,4 @@
-To create a plain-text note, POST an activity to the user's feed (`/api/user/fred/feed`) like so:
+To create a plain-text note, such as a status update, a blog post, or a Tweet, POST an activity to the user's feed (`/api/user/fred/feed`) like so:
 
     {
         "verb": "post"
