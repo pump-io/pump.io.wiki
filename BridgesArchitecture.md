@@ -32,7 +32,9 @@ Uses existing API
 
 **Cons**:
 * need to deal with pump.io oAuth for each Twitter account.
+** Or we could have a single client ID for the bridge itself, and it uses a "share" verb to share the upstream tweet. --evanp
 * no simple way to handle outgoing activities (do we really need a web app ?)
+** We may need a way to do this kind of thing automatically, either with authenticated PubSubHubbub or with a bespoke webhook.
 
 ### "Proxy" delivery
 Uses existing "remote delivery" API without oAuth checks
