@@ -12,3 +12,4 @@ These are some "recipes" for doing interesting things with the server.
 * [[Post a note]]
 * [[Post an image]]
 * [[Reply]]
+* [[Follow a person]]
