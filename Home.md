@@ -13,3 +13,11 @@ These are some "recipes" for doing interesting things with the server.
 * [[Post an image]]
 * [[Reply]]
 * [[Follow a person]]
+
+Request for service
+-------------------
+
+Some cool pump.io-enabled services we want to see.
+
+* [[RSS and Atom bridge]]
+* [[Checkin service]]
