@@ -22,11 +22,7 @@ This is a howto for installing pump.io on AppFog.
    * Create another? [yN]: **_n_**
    * Would you like to save this configuration? [yN]: **_y_**
    
-
-
-
-
-
+__I get this far and then I get an error from appfog: **Checking for available resources: Error (JSON 500): An internal server error occurr...** Not sure what to do next! @evanp__
 
 
 
