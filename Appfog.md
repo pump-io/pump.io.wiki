@@ -13,7 +13,7 @@ This is a howto for installing pump.io on AppFog.
    * Select Application Type: **_8_**
    * Select Infrastructure: **_your choice_**
    * Application Deployed URL [applicationname.hp.af.cm]: **_your choice_**
-   * Memory reservation (128M, 256M, 512M, 1G, 2G) [64M]: **_256M_**
+   * Memory reservation (128M, 256M, 512M, 1G, 2G) [64M]: **_64M_**
    * How many instances? [1]: **_1_**
    * Bind existing services to 'applicationname'? [yN]: **_n_**
    * Create services to bind to 'applicationname'? [yN]: **_y_**
