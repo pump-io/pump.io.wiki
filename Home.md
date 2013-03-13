@@ -14,10 +14,11 @@ These are some "recipes" for doing interesting things with the server.
 * [[Reply]]
 * [[Follow a person]]
 
-Request for service
--------------------
+Installation details
+--------------------
 
-Some cool pump.io-enabled services we want to see.
+Some details for installing pump.io on different systems.
 
-* [[RSS and Atom bridge]]
-* [[Checkin service]]
+* [[AppFog]]
+* [[OpenShift]]
+* [[Heroku]]
