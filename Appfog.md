@@ -9,8 +9,9 @@ This is a howto for installing pump.io on AppFog.
 6. In your pump.io source directory, run `af push`. It will ask you a lot of questions.
    * Would you like to deploy from the current directory? [Yn]: **_y_**
    * Application Name: **_yourchoice_**
-   * Detected a Standalone Application, is this correct? [Yn]: _**n**_
-   * Select Application Type: **_8_**
+   * Detected a Standalone Application, is this correct? [Yn]: _**y**_
+   * Select Runtime: **_4_**, for node08
+   * Start Command: **./bin/pump**
    * Select Infrastructure: **_your choice_**
    * Application Deployed URL [applicationname.hp.af.cm]: **_your choice_**
    * Memory reservation (128M, 256M, 512M, 1G, 2G) [64M]: **_64M_**
@@ -22,9 +23,7 @@ This is a howto for installing pump.io on AppFog.
    * Create another? [yN]: **_n_**
    * Would you like to save this configuration? [yN]: **_y_**
    
-__I get this far and then I get an error from appfog: **Checking for available resources: Error (JSON 500): An internal server error occurr...** Not sure what to do next! @evanp__
-
-
+The process asks you for a "Start Command:" I just entered 'start', this seems to work, at least `af push` doesn't complain about anything...
 
 
 
