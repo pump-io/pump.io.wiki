@@ -22,8 +22,3 @@ This is a howto for installing pump.io on AppFog.
    * Specify the name of the service [mongodb-_something_]: **_your choice_**
    * Create another? [yN]: **_n_**
    * Would you like to save this configuration? [yN]: **_y_**
-   
-The process asks you for a "Start Command:" I just entered 'start', this seems to work, at least `af push` doesn't complain about anything...
-
-
-
