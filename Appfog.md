@@ -22,3 +22,5 @@ This is a howto for installing pump.io on AppFog.
    * Specify the name of the service [mongodb-_something_]: **_your choice_**
    * Create another? [yN]: **_n_**
    * Would you like to save this configuration? [yN]: **_y_**
+
+I get this error afterwards: http://cl.ly/NiEp
