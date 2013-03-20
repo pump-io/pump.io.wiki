@@ -1,7 +1,7 @@
 This is a howto for installing pump.io on AppFog.
 
 0. Get the pump.io source. Either download a pump.io tarball from https://github.com/e14n/pump.io/tags and unpack it to a directory of your choice, **OR** use `git clone git://github.com/e14n/pump.io.git` to clone from Github.
-1. In your source directory, run `npm install` to install all the node.js prerequisites.
+1. In your source directory, run `npm install` to install all the node.js prerequisites. On OS X you might need to run `sudo npm install`
 2. In your source directory, run `npm shrinkwrap` to create a new npm-shrinkwrap.json file.
 3. If you don't already have one, sign up for a new AppFog account at https://www.appfog.com/.
 4. Install the `af` command line tool. https://docs.appfog.com/getting-started/af-cli
@@ -23,7 +23,6 @@ This is a howto for installing pump.io on AppFog.
    * Would you like to save this configuration? [yN]: **_y_**
    
 __I get this far and then I get an error from appfog: **Checking for available resources: Error (JSON 500): An internal server error occurr...** Not sure what to do next! @evanp__
-
 
 
 
