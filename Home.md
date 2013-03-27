@@ -2,7 +2,6 @@ This is documentation for the pump.io social server.
 
 * [[Installation]]
 * [API](https://github.com/e14n/pump.io/blob/master/API.md)
-* [[BridgesArchitecture]]
 
 Cookbook
 --------
@@ -32,3 +31,8 @@ Clients
 * [[Client porting]]
 * [[iOS client]]
 * [[Android client]]
+
+Proposals
+---------
+
+* [[BridgesArchitecture]]
