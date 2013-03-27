@@ -12,8 +12,8 @@ We'll develop default clients for iOS and Android.
 
 See:
 
-*[[Android client]]
-*[[iOS client]]
+* [[Android client]]
+* [[iOS client]]
 
 ## Port Open Source clients
 
