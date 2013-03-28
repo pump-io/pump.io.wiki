@@ -1,0 +1,24 @@
+These are some clients that may be useful to port to support pump.io.
+
+Desktop
+-------
+
+* [Spaz](https://github.com/spazproject). Multi-platform Twitter and StatusNet client.
+* [Buzzbird](https://github.com/mdesjardins/buzzbird). XUL-based desktop Twitter client.
+* [StatusNet Desktop](https://gitorious.org/statusnet-client). Appcelerator Titanium. Already kind-of supports the idea of Activity Streams.
+* [Hotot](http://hotot.org/). Python app for Twitter and Identi.ca.
+
+iOS
+---
+
+* [StatusNet for iOS](https://gitorious.org/statusnet-client). Appcelerator Titanium.
+
+Android
+-------
+
+* [StatusNet for Android](https://gitorious.org/statusnet-client). Appcelerator Titanium.
+
+Firefox
+-------
+
+* [TwitterFox]( http://twitterfox.googlecode.com/). Open Source Firefox plugin. Later became EchoFon. Whereabouts of code are unknown.
