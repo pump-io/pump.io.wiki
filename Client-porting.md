@@ -7,6 +7,7 @@ Desktop
 * [Buzzbird](https://github.com/mdesjardins/buzzbird). XUL-based desktop Twitter client.
 * [StatusNet Desktop](https://gitorious.org/statusnet-client). Appcelerator Titanium. Already kind-of supports the idea of Activity Streams.
 * [Hotot](http://hotot.org/). Python app for Twitter and Identi.ca.
+* [Gwibber](https://launchpad.net/gwibber). Linux client developed in Python and GTK. Supports multiple networks, including StatusNet.
 
 iOS
 ---
