@@ -22,4 +22,4 @@ Android
 Firefox
 -------
 
-* [TwitterFox]( http://twitterfox.googlecode.com/). Open Source Firefox plugin. Later became EchoFon. Whereabouts of code are unknown.
+* [TwitterFox]( http://twitterfox.googlecode.com/). Open Source Firefox plugin. Later became EchoFon. Whereabouts of code are unknown, but [IdentiFox](https://bitbucket.org/copiesofcopies/identifox/) might be the best we can get.
