@@ -21,6 +21,7 @@ Some details for installing pump.io on different systems.
 * [[AppFog]]
 * [[OpenShift]]
 * [[Heroku]]
+* [[Spam filter]]
 
 Clients
 -------
