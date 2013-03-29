@@ -9,3 +9,5 @@ pump.io can optionally use a spam filter server that supports the [ActivitySpam]
     "spamhost": "https://spamicity.info",
     "spamclientid": "[consumer key]",
     "spamclientsecret": "[secret]"
+
+Also, if you are running a pump just for yourself, your company, or your friends, *disable new registrations*. This will do most of the work of keeping your pump spam-free.
