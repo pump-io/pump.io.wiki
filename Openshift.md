@@ -5,3 +5,5 @@
 * `git commit -a` to record these changes.
 * Copy the [pump.io repo](https://github.com/e14n/pump.io) as a remote git-repo into the folder you just created by issuing `git remote add pump https://github.com/e14n/pump.io` and `git pull pump master`
 * Push the repo to Openshift by issuing `git push`
+
+This does not work yet. Probably we also need to configure some stuff like database et al.
