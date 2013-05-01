@@ -4,6 +4,13 @@ See also: [[Libraries]]
 
 ## Web
 
+* https://ih8.it/ - Hate button for the web
+* https://hip2.it/ - Like button
+* https://pump2status.net/ - Find your StatusNet friends on the pump network
+* https://openfarmgame.com/ - A farming game for the pump network
+* https://pumplive.com/ - Stats server
+* https://ofirehose.com/ - The pump network firehose
+
 ## Desktop
 
 ## Android
