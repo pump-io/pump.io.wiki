@@ -13,6 +13,8 @@ See also: [[Libraries]]
 
 ## Desktop
 
+* [Dianara](http://dianara.nongnu.org/) - a QT desktop app
+
 ## Android
 
 ## iOS
