@@ -1,13 +1,31 @@
+The following instructions make deploying pump.io to Openshift quite easy. Currently there is a slight problem though, since pump.io has a hard dependency on GraphicsMagick/ImageMagick, which doesn't appear to be available on the canonical instance of Openshift hosted by the Red Hat Openshift folks. This means that uploading images will currently not work, and maybe other image related activities also (viewing images?).
+
+One idea might be to just deploy a version of pump.io based on a commit older than when the GraphicsMagick dependency was introduced.
+
 * Sign up for an account with [OpenShift](https://www.openshift.com)
 * Install the [OpenShift Client Tools](https://www.openshift.com/developers/rhc-client-tools-install) and run `rhc setup`to configure them.
-* Add an application on OpenShift by going into the console and [adding it there](https://openshift.redhat.com/app/console/application_types). This should give you a `git` command line call to do an initial pull/clone from OpenShift. We'll call the directory you just created *$DIR$*
-* `cd` into the directory you just generated, and delete everything inside that directory.
-* `git commit -a` to record these changes.
-* Copy the [pump.io repo](https://github.com/e14n/pump.io) as a remote git-repo into the folder you just created by issuing `git remote add pump https://github.com/e14n/pump.io` and `git pull pump master`
-* Push the repo to Openshift by issuing `git push`
-* Add a MongoDB 'cartride' in the [OpenShift console](https://openshift.redhat.com/app/console/applications/io/cartridge_types)
-* Install `databank-mongodb` via SSH on OpenShift [^1]
-* copy [the sample configuration file pump.io.json.sample](https://github.com/e14n/pump.io/blob/master/pump.io.json.sample) to pump.io.json and 
+* Create a new Openshift app from the CLI tool by running:
 
-[^1]: One probably needs to install databank-mongodb on OpenShift. This can probably be done by `ssh somerandomstrings@yoursubdomain.rhcloud.com` (click "WANT TO LOG IN TO YOUR APPLICATION?" in the OpenShift Console) and copy the ssh-command from there.
-Then we probably need to configure the database somehow.
+`rhc app create <mypump> nodejs-0.6 mongodb-2.2`
+
+Replace *<mypump>* with whatever you would like your app to be called. The URL to your app will be `http://<mypump>-<myOpenshiftHandle>.rhcloud.com` (of course you may also point a custom domain name at that).
+* The output from the above will give lots of information relevant to your app. The only thing you will need here is the *Git URL.*
+* Clone pump.io from e14n, and add the *Git URL* from the newly created Openshift app above, as a remote to the pump.io repo.
+
+`git clone git://github.com/e14n/pump.io.git`
+
+`cd pump.io`
+
+`git remote add openshift <Git URL>`
+
+* Add the .openshift directory as a submodule from grdryn's repository:
+
+`git submodule add git://github.com/grdryn/nodejs-custom-version-openshift.git .openshift`
+
+`git commit -m "Submodule .openshift dir from grdryn"`
+
+* Force push to your openshift app repo:
+
+`git push openshift master:master -f`
+
+This should be all you need. The .openshift directory contains all of the instructions to install all dependencies, connect to the mongodb database, and all of that stuff!
