@@ -13,8 +13,8 @@ See also: [[Libraries]]
 
 ## Desktop
 
-* [Dianara](http://dianara.nongnu.org/) - a QT desktop app
-* [Pumpa](http://saz.im/software/pumpa.html) - another QT client under development
+* [Dianara](http://jancoding.wordpress.com/dianara) - a Qt desktop app
+* [Pumpa](http://saz.im/software/pumpa.html) - another Qt client under development
 
 ## Android
 
