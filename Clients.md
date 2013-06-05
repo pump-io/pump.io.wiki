@@ -14,7 +14,7 @@ See also: [[Libraries]]
 ## Desktop
 
 * [Dianara](http://dianara.nongnu.org/) - a QT desktop app
-* [Pumpa](https://gitorious.org/pumpa) - another QT client under development
+* [Pumpa](http://saz.im/software/pumpa.html) - another QT client under development
 
 ## Android
 
