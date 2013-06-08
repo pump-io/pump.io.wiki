@@ -16,6 +16,7 @@ See also: [[Libraries]]
 * [Dianara](http://jancoding.wordpress.com/dianara) - a Qt desktop app
 * [Pumpa](http://saz.im/software/pumpa.html) - another Qt client under development
     * [How to](HowTo-for-building-Pumpa-on-OS-X) for building Pumpa on OS X.
+
 ## Android
 
 * [Impeller](http://impeller.e43.eu/) - ICS (4.0) or above
