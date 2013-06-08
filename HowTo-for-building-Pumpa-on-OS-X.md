@@ -7,4 +7,11 @@ If you'd like to build [Pumpa](http://saz.im/software/pumpa.html) for yourself o
 * Enter `cd pumpa;qmake;make;open .` to build Pumpa from source and to open the directory in Finder.app.
 * You should now have a pumpa.app in the directory of your choice.
 
-Start pumpa.app, then you'll be asked to input your pump.io-Handle. The app should then forward you to your instance, where you get a Token	and Verifier. Copy these two long strings to your pumps-window and pump away.
+Start pumpa.app, then you'll be asked to input your pump.io-Handle.
+![Pumpa account entry](http://f.cl.ly/items/3J3r1P3o3W0i1c0B2A0Q/pumpa_account.jpg)
+
+The app should then forward you to your instance.
+![Pumpa authorization 1](http://f.cl.ly/items/3y0Z1w0x1E1p1p0B2h1v/pumpa_auth.jpg)
+![Pumpa authorization 2](http://f.cl.ly/items/0v1a1J0j360J3a0x330a/pumpa_tokens.jpg)
+
+Copy both the Token and the Verifier (two long random looking strings) on the next page to your pumps-window and pump away.
