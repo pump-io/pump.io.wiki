@@ -6,3 +6,5 @@ If you'd like to build [Pumpa](http://saz.im/software/pumpa.html) for yourself o
 * Clone the Pumpa repository with `git clone git://gitorious.org/pumpa/pumpa.git`
 * Enter `cd pumpa;qmake;make;open .` to build Pumpa from source and to open the directory in Finder.app.
 * You should now have a pumpa.app in the directory of your choice.
+
+Start pumpa.app, then you'll be asked to input your pump.io-Handle. The app should then forward you to your instance, where you get a Token	and Verifier. Copy these two long strings to your pumps-window and pump away.
