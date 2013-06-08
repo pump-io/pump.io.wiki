@@ -14,7 +14,7 @@ See also: [[Libraries]]
 ## Desktop
 
 * [Dianara](http://jancoding.wordpress.com/dianara) - a Qt desktop app
-    * [How to][build_dianara_osx] for building Dianara on OS X.
+    * [How to](build_dianara_osx) for building Dianara on OS X.
 * [Pumpa](http://saz.im/software/pumpa.html) - another Qt client under development
 
 ## Android
