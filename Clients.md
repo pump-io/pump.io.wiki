@@ -14,12 +14,10 @@ See also: [[Libraries]]
 ## Desktop
 
 * [Dianara](http://jancoding.wordpress.com/dianara) - a Qt desktop app
-    * [How to](build_dianara_osx) for building Dianara on OS X.
 * [Pumpa](http://saz.im/software/pumpa.html) - another Qt client under development
-
+    * [How to](build_pumpa_osx) for building Pumpa on OS X.
 ## Android
 
 * [Impeller](http://impeller.e43.eu/) - ICS (4.0) or above
 
 ## iOS
-
