@@ -1,4 +1,4 @@
-Seldomly asked questions. By users. Not those clever developers.
+Seldomly asked questions. By real users. Not those clever developers.
 
 * How do I follow a user on a remote instance ?
 
