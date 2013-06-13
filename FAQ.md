@@ -1,8 +1,8 @@
 Seldomly asked questions. By real users. Not those clever developers.
 
 * [How do I follow a user on a remote instance ?] (#remotesub)
-* "Why isn't my post available on the Internet ?"
-* "Can I include HTML markup in the WYSIWYG post editor ?"
+* [Why isn't my post available on the Internet ?] (#invisible)
+* [Can I include HTML markup in the WYSIWYG post editor ?] (#markup)
 
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
 
@@ -13,3 +13,11 @@ If your new mate is also on identi.ca, then it's easy enough, Very similar to id
 Let's imagine you want to follow 'david@fmrl.me'. Ensure you are logged in to your identi.ca account. Then visit David's Pump page at https://fmrl.me/david
 
 Click 'Follow' as before but instead of entering your login credentials on the remote instance, click 'Account on another server ?' and type in your Webfinger identifier 'harry@identi.ca'. Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may throw a few people at first.
+
+<a name="invisible">Why isn't my post available on the Internet ?</a>
+
+If you have spent hours lovingly crafting a note on Pump and proudly posted the link to all your friends and family, there's nothing worse than people telling you 'That link you sent doesn't work'.
+
+Pump has strict controls on privacy and publishing. By default, a note will only be posted (and visible) to your 'Followers'. If you want a note to be visible to everyone on the Internet, ensure you include 'Public' in the 'To:' or 'CC: list'.
+
+There are enhancement requests ([364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
