@@ -21,3 +21,7 @@ If you have spent hours lovingly crafting a note on Pump and proudly posted the 
 Pump has strict controls on privacy and publishing. By default, a note will only be posted (and visible) to your 'Followers'. If you want a note to be visible to everyone on the Internet, ensure you include 'Public' in the 'To:' or 'CC: list'.
 
 There are enhancement requests ([364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
+
+<a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
+
+No. However, some [[clients]] support Markdown.
