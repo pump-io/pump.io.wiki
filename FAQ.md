@@ -1,10 +1,10 @@
 Seldomly asked questions. By real users. Not those clever developers.
 
-* "How do I follow a user on a remote instance ?" :#remotesub
+* [How do I follow a user on a remote instance ?] (#remotesub)
 * "Why isn't my post available on the Internet ?"
 * "Can I include HTML markup in the WYSIWYG post editor ?"
 
-<a name="remotesub"></a> How do I follow a user on a remote instance ?
+<a name="remotesub">Q:</a> How do I follow a user on a remote instance ?
 
 OK - so you now have your new, shiny identi.ca account migrated to the wonderful Pump platform. Obviously, all your existing Friends/Followers subscriptions from identi.ca have been seamlessly migrated but sooner or later, you will make a new friend. Honest, you will. No, you will.
 
