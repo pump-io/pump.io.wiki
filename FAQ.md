@@ -11,9 +11,13 @@ OK - so you now have your new, shiny identi.ca account migrated to the wonderful
 
 If your new mate is also on identi.ca, then it's easy enough, Very similar to identi.ca, in fact, just click 'Follow'. The 'Follow' button should magically transform to 'Following'.
 
-Let's imagine you want to follow 'david@fmrl.me'. Ensure you are logged in to your identi.ca account. Then visit David's Pump page at https://fmrl.me/david
+Let's imagine you want to follow on a remote Pump instance. For example, you see an interesting note from 'david@fmrl.me'. Ensure you are logged in to your identi.ca account. Then visit David's Pump page at https://fmrl.me/david
 
-Click 'Follow' as before but instead of entering your login credentials on the remote instance, click 'Account on another server ?' and type in your Webfinger identifier 'harry@identi.ca'. Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may throw a few people at first.
+Click 'Follow' as before but instead of entering your login credentials on the remote instance, click 'Account on another server ?' and type in your Webfinger identifier 'harry@identi.ca'.
+
+Click 'Authorize' when asked 'Do you want to authorize fmrl.me to access your account ?' and then click 'Follow' when the users home page is displayed.
+
+Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may throw a few people at first.
 
 <a name="invisible">Why isn't my post available on the Internet ?</a>
 
