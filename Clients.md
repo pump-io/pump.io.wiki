@@ -22,5 +22,6 @@ See also: [[Libraries]]
 
 * [Impeller](http://impeller.e43.eu/) - ICS (4.0) or above
 * [PumpFM](https://gitorious.org/pumpfm) - a simple app that scrobbles the music listened on your Android phone to a pump.io instance ([Link to binary .apk](https://static.jpope.org/files/Pumpfm.apk))
+* [Puma](https://gitorious.org/puma-droid) ([Link to non-official binaries .apk](https://gitorious.org/~larjona/puma-droid/larjonas-puma/trees/binaries/bin))
 
 ## iOS
