@@ -7,3 +7,7 @@
 7. Type "pump" at the command line to start the pump server, then visit the host/port you configured in your web browser to start pumping!
 
 Once you have started to follow users on other instances you should not change the database. If you do, it is recommended to run off a new domain name.
+
+See Also
+
+http://whird.jpope.org/2013/03/27/pump/
