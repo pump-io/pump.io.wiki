@@ -2,7 +2,9 @@ These are libraries for different programming languages.
 
 ## Ruby
 
-None yet; see #[152](https://github.com/e14n/pump.io/issues/152).
+See #[152](https://github.com/e14n/pump.io/issues/152).
+
+* [laraib](https://gitorious.org/laraib) - Visit the Wiki for updates.
 
 ## PHP
 
