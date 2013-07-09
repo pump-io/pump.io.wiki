@@ -21,7 +21,7 @@ Some details for installing pump.io on different systems.
 * [[AppFog]]
 * [[OpenShift]]
 * [[Heroku]]
-* [[Installation on Amazon EC2 on Ubuntu]]
+* [[Installation on Amazon EC2 (Ubuntu)]]
 * [[Spam filter]]
 
 Clients
