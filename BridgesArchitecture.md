@@ -8,6 +8,7 @@ When relevant, we have to convert incoming foreign streams into activities befor
 * Twitter (use internal format)
 * Github (use activity stream ?)
 * Foursquare (use internal format ?)
+* OExchange? http://www.oexchange.org/guide/#developers
 * ... to be continued ...
 
 ## Bridge architecture
