@@ -3,6 +3,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [How do I follow a user on a remote instance ?] (#remotesub)
 * [Why isn't my post available on the Internet ?] (#invisible)
 * [Can I include HTML markup in the WYSIWYG post editor ?] (#markup)
+* [Is there a public timeline?] (#publictimeline)
 
 ***
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
@@ -30,3 +31,8 @@ There are enhancement requests ([364](https://github.com/e14n/pump.io/issues/364
 <a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
 
 No. However, some [[clients]] support Markdown.
+
+<a name="publictimeline">Is there a public timeline?</a>
+
+Well, yes and no. The web interface does not show a public timeline. Pump.io servers post the public notes from their users to [OFireHose](https://ofirehose.com/) and it is possible to obtain [a feed from there, in ActivityStreams format (JSON)](https://ofirehose.com/doc/subscribe). So [[clients]] may present a public timeline using that feed. At this moment, only Puma (client for Android) is showing the Firehose timeline.
+For more information, you can visit [OFirehose.com](https://ofirehose.com/), or track [issue #656](https://github.com/e14n/pump.io/issues/656).
