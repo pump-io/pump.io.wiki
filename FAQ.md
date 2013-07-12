@@ -4,6 +4,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [Why isn't my post available on the Internet ?] (#invisible)
 * [Can I include HTML markup in the WYSIWYG post editor ?] (#markup)
 * [Is there a public timeline?] (#publictimeline)
+* [Are there groups like in StatusNet?] (#groups)
 
 ***
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
@@ -36,3 +37,7 @@ No. However, some [[clients]] support Markdown.
 
 Well, yes and no. The web interface does not show a public timeline. Pump.io servers post the public notes from their users to [OFireHose](https://ofirehose.com/) and it is possible to obtain [a feed from there, in ActivityStreams format (JSON)](https://ofirehose.com/doc/subscribe). So [[clients]] may present a public timeline using that feed. At this moment, only Puma (client for Android) is showing the Firehose timeline.
 For more information, you can visit [OFirehose.com](https://ofirehose.com/), or track [issue #656](https://github.com/e14n/pump.io/issues/656).
+
+<a name="groups">Are there groups like in StatusNet?</a>
+
+Not yet. There is an open issue about group support ([#299](https://github.com/e14n/pump.io/issues/299)), you can track it to know when/how it will be implemented (you can help to make it happen, too!).
