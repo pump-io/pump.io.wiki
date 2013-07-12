@@ -44,5 +44,6 @@ For more information, you can visit [OFirehose.com](https://ofirehose.com/), or 
 Not yet. There is an open issue about group support ([#299](https://github.com/e14n/pump.io/issues/299)), you can track it to know when/how it will be implemented (you can help to make it happen, too!).
 
 <a name="commentstocomments">Why I cannot see comments in threaded view?</a>
+
 By now, it's technically possible to reply to a comment, and it is displayed in the minor inbox feed (the "Meanwhile..." column), and the original poster and commenter receive a notification. However, it's not clear if it is the intended behavior, or only comments to the original post should be allowed. You can track [issue #497](https://github.com/e14n/pump.io/issues/497) or participate in the discussion about this topic.
 https://github.com/e14n/pump.io/issues/497
