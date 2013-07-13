@@ -5,7 +5,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [Can I include HTML markup in the WYSIWYG post editor ?] (#markup)
 * [Is there a public timeline?] (#publictimeline)
 * [Are there groups like in StatusNet?] (#groups)
-* [Why I cannot see comments in threaded view?] (#commentstocomments)
+* [Why can't I see comments in threaded view?] (#commentstocomments)
 
 ***
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
@@ -28,7 +28,7 @@ If you have spent hours lovingly crafting a note on Pump and proudly posted the 
 
 Pump has strict controls on privacy and publishing. By default, a note will only be posted (and visible) to your 'Followers'. If you want a note to be visible to everyone on the Internet, ensure you include 'Public' in the 'To:' or 'CC: list'.
 
-There are enhancement requests ([364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
+There are enhancement requests ([#364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([#431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
 
 <a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
 
@@ -43,7 +43,7 @@ For more information, you can visit [OFirehose.com](https://ofirehose.com/), or 
 
 Not yet. There is an open issue about group support ([#299](https://github.com/e14n/pump.io/issues/299)), you can track it to know when/how it will be implemented (you can help to make it happen, too!).
 
-<a name="commentstocomments">Why I cannot see comments in threaded view?</a>
+<a name="commentstocomments">Why can't I see comments in threaded view?</a>
 
 By now, it's technically possible to reply to a comment, and it is displayed in the minor inbox feed (the "Meanwhile..." column), and the original poster and commenter receive a notification. However, it's not clear if it is the intended behavior, or only comments to the original post should be allowed. You can track [issue #497](https://github.com/e14n/pump.io/issues/497) or participate in the discussion about this topic.
 https://github.com/e14n/pump.io/issues/497
