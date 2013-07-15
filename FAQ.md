@@ -3,9 +3,11 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [How do I follow a user on a remote instance ?] (#remotesub)
 * [Why isn't my post available on the Internet ?] (#invisible)
 * [Can I include HTML markup in the WYSIWYG post editor ?] (#markup)
-* [Is there a public timeline?] (#publictimeline)
+* [Is there a public timeline ?] (#publictimeline)
 * [Are there groups like in StatusNet?] (#groups)
-* [Why can't I see comments in threaded view?] (#commentstocomments)
+* [Why can't I see comments in threaded view ?] (#commentstocomments)
+* [What is the visibility of comments ?] (#commentvisibility)
+* [What is the visibility of a shared post ?] (#sharevisibility)
 
 ***
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
@@ -34,16 +36,28 @@ There are enhancement requests ([#364](https://github.com/e14n/pump.io/issues/36
 
 No. However, some [[clients]] support Markdown.
 
-<a name="publictimeline">Is there a public timeline?</a>
+<a name="publictimeline">Is there a public timeline ?</a>
 
 Well, yes and no. The web interface does not show a public timeline. Pump.io servers post the public notes from their users to [OFireHose](https://ofirehose.com/) and it is possible to obtain [a feed from there, in ActivityStreams format (JSON)](https://ofirehose.com/doc/subscribe). So [[clients]] may present a public timeline using that feed. At this moment, only Puma (client for Android) is showing the Firehose timeline.
 For more information, you can visit [OFirehose.com](https://ofirehose.com/), or track [issue #656](https://github.com/e14n/pump.io/issues/656).
 
-<a name="groups">Are there groups like in StatusNet?</a>
+<a name="groups">Are there groups like in StatusNet ?</a>
 
 Not yet. There is an open issue about group support ([#299](https://github.com/e14n/pump.io/issues/299)), you can track it to know when/how it will be implemented (you can help to make it happen, too!).
 
-<a name="commentstocomments">Why can't I see comments in threaded view?</a>
+<a name="commentstocomments">Why can't I see comments in threaded view ?</a>
 
 By now, it's technically possible to reply to a comment, and it is displayed in the minor inbox feed (the "Meanwhile..." column), and the original poster and commenter receive a notification. However, it's not clear if it is the intended behavior, or only comments to the original post should be allowed. You can track [issue #497](https://github.com/e14n/pump.io/issues/497) or participate in the discussion about this topic.
 https://github.com/e14n/pump.io/issues/497
+
+<a name="commentvisibility">What is the visibility of comments ?</a>
+
+If I comment on someone else's post, how public is my comment ?
+
+If you comment on somebodies post, it depends on the original posts audience. If it's a public post, your comment will be public. If the post was to a limited audience, only the original author will be able to see your comment. Some of this may change a little in the future...
+
+<a name="sharevisibility">What is the visibility of a shared post ?</a>
+
+If I share someone else's post, how public is my share ?  Is it only shared to my followers ?
+
+If you share someone elses post, again it depends on the original authors audience. If the original post was public, the reshare will be public. If the original post was to a limited audience, the reshare is supposed to only be reshared to the original authors audience but, currently, it goes out to your followers. Honestly, if the original author posts something to a limited audience, maybe it should be able to be reshared at all. 
