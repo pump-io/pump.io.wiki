@@ -12,7 +12,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 ***
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
 
-OK - so you now have your new, shiny identi.ca account migrated to the wonderful Pump platform. Obviously, all your existing Friends/Followers subscriptions from identi.ca have been seamlessly migrated but sooner or later, you will make a new friend. Honest, you will. No, you will.
+OK - so you now have your new, shiny identi.ca account migrated to the wonderful Pump platform. Obviously, all your existing Friends/Followers subscriptions from identi.ca have been seamlessly migrated, but sooner or later, you will make a new friend. Honest, you will. No, you will.
 
 If your new mate is also on identi.ca, then it's easy enough, Very similar to identi.ca, in fact, just click 'Follow'. The 'Follow' button should magically transform to 'Following'.
 
@@ -22,13 +22,13 @@ Click 'Follow' as before but instead of entering your login credentials on the r
 
 Click 'Authorize' when asked 'Do you want to authorize fmrl.me to access your account ?' and then click 'Follow' when the users home page is displayed.
 
-Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may throw a few people at first.
+Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may surprise a few people at first.
 
 <a name="invisible">Why isn't my post available on the Internet ?</a>
 
 If you have spent hours lovingly crafting a note on Pump and proudly posted the link to all your friends and family, there's nothing worse than people telling you 'That link you sent doesn't work'.
 
-Pump has strict controls on privacy and publishing. By default, a note will only be posted (and visible) to your 'Followers'. If you want a note to be visible to everyone on the Internet, ensure you include 'Public' in the 'To:' or 'CC: list'.
+Pump has strict controls on privacy and publishing. By default, a note will only be posted (and visible) to your 'Followers'. If you want a note to be visible to everyone on the Internet, ensure you include 'Public' in the 'To:' or 'CC:' list.
 
 There are enhancement requests ([#364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([#431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
 
@@ -47,17 +47,17 @@ Not yet. There is an open issue about group support ([#299](https://github.com/e
 
 <a name="commentstocomments">Why can't I see comments in threaded view ?</a>
 
-By now, it's technically possible to reply to a comment, and it is displayed in the minor inbox feed (the "Meanwhile..." column), and the original poster and commenter receive a notification. However, it's not clear if it is the intended behavior, or only comments to the original post should be allowed. You can track [issue #497](https://github.com/e14n/pump.io/issues/497) or participate in the discussion about this topic.
+By now, it's technically possible to reply to a comment, and it is displayed in the minor inbox feed (the "Meanwhile..." column), and the original poster and commenter receive a notification. However, it's not clear if it is the intended behavior, or only comments to the original post should be allowed. You can track [issue #497](https://github.com/e14n/pump.io/issues/497) and participate in the discussion about this topic.
 https://github.com/e14n/pump.io/issues/497
 
 <a name="commentvisibility">What is the visibility of comments ?</a>
 
 If I comment on someone else's post, how public is my comment ?
 
-If you comment on somebodies post, it depends on the original posts audience. If it's a public post, your comment will be public. If the post was to a limited audience, only the original author will be able to see your comment. Some of this may change a little in the future...
+If you comment on somebody's post, it depends on the original posts audience. If it's a public post, your comment will be public. If the post was to a limited audience, only the original author will be able to see your comment. Some of this may change a little in the future...
 
 <a name="sharevisibility">What is the visibility of a shared post ?</a>
 
 If I share someone else's post, how public is my share ?  Is it only shared to my followers ?
 
-If you share someone elses post, again it depends on the original authors audience. If the original post was public, the reshare will be public. If the original post was to a limited audience, the reshare is supposed to only be reshared to the original authors audience but, currently, it goes out to your followers. Honestly, if the original author posts something to a limited audience, maybe it should be able to be reshared at all. 
+If you share someone else's post, again it depends on the original authors audience. If the original post was public, the reshare will be public. If the original post was to a limited audience, the reshare is supposed to only be visible to the original authors audience, but, currently, it goes out to your followers. Honestly, if the original author posts something to a limited audience, maybe it shouldn't be able to be reshared at all. 
