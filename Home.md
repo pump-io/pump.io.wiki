@@ -37,7 +37,7 @@ Proposals
 
 * [[BridgesArchitecture]]
 
-Servers
+Interoperable Servers
 -------
 
 * [[Servers]]
