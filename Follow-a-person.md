@@ -1,4 +1,4 @@
-To make `alice@social.example` follow `bob@other.example`, POST an activity to alice's feed (`https://social.example/api/user/alice/feed`) like so:
+To make `alice@social.example` follow `bob@other.example`, POST an activity to alice's feed (`https://social.example/api/user/alice/feed`) like this:
 
     {
         "verb": "follow"
