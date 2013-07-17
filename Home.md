@@ -23,6 +23,7 @@ Some details for installing pump.io on different systems.
 * [[Heroku]]
 * [[Installation on Amazon EC2 (Ubuntu)]]
 * [[Spam filter]]
+* [[StartSSL Free Certificate]]
 
 Clients
 -------
