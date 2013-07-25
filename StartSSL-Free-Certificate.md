@@ -10,6 +10,8 @@ A free [Class 1 certificate](http://www.startssl.com/?app=1) from StartSSL can b
 * (Re)Start the pump
 * Win  
 
-The above stated [Nginx instructions](http://www.startssl.com/?app=42) also concatenate the StartSSL Root CA certificate as well. This _can_ be concatenated into the pump.io certificate however, it is mostly unnecessary. The majority of the browsers in use already include this certificate. 
+The above stated [Nginx instructions](http://www.startssl.com/?app=42) also concatenate the StartSSL Root CA certificate as well. This _can_ be concatenated into the pump.io certificate however, it is mostly unnecessary. The majority of the browsers in use already include this certificate. Also, it seems that including the ca.pem in the chain causes federation issues occasionally. 
 
-Also, to verify that your certificate chain is set up properly, digicert has [this online tool](http://www.digicert.com/help/).
+Also, to verify that your certificate chain is set up properly, either of these online tools can be used:  
+* [Digicert](http://www.digicert.com/help/)
+* [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html)
