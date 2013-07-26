@@ -55,7 +55,7 @@ You'll need a few things to get started:
 * mongodb - database server
 * package "graphicsmagick"
 * package "git-core"
-* an SSL Certificate - for your domain/subdomain (Info here : https://github.com/e14n/pump.io/wiki/StartSSL-Free-Certificate)
+* an SSL Certificate - for your domain/subdomain (Info here : [[StartSSL Free Certificate]] )
 * screen - to run the daemon in
 
 ### Install node.js
