@@ -7,9 +7,9 @@ install pump.io on Debian.
 Written by StarBlessed
 
 Contact:
-diaspora - starblessed@d.viewskew.com
-pump.io - starblessed@io.viewskew.com
-web - www.viewskew.com
+* diaspora - starblessed@d.viewskew.com
+* pump.io - starblessed@io.viewskew.com
+* web - www.viewskew.com
 
 ## pump.io License
 
