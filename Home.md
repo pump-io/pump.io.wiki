@@ -1,6 +1,7 @@
 This is documentation for the pump.io social server.
 
-* [[Installation]]
+* [[Basic Installation]]
+* [[Distribution Specific Installation]]
 * [API](https://github.com/e14n/pump.io/blob/master/API.md)
 
 Cookbook
