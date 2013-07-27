@@ -190,9 +190,9 @@ Then once its running you can exit screen with CTRL+A, then CTRL+D.
 
 ## Finishing Up
 
-You should now be able to connect to you instance via http://<YOUR SUB/DOMAIN>
+You should now be able to connect to you instance via http://YOUR SUB/DOMAIN
 
-This will push you to https://<YOUR SUB/DOMAIN> thanks to '"bounce": true'
+This will push you to https://YOUR SUB/DOMAIN thanks to '"bounce": true'
 in the config file.
 
 ## To Do
