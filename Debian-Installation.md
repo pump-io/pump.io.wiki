@@ -11,6 +11,10 @@ Contact:
 * pump.io - starblessed@io.viewskew.com
 * web - www.viewskew.com
 
+With inspiration from:
+* jpope@io.jpope.org
+* jrobb@pi.jrobb.org
+
 ## pump.io License
 
 Copyright 2011-2013, E14N https://e14n.com/
@@ -138,7 +142,7 @@ Now alter the file according to your preferences.
 
     nano /etc/pump.io.json
 
-Paste the contents below into the file and adjust accordingly
+If you choose, you can overwrite the content with the setup below.  This will work with the default setup we've chosen.  Don't forget to alter the details accordingly
 
     {
     "driver": "mongodb",
