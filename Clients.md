@@ -12,6 +12,7 @@ See also: [[Libraries]]
 * https://pumplive.com/ - Stats server
 * https://ofirehose.com/ - The pump network firehose
 * http://brdcst.it/ - Broadcast your blog, µblog, etc feeds to your social networks, including pump.io
+* https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
 
 ## Desktop
 
