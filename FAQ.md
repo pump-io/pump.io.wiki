@@ -8,6 +8,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [Why can't I see comments in threaded view ?] (#commentstocomments)
 * [What is the visibility of comments ?] (#commentvisibility)
 * [What is the visibility of a shared post ?] (#sharevisibility)
+* [Why I cannot find a certain person when fulfilling the To: or CC: boxes?] (#findrecipients)
 
 ***
 <a name="remotesub">How do I follow a user on a remote instance ?</a>
@@ -61,3 +62,10 @@ If you comment on somebody's post, it depends on the original posts audience. If
 If I share someone else's post, how public is my share ?  Is it only shared to my followers ?
 
 If you share someone else's post, again it depends on the original authors audience. If the original post was public, the reshare will be public. If the original post was to a limited audience, the reshare is supposed to only be visible to the original authors audience, but, currently, it goes out to your followers. Honestly, if the original author posts something to a limited audience, maybe it shouldn't be able to be reshared at all. 
+
+<a name="findrecipients">Why I cannot find somebody when fulfilling the To: or CC: boxes?</a>
+
+You can send/CC to the people you follow.
+
+If you follow somebody and you cannot find him/her when you type the name in the To: or CC: box, maybe you are experience this issue:
+https://github.com/e14n/pump.io/issues/805
