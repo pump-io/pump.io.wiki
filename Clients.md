@@ -22,6 +22,7 @@ See also: [[Libraries]]
     * [How to](HowTo-for-building-Pumpa-on-OS-X) for building Pumpa on OS X.
 * [Pumpio-el](http://www.emacswiki.org/emacs/?action=browse;oldid=Pumpio-el;id=PumpioEl) - Pumpio client for Emacs
 * [spigot](https://pypi.python.org/pypi/spigot/) - Console client for rate-limited feed aggregation. Implemented in Python via pypump.
+* [Muon](https://github.com/xray7224/Muon) - Command line pump.io client inspired in Mutt, and using urwid, a curses library. 
 
 ## Android
 
