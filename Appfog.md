@@ -1,4 +1,4 @@
-### Not currently working.  See: https://github.com/e14n/pump.io/issues/779#issuecomment-24740300
+### Not currently working.  See: https://github.com/e14n/pump.io/issues/779
 This is a howto for installing pump.io on AppFog.
 
 0. Get the pump.io source. Either download a pump.io tarball from https://github.com/e14n/pump.io/tags and unpack it to a directory of your choice, **OR** use `git clone git://github.com/e14n/pump.io.git` to clone from Github.
