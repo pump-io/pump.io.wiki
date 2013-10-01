@@ -23,6 +23,7 @@ See also: [[Libraries]]
 * [Pumpio-el](http://www.emacswiki.org/emacs/?action=browse;oldid=Pumpio-el;id=PumpioEl) - Pumpio client for Emacs
 * [spigot](https://pypi.python.org/pypi/spigot/) - Console client for rate-limited feed aggregation. Implemented in Python via pypump.
 * [Muon](https://github.com/xray7224/Muon) - Command line pump.io client inspired in Mutt, and using urwid, a curses library. 
+* [PumpTweet](https://github.com/dper/PumpTweet) - Find notes from your pump account, shorten them, make a URL to the original note, and post the short version as a tweet on Twitter.
 
 ## Android
 
