@@ -9,7 +9,7 @@ See also: [[Libraries]]
 * https://lurve.jpope.org/ - Love button
 * https://pump2status.net/ - Find your StatusNet friends on the pump network
 * https://openfarmgame.com/ - A farming game for the pump network
-* https://pumplive.com/ - Stats server
+* http://pumplive.com/ - Stats server
 * https://ofirehose.com/ - The pump network firehose
 * http://brdcst.it/ - Broadcast your blog, µblog, etc feeds to your social networks, including pump.io
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
