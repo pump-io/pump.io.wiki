@@ -4,6 +4,7 @@ pump.io has to connect and interact with other social networks. Those can either
 When relevant, we have to convert incoming foreign streams into activities before importing them into pump.io, as we have to convert outgoing pump.io activies into relevant format before pushing into foreign network.
 
 ## Target networks
+* StatusNet (activity stream)
 * Facebook (use activity stream ?)
 * Twitter (use internal format)
 * Github (use activity stream ?)
