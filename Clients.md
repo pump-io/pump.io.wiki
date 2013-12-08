@@ -25,6 +25,7 @@ See also: [[Libraries]]
 * [Muon](https://github.com/xray7224/Muon) - Command line pump.io client inspired in Mutt, and using urwid, a curses library. 
 * [PumpTweet](https://github.com/dper/PumpTweet) - Find notes from your pump account, shorten them, make a URL to the original note, and post the short version as a tweet on Twitter.
 * [PumpMigrate](https://gitorious.org/pumpmigrate) - Move or sync contacts between pump.io accounts
+* [Choqok](http://quickgit.kde.org/?p=clones%2Fchoqok%2Fscarpino%2Fchoqok-pumpio.git) - a micro-blogging client for KDE desktop **WIP**
 
 ## Android
 
