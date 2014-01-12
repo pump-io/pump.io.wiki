@@ -8,6 +8,7 @@ See also: [[Libraries]]
 * https://hip2.it/ - Like button
 * https://lurve.jpope.org/ - Love button
 * https://pump2status.net/ - Find your StatusNet friends on the pump network
+* https://pump2tweet.com/ - Send activities from the pump network to Twitter
 * https://openfarmgame.com/ - A farming game for the pump network
 * http://pumplive.com/ - Stats server
 * https://ofirehose.com/ - The pump network firehose
