@@ -2,7 +2,7 @@ These are some clients that may be useful to port to support pump.io.
 
 Desktop
 -------
-* [Adium](http://adium.im). *The* free instant messaging application for Mac OS X. Connects to Twitter, StatusNet, AIM, MSN, Jabber, and more.
+* [Adium](http://adium.im). *The* free instant messaging application for Mac OS X. Connects to Twitter, AIM, MSN, Jabber, and more. Old versions used to connect to StatusNet.
 * [Spaz](https://github.com/spazproject). Multi-platform Twitter and StatusNet client.
 * [Buzzbird](https://github.com/mdesjardins/buzzbird). XUL-based desktop Twitter client.
 * [StatusNet Desktop](https://gitorious.org/statusnet-client). Appcelerator Titanium. Already kind-of supports the idea of Activity Streams.
