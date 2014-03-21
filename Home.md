@@ -45,7 +45,8 @@ Interoperable Servers
 
 * [[Servers]]
 
-FAQ
+FAQ + Other
 ---
 
 * [[FAQ]]
+* [Who to follow, most shared, most liked... (informal stats)](https://github.com/e14n/pump.io/wiki/Who-to-follow,-most-shared,-most-liked...-%28informal-stats%29)
