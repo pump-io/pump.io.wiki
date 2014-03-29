@@ -38,3 +38,5 @@ See also: [[Libraries]]
 * [AndStatus](https://github.com/andstatus/andstatus/wiki) - Multiple pump.io and Twitter accounts. Can work offline.
 
 ## iOS
+
+* [Social Monkeys](http://www.roguemonkey.in/) - An intuitive  iOS client to manage your pump.io social activity stream.
