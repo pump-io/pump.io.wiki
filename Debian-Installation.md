@@ -195,9 +195,65 @@ You should now be able to connect to you instance via http://YOUR SUB/DOMAIN
 This will push you to https://YOUR SUB/DOMAIN thanks to '"bounce": true'
 in the config file.
 
+## Init File
+
+    #!/bin/bash
+    # /etc/init.d/pumpio
+    
+    ### BEGIN INIT INFO
+    # Provides:          pump.io
+    # Required-Start:    $remote_fs $syslog
+    # Required-Stop:     $remote_fs $syslog
+    # Default-Start:     2 3 4 5
+    # Default-Stop:      0 1 6
+    # Short-Description: starts pump.io as a background daemon
+    # Description:       Starts pump.io on boot
+    ### END INIT INFO
+
+    # Author: Bob Mottram <bob@robotics.uk.to>
+
+    #Settings
+    SERVICE='pumpio'
+    COMMAND="forever /opt/pump.io/bin/pump > /var/local/pump.io/daemon.log"
+    USERNAME='pumpio'
+    NICELEVEL=19 # from 0-19 the bigger the number, the less the impact on system resources
+    HISTORY=1024
+    INVOCATION="nice -n ${NICELEVEL} ${COMMAND}"
+    PATH='/usr/local/sbin:/usr/local/bin:/usr/bin:/sbin:/usr/sbin:/bin:/var/local/pump.io'
+    
+    pumpio_start() {
+    echo "Starting $SERVICE..."
+    su --command "screen -h ${HISTORY} -dmS ${SERVICE} ${INVOCATION}" $USERNAME
+    }
+
+    pumpio_stop() {
+    echo "Stopping $SERVICE"
+    su --command "screen -p 0 -S ${SERVICE} -X stuff "'^C'"" $USERNAME
+    }
+    
+    #Start-Stop here
+    case "$1" in
+      start)
+        pumpio_start
+        ;;
+      stop)
+        pumpio_stop
+        ;;
+      restart)
+        pumpio_stop
+        sleep 10s
+        pumpio_start
+        ;;
+        *)
+      echo "Usage: $0 {start|stop|restart}"
+      exit 1
+      ;;
+    esac
+    
+    exit 0
+
 ## To Do
 
-* Init Files
 * Updating
 * Locking down server permissions
 
