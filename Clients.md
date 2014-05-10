@@ -16,6 +16,7 @@ See also: [[Libraries]]
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
 * http://pumpstatus.jpope.org/ - Check the status and uptime of all registered Pump servers
 * http://granada.redaustral.tk/acerca.php - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish
+* http://hubub.e43.eu/ - View the Firehose aka what's happening in pump.io, in real time. Source code in https://github.com/oshepherd/hubub
 
 ## Desktop
 
