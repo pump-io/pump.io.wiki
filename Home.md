@@ -30,7 +30,7 @@ Some details for installing pump.io on different systems.
 Clients
 -------
 
-* [[Clients]] (web, desktop, Android...)
+* [[Clients]] (web, desktop, Android, iOS...)
 * [[Client strategy]]
 * [[Libraries]]
 * [[Client porting]]
