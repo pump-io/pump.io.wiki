@@ -30,6 +30,7 @@ See also: [[Libraries]]
 * [PumpMigrate](https://gitorious.org/pumpmigrate) - Move or sync contacts between pump.io accounts
 * [Choqok](http://quickgit.kde.org/?p=clones%2Fchoqok%2Fscarpino%2Fchoqok-pumpio.git) - a micro-blogging client for KDE desktop **WIP**
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
+* [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
 
 ## Android
 
