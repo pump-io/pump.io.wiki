@@ -50,3 +50,5 @@ FAQ + Other
 
 * [[FAQ]]
 * [Who to follow, most shared, most liked... (informal stats)](https://github.com/e14n/pump.io/wiki/Who-to-follow,-most-shared,-most-liked...-%28informal-stats%29)
+* Other documentation: [Understanding pump.io](http://slides.com/evanp/understanding-pumpio) by Evan Prodromou
+* Other documentation: [Introducing pump.io to Montréal JavaScripters](http://www.verbosity.ca/pumpio) by [Ryan Weal](http://weal.ca/) (with slides in PDF format)
