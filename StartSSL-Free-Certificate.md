@@ -1,4 +1,4 @@
-A [free](http://www.ebookma.com) [Class 1 certificate](http://www.startssl.com/?app=1) from StartSSL can be obtained and used with pump.io. However, an extra step is needed to prevent issues behind the scenes. This step is similar to using a [StartSSL cert with Nginx](http://www.startssl.com/?app=42).
+A free [Class 1 certificate](http://www.startssl.com/?app=1) from StartSSL can be obtained and used with pump.io. However, an extra step is needed to prevent issues behind the scenes. This step is similar to using a [StartSSL cert with Nginx](http://www.startssl.com/?app=42).
 
 * Obtain StartSSL cert at http://www.startssl.com/
 * Fetch the Class 1 intermediate Server CA certificate
