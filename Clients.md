@@ -23,7 +23,7 @@ See also: [[Libraries]]
 ## Desktop
 
 * [Dianara](http://jancoding.wordpress.com/dianara) - a Qt desktop app
-    * [MSwindows build](https://www.luisgf.es/pump/) of Dianara.
+    * [MSwindows build](https://www.luisgf.es/pump/) of Dianara. Website in Spanish, for now.
 * [Pumpa](http://saz.im/software/pumpa.html) - another Qt client under development
     * [How to](HowTo-for-building-Pumpa-on-OS-X) for building Pumpa on OS X.
 * [Pumpio-el](http://www.emacswiki.org/emacs/?action=browse;oldid=Pumpio-el;id=PumpioEl) - Pumpio client for Emacs
