@@ -23,6 +23,7 @@ See also: [[Libraries]]
 ## Desktop
 
 * [Dianara](http://jancoding.wordpress.com/dianara) - a Qt desktop app
+    * [MSwindows build](https://www.luisgf.es/pump/) of Dianara.
 * [Pumpa](http://saz.im/software/pumpa.html) - another Qt client under development
     * [How to](HowTo-for-building-Pumpa-on-OS-X) for building Pumpa on OS X.
 * [Pumpio-el](http://www.emacswiki.org/emacs/?action=browse;oldid=Pumpio-el;id=PumpioEl) - Pumpio client for Emacs
@@ -33,7 +34,6 @@ See also: [[Libraries]]
 * [Choqok](http://quickgit.kde.org/?p=clones%2Fchoqok%2Fscarpino%2Fchoqok-pumpio.git) - a micro-blogging client for KDE desktop **WIP**
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
-* [Winara](https://www.luisgf.es/pump/) - Dianara for Windows
 
 ## Android
 
