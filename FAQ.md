@@ -39,7 +39,7 @@ No. However, some [[clients]] support Markdown.
 
 <a name="publictimeline">Is there a public timeline ?</a>
 
-Well, yes and no. The web interface does not show a public timeline. Pump.io servers post the public notes from their users to [OFireHose](https://ofirehose.com/) and it is possible to obtain [a feed from there, in ActivityStreams format (JSON)](https://ofirehose.com/doc/subscribe). So [[clients]] may present a public timeline using that feed. At this moment, Puma (client for Android) and Pumpa (desktop client) show the Firehose timeline.
+Well, yes and no. The web interface does not show a public timeline. Pump.io servers post the public notes from their users to [OFireHose](https://ofirehose.com/) and it is possible to obtain [a feed from there, in ActivityStreams format (JSON)](https://ofirehose.com/doc/subscribe). So [[clients]] may present a public timeline using that feed. At this moment, Puma (client for Android) and Pumpa (desktop client) show the Firehose timeline. Web interfaces to the public timeline are in the 'Hubub' deployments (see [[Clients]]]): http://hubub.e43.eu/ , http://hubub.jpope.org/ and http://ppump.redaustral.tk/rss.php (RSS feed).
 For more information, you can visit [OFirehose.com](https://ofirehose.com/), or track [issue #656](https://github.com/e14n/pump.io/issues/656).
 
 <a name="groups">Are there groups like in StatusNet ?</a>
