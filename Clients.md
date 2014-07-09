@@ -18,7 +18,7 @@ See also: [[Libraries]]
 * http://granada.redaustral.tk/acerca.php - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish
 * http://hubub.e43.eu/ - View the Firehose aka what's happening in pump.io, in real time. Source code in https://github.com/oshepherd/hubub . Other deployments: http://hubub.jpope.org/ 
 * https://wald.intevation.org/projects/pumpbridge/ - Connects pump.io to facebook and googleplus
-* https://gitorious.org/ppump - Ppump: RSS Feed of the Firehost. Live instances at http://ppump.redaustral.tk/rss.php and https://pump.mamalibre.com.ar/ 
+* https://gitorious.org/ppump - Ppump: RSS Feed of the Firehose. Live instances at http://ppump.redaustral.tk/rss.php and https://pump.mamalibre.com.ar/ 
 
 ## Desktop
 
