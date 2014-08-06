@@ -1,7 +1,8 @@
 If you'd like to build [Pumpa](http://saz.im/software/pumpa.html) for yourself on OS X, just follow these steps
 
 * Install [Homebrew](http://mxcl.github.io/homebrew/), it's basically one command you have to paste into Terminal.app. This will take a while, so go and grab a coffee.
-* To build Pumpa, you need [QT](http://qt-project.org) and [QJson](http://qjson.sourceforge.net). Those are installed via home-brew if you enter `brew install qt qjson` in Terminal.app. Finish your coffee, this will take a (shorter) while.
+* To build Pumpa, you need [QT](http://qt-project.org), [QJson](http://qjson.sourceforge.net), [GNU Aspell](http://aspell.net) and [Tidy](http://tidy.sourceforge.net). Those are installed via home-brew if you enter `brew install qt qjson aspell homebrew/dupes/tidy` in Terminal.app. Finish your coffee, this will take a (shorter) while.
+* According to [Stephen Sekula](https://hub.polari.us/steve/note/nZwTcxqRQH6tJmA2p70NDA), one needs to set an environment variable for a successful build. Add `export LIBRARY_PATH=/usr/local/lib/` to your `.bashrc`-file. Then restart Terminal.app.
 * Still in Terminal.app, `cd` to the directory where you save your code and dev-files.
 * Clone the Pumpa repository with `git clone git://gitorious.org/pumpa/pumpa.git`
 * Enter `cd pumpa;qmake;make;open .` to build Pumpa from source and to open the directory in Finder.app.
