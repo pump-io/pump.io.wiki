@@ -34,6 +34,8 @@ See also: [[Libraries]]
 * [Choqok](http://quickgit.kde.org/?p=clones%2Fchoqok%2Fscarpino%2Fchoqok-pumpio.git) - a micro-blogging client for KDE desktop **WIP**
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
+* [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts. ALPHA release.
+
 
 ## Android
 
