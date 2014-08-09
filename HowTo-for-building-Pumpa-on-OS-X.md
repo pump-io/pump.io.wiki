@@ -10,7 +10,7 @@ If you'd like to build [Pumpa](http://saz.im/software/pumpa.html) for yourself o
 * After you re-open Terminal.app, `cd` to the directory where you want to save the pumpa source code.
 * Clone the Pumpa repository with `git clone git://gitorious.org/pumpa/pumpa.git`
 * Enter `cd pumpa;qmake;make;open .` to build Pumpa from source and to open the directory in Finder.app.
-* Should pumpa fail to build with [an error about something gone amiss with TidyBuffer](http://cl.ly/WwyM), you can disable tidy (you'll loose the ability to post raw HTML) with `qmake CONFIG+=notidy` followed by `make`
+* Should pumpa fail to build with [an error about something gone amiss with TidyBuffer](http://cl.ly/WwyM), you can disable tidy (you'll loose the ability to post raw HTML) with `qmake CONFIG+=notidy` and build again with `make`.
 * You should now have a pumpa.app in the directory of your choice.
   Move this app to ~/Applications and have fun as specified below.
 
