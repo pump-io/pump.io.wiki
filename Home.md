@@ -25,7 +25,7 @@ Some details for installing pump.io on different systems.
 * [[Installation on Amazon EC2 (Ubuntu)]]
 * [[Spam filter]]
 * [[StartSSL Free Certificate]]
-* Rasperry Pi - [Fewer details](http://jacksenechal.com/2013/06/16/nodejs-on-raspberry-pi.html) or [More Details](http://jrobb.org/blog/2013/08/01/raspberry-pi-pump-server/)
+* Rasperry Pi - [Fewer details](http://jacksenechal.com/2013/06/16/nodejs-on-raspberry-pi.html) or [More Details](http://jrobb.org/raspberry-pi-pump-server.html)
 
 Clients
 -------
