@@ -17,7 +17,7 @@ See also: [[Libraries]]
 * http://pumpstatus.jpope.org/ - Check the status and uptime of all registered Pump servers
 * https://www.autistici.org/granada/acerca.php - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish. Other deployments: http://granada.mamalibre.com.ar/
 * http://hubub.e43.eu/ - View the Firehose aka what's happening in pump.io, in real time. Source code in https://github.com/oshepherd/hubub . Other deployments: http://hubub.jpope.org/ 
-* https://wald.intevation.org/projects/pumpbridge/ - Connects pump.io to facebook and googleplus
+* https://pumpbridge.me/ - Connects pump.io to facebook and googleplus. Source code at https://wald.intevation.org/projects/pumpbridge/
 * https://gitorious.org/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instances at https://pump.mamalibre.com.ar/ and https://www.inventati.org/ppump/
 
 ## Desktop
