@@ -6,7 +6,9 @@
 
 * Users known by pump.jope.org instance: [Directory (alphabetic)](https://static.jpope.org/users.html) Maybe you know somebody looking at their nicknames.
 
-* Once you follow some people, keep an eye on the "Meanwhile" feed. There, you can see who your friends are following, too.
+* Users listed in the user directory of one of the **PPump** services, such as https://www.inventati.org/ppump/usuarios/
+
+* Once you are following some people, keep an eye on the "Meanwhile" feed. There, you can see who your friends are following, too.
 
 # Most shared, most liked, most followed
 
