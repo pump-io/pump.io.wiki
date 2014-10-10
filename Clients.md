@@ -35,6 +35,7 @@ See also: [[Libraries]]
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
 * [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts. ALPHA release.
+* [Manivela](http://wiki.redaustral.tk/wikka.php?wakka=Manivela) - command line client written in PHP. Documentation in Spanish. Source code in [https://gitorious.org/manivela](https://gitorious.org/manivela)
 
 
 ## Android
