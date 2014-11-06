@@ -1,0 +1,16 @@
+Pump.io is a decentralized/federated social network, composed by many servers, where users can choose where to sign up for an account, and communicate from Pump users from any other public Pump.io server.
+
+It's currently under construction, but there are many things that can be done already. You can follow people, post notes and images, and like, share or reply to other people's posts.
+
+When you register, you'll be in front of the default web interface, but that's just the door. You can choose to interact with the Pump network using this web interface, or you can install a desktop client (or *app*), a mobile client, or interact from 3rd party web services of different kinds. Here's a [comprehensive list of clients and services](https://github.com/e14n/pump.io/wiki/Clients).
+
+
+
+These are some other guides explaining how Pump.io works, how to get started, and providing usage tips by users:
+
+* [Getting Started With Pump.io](http://polari.us/dokuwiki/doku.php?id=gettingstartedwithpumpio) by [Stephen Sekula](https://hub.polari.us/steve)
+* [Who to follow, most shared, most liked... (informal stats)](https://github.com/e14n/pump.io/wiki/Who-to-follow,-most-shared,-most-liked...-%28informal-stats%29)
+* [Some tips for a better experience using the Pump.io network](https://communicationfreedom.wordpress.com/2014/03/17/pump-io-tips/) by [@jankusanagi](https://identi.ca/jankusanagi)
+* [[FAQ]]
+* Other documentation: [Understanding pump.io](http://slides.com/evanp/understanding-pumpio) by Evan Prodromou
+* Other documentation: [Introducing pump.io to Montréal JavaScripters](http://www.verbosity.ca/pumpio) by [Ryan Weal](http://weal.ca/) (with slides in PDF format)
