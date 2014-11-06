@@ -48,7 +48,7 @@ Interoperable Servers
 FAQ + Other
 ---
 
-* [[User Guides]]
+* [[User Guide]]
 * [[FAQ]]
 * [Who to follow, most shared, most liked... (informal stats)](https://github.com/e14n/pump.io/wiki/Who-to-follow,-most-shared,-most-liked...-%28informal-stats%29)
 * [Some tips for a better experience using the Pump.io network](https://communicationfreedom.wordpress.com/2014/03/17/pump-io-tips/) by [@jankusanagi](https://identi.ca/jankusanagi)
