@@ -1,4 +1,4 @@
-Pump.io is a decentralized/federated social network, composed by many servers, where users can choose where to sign up for an account, and communicate from Pump users from any other public Pump.io server.
+Pump.io is a decentralized/federated social network, composed by many servers, where users can choose where to sign up for an account, and communicate with Pump users from any other public Pump.io server.
 
 It's currently under construction, but there are many things that can be done already. You can follow people, post notes and images, and like, share or reply to other people's posts.
 
