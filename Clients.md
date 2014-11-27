@@ -14,6 +14,7 @@ See also: [[Libraries]]
 * https://ofirehose.com/ - The pump network firehose
 * http://brdcst.it/ - Broadcast your blog, µblog, etc feeds to your social networks, including pump.io
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
+* https://rss.io.jpope.org/ - Alternate for pump2rss.com
 * http://pumpiostatus.website - Check the status and uptime of all registered Pump servers
 * https://www.autistici.org/granada/acerca.php - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish. Other deployments: http://granada.mamalibre.com.ar/
 * http://hubub.e43.eu/ - View the Firehose aka what's happening in pump.io, in real time. Source code in https://github.com/oshepherd/hubub . Other deployments: http://hubub.jpope.org/ and https://hubub.polari.us/
