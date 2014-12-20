@@ -55,3 +55,4 @@ FAQ + Other
 * [Getting Started With Pump.io](http://polari.us/dokuwiki/doku.php?id=gettingstartedwithpumpio) by [Stephen Sekula](https://hub.polari.us/steve)
 * Other documentation: [Understanding pump.io](http://slides.com/evanp/understanding-pumpio) by Evan Prodromou
 * Other documentation: [Introducing pump.io to Montréal JavaScripters](http://www.verbosity.ca/pumpio) by [Ryan Weal](http://weal.ca/) (with slides in PDF format)
+* Talk in Spanish about pump.io [@larjona](https://identi.ca/larjona): [pump.ogg](http://comercioetico.net/deface1/pump.ogg) - [mirror](http://media.larjona.net/u/larjona/m/charla-sobre-pump-io-en-findenegro-2014-elbinario-net/)
