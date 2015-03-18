@@ -21,6 +21,14 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Kolab Groupware](https://identi.ca/kolaborg): Kolab is a FreeSoftware personal information management solution and groupware.
 * [Jolla](https://identi.ca/jolla): Jolla is developing mobile devices and the SailfishOS based on MeeGo and MerProject open source projects.
 * [Software Freedom Conservancy](https://identi.ca/conservancy): The Software Freedom Conservancy is a non-profit, 501(c)(3) organizational home for FLOSS projects.
+* [W3C (World Wide Web Consortium)](https://identi.ca/w3c): The World Wide Web Consortium develops interoperable technologies (specs, guidelines, software, tools) to lead the Web to its full potential.
+* [Wikidata](https://identi.ca/wikidata): The free knowledge base that anyone can edit.
+* [Debian Art]([https://identi.ca/debianart): DebianArt.org is a repository of artwork done for Debian and compatible with Debian Policy.
+* [KDE Sysadmin](https://identi.ca/kdesysadmin): Service Updates about the KDE infrastructure.
+* [Kontalk Network](https://identi.ca/kontalknet): News feed and real-time status by the kontalk.net network.
+* [Digital Freedom Foundation](https://identi.ca/dff): DFF (formerly SFI) is the non-profit at the origin of SFD, HFD, CFD and now EFD.
+* [F-Droid](https://identi.ca/fdroid): F-Droid is a robot with a passion for Free and Open Source Software (FOSS) on the Android platform.
+* [The Tor Project, Inc.](https://identi.ca/torproject): Anonymity Online.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
 
 
@@ -59,6 +67,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [OpenOffice ES](https://identi.ca/openofficees): Web en español no oficial de la suite ofimática Apache OpenOffice.
 * [Goteo. Crowdfunding the commons](https://identi.ca/goteofunding): Financiación colectiva para el beneficio colectivo (procomún).
 * [BancodeLecturas](https://fmrl.me/BancodeLecturas): Proyecto a favor de la cultura libre.
+* [Juegos GNU/Linux](https://mipump.es/gnulinuxgames): Juegos de software libre y código abierto para GNU/Linux.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, jabber, pump.io...
 
 
