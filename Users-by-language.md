@@ -4,29 +4,40 @@ You can add yourself, or ask someone (via Pump.io, jabber, IRC...) to add you.
 If you know of some organization, such as the FSF or April.org, you can add them without asking, since they're public entities ;)
 
 
+# Catalan - Català
+* [OSM en catala](https://hotpump.net/OSMcatala): Comunitat catalana d'OpenStreetMap.
+
+
 # English
 * [FSF](https://microca.st/fsf): Fighting for essential freedoms for computer users since 1985.
- 
+* [Debian Project](https://identi.ca/debian): Making the universal operating system, free as in freedom.
+* [The Chakra Project](https://identi.ca/thechakraproject): Chakra is a Linux distribution, a free software project created by people who like the KISS principles & the elegance of the Plasma Desktop.
+* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io...
 
-# French
+
+# French - Français
 * [April.org](https://identi.ca/aprilorg): L'April est un acteur majeur de la promotion et de la défense du Logiciel Libre.
 
 
-# German
+# German - Deutsch
 * [Ubuntu Users](https://identi.ca/ubuntuusers): Nachrichten von Ikhaya: Ikhaya ist der Nachrichtenblog von ubuntuusers mit Nachrichten rund um Ubuntu, Linux und Open Source.
 
 
-# Italian
+# Italian - Italiano
 
 
-# Polish
+# Polish - Polski
 
 
-# Portuguese
+# Portuguese - Português
 
 
-# Spanish
+# Russian - русский
 
+
+# Spanish - Español
+* [ElBinario](https://pumpdog.me/elbinario): Diario independiente copyleft.
+* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io...
 
 
 (WIP...)
