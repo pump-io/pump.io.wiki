@@ -37,6 +37,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 # Spanish - Español
 * [ElBinario](https://pumpdog.me/elbinario): Diario independiente copyleft.
+* [OpenOffice ES](https://identi.ca/openofficees): Web en español no oficial de la suite ofimática Apache OpenOffice
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io...
 
 
