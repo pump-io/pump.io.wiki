@@ -11,6 +11,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 # English
 * [FSF](https://microca.st/fsf): Fighting for essential freedoms for computer users since 1985.
+* [FSF Status][https://pumprock.net/fsfstatus]: This is the FSF out of band notification account. We post notification of service outages - planned and unplanned - here.
 * [Debian Project](https://identi.ca/debian): Making the universal operating system, free as in freedom.
 * [The Chakra Project](https://identi.ca/thechakraproject): Chakra is a Linux distribution, a free software project created by people who like the KISS principles & the elegance of the Plasma Desktop.
 * [H-Node](https://pumprock.net/h-node): The h-node project has been created to help the free software movement by creating an archive of all the hardware that can work with a fully free operating system.
@@ -40,6 +41,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Fair Vote Canada Waterloo Region Chapter](https://identi.ca/fairvotewrc): The aims and objectives of the Chapter are to support the goals of Fair Vote Canada and its multi-partisan, citizen-based campaign, to provide a means for people in Waterloo Region to...
 * [TOL](https://microca.st/tol): Free and Open-Source Multiplayer FPS game. Follow to be informed about events and new releases.
 * [DAVdroid](https://fmrl.me/davdroid): Android app.
+
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user...
 
 
@@ -52,9 +54,16 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [openSUSE_FR](https://identi.ca/opensusefr): openSUSE français.
 
 
+
+# Galician - Galego
+* [equopiratasvigo](https://mipump.es/equopiratasvigo): Equo Pontevedra.
+
+
+
 # German - Deutsch
 * [Ubuntu Users](https://identi.ca/ubuntuusers): Nachrichten von Ikhaya: Ikhaya ist der Nachrichtenblog von ubuntuusers mit Nachrichten rund um Ubuntu, Linux und Open Source.
-* [FSFE Fellowship-Gruppe Rhein/Main](https://hotpump.net/fsferm): Fellowship-Gruppe Rhein/Main der Free Software Foundation Europe
+* [FSFE Fellowship-Gruppe Rhein/Main](https://hotpump.net/fsferm): Fellowship-Gruppe Rhein/Main der Free Software Foundation Europe.
+* [Hotelportal-Aschaffenburg](https://pumpit.info/Hotelportal-Aschaffenburg): Auf unseren Seiten finden Sie eine Hotelsuche, Hotelangebote, Tips zu Sehenswürdigkeiten und noch viele, weitere und wichtige Touristinformationen für die Region Aschaffenburg.
 
 
 
@@ -86,7 +95,9 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [gnulinuxvagos](https://hotpump.net/gnulinuxvagos): Comunidad Española de usuarios GNU/Linux donde podrás informarte, compartir experiencias, recibir soporte, estar al tanto de las últimas noticias y más.
 * [Colectivo Montaraz](https://identi.ca/fundamontaraz): Colectivo de trabajo revolucionario.
 * [GILA Grupo de Intervención](https://pumpdog.me/intervienegila): Analista de agujeros financieros y teleoperadora en mis ratos libres. Lo que más me gusta es enredar, siempre que no haya un buen cocido a mano, por supuesto.
+
 * [Panko](https://identi.ca/panko): Hey! babe, take a walk on De-bian side!
+* [Adrián Perales](https://pumprock.net/aperalesf): Hablo de educación, cultura e informática, entre otros temas.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 
 
