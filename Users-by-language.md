@@ -35,7 +35,11 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [CitizenWeb Project](https://identi.ca/cznweb): Fighting for a free, secure, & decentralized Internet. Guides & software projects to help you kick your Google habit.
 * [iloveubuntu.net](https://identi.ca/iloveubuntu): Ubuntu blog.
 * [OpenHatch](https://identi.ca/openhatch): Our goal is to increase diversity and participation in open source communities.
-* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
+* [Kexi](https://identi.ca/kexi): Visual database apps creator, Free / Open Source app similar to Microsoft Access or Filemaker. A proud member of the KDE and Calligra community.
+* [GNU MediaGoblin](https://identi.ca/mediagoblin): Making the world a better place through free software, decentralized, autonomous media hosting.
+* [Fair Vote Canada Waterloo Region Chapter](https://identi.ca/fairvotewrc): The aims and objectives of the Chapter are to support the goals of Fair Vote Canada and its multi-partisan, citizen-based campaign, to provide a means for people in Waterloo Region to...
+* [TOL](https://microca.st/tol): Free and Open-Source Multiplayer FPS game. Follow to be informed about events and new releases.
+* [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user...
 
 
 
@@ -43,7 +47,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [April.org](https://identi.ca/aprilorg): L'April est un acteur majeur de la promotion et de la défense du Logiciel Libre.
 * [FSFE - France](https://identi.ca/fsfefrance): Équipe française de la Free Software Foundation Europe.
 * [RegardsCitoyens.org](https://identi.ca/regardscitoyens): Le collectif Regards Citoyens est une association constituée de citoyens de tous âges et régions qui se sont rencontrés sur Internet dans un désir commun de proposer un accès simplifié au fonctionnement de nos institutions démocratiques à partir des informations publiques.
-
+* [Association Oisux](https://identi.ca/oisux): promotion des logiciels et systèmes d'exploitation libres dans l'Oise.
 
 
 # German - Deutsch
@@ -75,7 +79,10 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [BancodeLecturas](https://fmrl.me/BancodeLecturas): Proyecto a favor de la cultura libre.
 * [Juegos GNU/Linux](https://mipump.es/gnulinuxgames): Juegos de software libre y código abierto para GNU/Linux.
 * [Proyecto WWW](https://identi.ca/proyectowww): Brindar conocimientos actuales y herramientas que permitan mejorar la toma de decisiones frente a problemas específicos.
-* [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, jabber, pump.io...
+* [Radio Liberación](https://identi.ca/radioliberacion): Somos una emisora streaming dedicada a la difusión de temas relacionados con la Liberación Animal, de la Tierra, Revolución Social y demás.
+* [Poetas](https://pumprock.net/poetas): De cuando en cuando, pequeños versos de famosos poetas. Esta cuenta no es un bot, y tampoco garantiza responder a los comentarios.
+* [Panko](https://identi.ca/panko): Hey! babe, take a walk on De-bian side!
+* [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 
 
 
