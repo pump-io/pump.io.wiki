@@ -6,7 +6,7 @@ If you don't have a Pump account yet, [click here for some help](http://polari.u
 
 When you [register](http://polari.us/dokuwiki/doku.php?id=gettingstartedwithpumpio#getting_an_account_on_pumpio), you'll be in front of the default web interface, but that's just the door. You can choose to interact with the Pump network using this web interface, or you can install a desktop client (or *app*), a mobile client, or interact from 3rd party web services of different kinds. Here's a [comprehensive list of clients and services](https://github.com/e14n/pump.io/wiki/Clients).
 
-One of the first things you'll want to do is start following some people. Here's [some info about that](https://github.com/e14n/pump.io/wiki/Who-to-follow,-most-shared,-most-liked...-%28informal-stats%29).
+One of the first things you'll want to do is start following some people. Here's [some info about that](https://github.com/e14n/pump.io/wiki/Who-to-follow,-most-shared,-most-liked...-%28informal-stats%29). Check out [this list of users by language](https://github.com/e14n/pump.io/wiki/Users-by-language), where you can also add yourself.
 
 But before that, it would be really useful to fill in some data in your profile, and uploading an avatar.
 Saying something about yourself in the Bio helps people find you, and makes it more likely that people with similar interests will follow you, so it makes starting interacting with people easier and faster.
