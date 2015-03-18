@@ -29,6 +29,12 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Digital Freedom Foundation](https://identi.ca/dff): DFF (formerly SFI) is the non-profit at the origin of SFD, HFD, CFD and now EFD.
 * [F-Droid](https://identi.ca/fdroid): F-Droid is a robot with a passion for Free and Open Source Software (FOSS) on the Android platform.
 * [The Tor Project, Inc.](https://identi.ca/torproject): Anonymity Online.
+* [Libravatar](https://identi.ca/libravatar): Freeing the web, one face at a time!
+* [Question Copyright](https://identi.ca/qco): See http://QuestionCopyright.org/
+* [Gitorious.org](https://identi.ca/gitorious): Gitorious provides open source infrastructure for hosting open source projects that use Git.
+* [CitizenWeb Project](https://identi.ca/cznweb): Fighting for a free, secure, & decentralized Internet. Guides & software projects to help you kick your Google habit.
+* [iloveubuntu.net](https://identi.ca/iloveubuntu): Ubuntu blog.
+* [OpenHatch](https://identi.ca/openhatch): Our goal is to increase diversity and participation in open source communities.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
 
 
@@ -68,6 +74,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Goteo. Crowdfunding the commons](https://identi.ca/goteofunding): Financiación colectiva para el beneficio colectivo (procomún).
 * [BancodeLecturas](https://fmrl.me/BancodeLecturas): Proyecto a favor de la cultura libre.
 * [Juegos GNU/Linux](https://mipump.es/gnulinuxgames): Juegos de software libre y código abierto para GNU/Linux.
+* [Proyecto WWW](https://identi.ca/proyectowww): Brindar conocimientos actuales y herramientas que permitan mejorar la toma de decisiones frente a problemas específicos.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, jabber, pump.io...
 
 
