@@ -54,7 +54,7 @@ FAQ + Other
 * [Some tips for a better experience using the Pump.io network](https://communicationfreedom.wordpress.com/2014/03/17/pump-io-tips/) by [@jankusanagi](https://identi.ca/jankusanagi)
 * [Getting Started With Pump.io](http://polari.us/dokuwiki/doku.php?id=gettingstartedwithpumpio) by [Stephen Sekula](https://hub.polari.us/steve)
 * [If your pump.io server is identi.ca...](https://identi.ca/jankusanagi/note/IpfiW7kBQYuXt6H7odMzQQ) (info about changes after identi.ca migrated from StatusNet to Pump.io)
-* [[Users-by-language]]
+* [[Users-by-language]]. A list of some users, grouped by their main language. You can add yourself to it, or ask to be added.
 * Other documentation: [Understanding pump.io](http://slides.com/evanp/understanding-pumpio) by Evan Prodromou
 * Other documentation: [Introducing pump.io to Montréal JavaScripters](http://www.verbosity.ca/pumpio) by [Ryan Weal](http://weal.ca/) (with slides in PDF format)
 * Talk in Spanish about pump.io [@larjona](https://identi.ca/larjona): [pump.ogg](http://comercioetico.net/deface1/pump.ogg) - [mirror](http://media.larjona.net/u/larjona/m/charla-sobre-pump-io-en-findenegro-2014-elbinario-net/)
