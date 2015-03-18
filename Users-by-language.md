@@ -18,6 +18,9 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [ChicagoLUG](https://identi.ca/chicagolug): The Chicago GNU / Linux User Group.
 * [Launchpad.net status](https://identi.ca/launchpadstatus): Service-affecting issues that are happening now or in the next 48 hours.
 * [Defective by Design](https://microca.st/dbd): Supporters of the Defective By Design campaign against Digital Restrictions Management (DRM).
+* [Kolab Groupware](https://identi.ca/kolaborg): Kolab is a FreeSoftware personal information management solution and groupware.
+* [Jolla](https://identi.ca/jolla): Jolla is developing mobile devices and the SailfishOS based on MeeGo and MerProject open source projects.
+* [Software Freedom Conservancy](https://identi.ca/conservancy): The Software Freedom Conservancy is a non-profit, 501(c)(3) organizational home for FLOSS projects.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
 
 
@@ -25,11 +28,13 @@ If you know of some organization, such as the FSF or April.org, you can add them
 # French - Français
 * [April.org](https://identi.ca/aprilorg): L'April est un acteur majeur de la promotion et de la défense du Logiciel Libre.
 * [FSFE - France](https://identi.ca/fsfefrance): Équipe française de la Free Software Foundation Europe.
+* [RegardsCitoyens.org](https://identi.ca/regardscitoyens): Le collectif Regards Citoyens est une association constituée de citoyens de tous âges et régions qui se sont rencontrés sur Internet dans un désir commun de proposer un accès simplifié au fonctionnement de nos institutions démocratiques à partir des informations publiques.
 
 
 
 # German - Deutsch
 * [Ubuntu Users](https://identi.ca/ubuntuusers): Nachrichten von Ikhaya: Ikhaya ist der Nachrichtenblog von ubuntuusers mit Nachrichten rund um Ubuntu, Linux und Open Source.
+* [FSFE Fellowship-Gruppe Rhein/Main](https://hotpump.net/fsferm): Fellowship-Gruppe Rhein/Main der Free Software Foundation Europe
 
 
 
@@ -51,9 +56,10 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 # Spanish - Español
 * [ElBinario](https://pumpdog.me/elbinario): Diario independiente copyleft.
-* [OpenOffice ES](https://identi.ca/openofficees): Web en español no oficial de la suite ofimática Apache OpenOffice
+* [OpenOffice ES](https://identi.ca/openofficees): Web en español no oficial de la suite ofimática Apache OpenOffice.
 * [Goteo. Crowdfunding the commons](https://identi.ca/goteofunding): Financiación colectiva para el beneficio colectivo (procomún).
-* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
+* [BancodeLecturas](https://fmrl.me/BancodeLecturas): Proyecto a favor de la cultura libre.
+* [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, jabber, pump.io...
 
 
 
