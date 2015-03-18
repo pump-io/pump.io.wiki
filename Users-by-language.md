@@ -5,40 +5,51 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 
 # Catalan - Català
-* [OSM en catala](https://hotpump.net/OSMcatala): Comunitat catalana d'OpenStreetMap.
+* [OSM en català](https://hotpump.net/OSMcatala): Comunitat catalana d'OpenStreetMap.
+
 
 
 # English
 * [FSF](https://microca.st/fsf): Fighting for essential freedoms for computer users since 1985.
 * [Debian Project](https://identi.ca/debian): Making the universal operating system, free as in freedom.
 * [The Chakra Project](https://identi.ca/thechakraproject): Chakra is a Linux distribution, a free software project created by people who like the KISS principles & the elegance of the Plasma Desktop.
-* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io...
+* [H-Node](https://pumprock.net/h-node): The h-node project has been created to help the free software movement by creating an archive of all the hardware that can work with a fully free operating system.
+* [Free as in Freedom](https://identi.ca/faif): Free as in Freedom is a bi-weekly oggcast hosted by @bkuhn & @kaz covering legal, policy, & other issues in the software freedom community.
+* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
+
 
 
 # French - Français
 * [April.org](https://identi.ca/aprilorg): L'April est un acteur majeur de la promotion et de la défense du Logiciel Libre.
 
 
+
 # German - Deutsch
 * [Ubuntu Users](https://identi.ca/ubuntuusers): Nachrichten von Ikhaya: Ikhaya ist der Nachrichtenblog von ubuntuusers mit Nachrichten rund um Ubuntu, Linux und Open Source.
+
 
 
 # Italian - Italiano
 
 
+
 # Polish - Polski
+
 
 
 # Portuguese - Português
 
 
+
 # Russian - русский
+
 
 
 # Spanish - Español
 * [ElBinario](https://pumpdog.me/elbinario): Diario independiente copyleft.
 * [OpenOffice ES](https://identi.ca/openofficees): Web en español no oficial de la suite ofimática Apache OpenOffice
-* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io...
+* [JanKusanagi](https://identi.ca/jankusanagi): GNU, jabber, pump.io user...
+
 
 
 (WIP...)
