@@ -24,7 +24,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Software Freedom Conservancy](https://identi.ca/conservancy): The Software Freedom Conservancy is a non-profit, 501(c)(3) organizational home for FLOSS projects.
 * [W3C (World Wide Web Consortium)](https://identi.ca/w3c): The World Wide Web Consortium develops interoperable technologies (specs, guidelines, software, tools) to lead the Web to its full potential.
 * [Wikidata](https://identi.ca/wikidata): The free knowledge base that anyone can edit.
-* [Debian Art]([https://identi.ca/debianart): DebianArt.org is a repository of artwork done for Debian and compatible with Debian Policy.
+* [Debian Art](https://identi.ca/debianart): DebianArt.org is a repository of artwork done for Debian and compatible with Debian Policy.
 * [KDE Sysadmin](https://identi.ca/kdesysadmin): Service Updates about the KDE infrastructure.
 * [Kontalk Network](https://identi.ca/kontalknet): News feed and real-time status by the kontalk.net network.
 * [Digital Freedom Foundation](https://identi.ca/dff): DFF (formerly SFI) is the non-profit at the origin of SFD, HFD, CFD and now EFD.
