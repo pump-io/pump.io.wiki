@@ -11,7 +11,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 # English
 * [FSF](https://microca.st/fsf): Fighting for essential freedoms for computer users since 1985.
-* [FSF Status][https://pumprock.net/fsfstatus]: This is the FSF out of band notification account. We post notification of service outages - planned and unplanned - here.
+* [FSF Status](https://pumprock.net/fsfstatus): This is the FSF out of band notification account. We post notification of service outages - planned and unplanned - here.
 * [Debian Project](https://identi.ca/debian): Making the universal operating system, free as in freedom.
 * [The Chakra Project](https://identi.ca/thechakraproject): Chakra is a Linux distribution, a free software project created by people who like the KISS principles & the elegance of the Plasma Desktop.
 * [H-Node](https://pumprock.net/h-node): The h-node project has been created to help the free software movement by creating an archive of all the hardware that can work with a fully free operating system.
