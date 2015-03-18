@@ -39,6 +39,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [GNU MediaGoblin](https://identi.ca/mediagoblin): Making the world a better place through free software, decentralized, autonomous media hosting.
 * [Fair Vote Canada Waterloo Region Chapter](https://identi.ca/fairvotewrc): The aims and objectives of the Chapter are to support the goals of Fair Vote Canada and its multi-partisan, citizen-based campaign, to provide a means for people in Waterloo Region to...
 * [TOL](https://microca.st/tol): Free and Open-Source Multiplayer FPS game. Follow to be informed about events and new releases.
+* [DAVdroid](https://fmrl.me/davdroid): Android app.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user...
 
 
@@ -48,6 +49,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [FSFE - France](https://identi.ca/fsfefrance): Équipe française de la Free Software Foundation Europe.
 * [RegardsCitoyens.org](https://identi.ca/regardscitoyens): Le collectif Regards Citoyens est une association constituée de citoyens de tous âges et régions qui se sont rencontrés sur Internet dans un désir commun de proposer un accès simplifié au fonctionnement de nos institutions démocratiques à partir des informations publiques.
 * [Association Oisux](https://identi.ca/oisux): promotion des logiciels et systèmes d'exploitation libres dans l'Oise.
+* [openSUSE_FR](https://identi.ca/opensusefr): openSUSE français.
 
 
 # German - Deutsch
@@ -81,6 +83,9 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Proyecto WWW](https://identi.ca/proyectowww): Brindar conocimientos actuales y herramientas que permitan mejorar la toma de decisiones frente a problemas específicos.
 * [Radio Liberación](https://identi.ca/radioliberacion): Somos una emisora streaming dedicada a la difusión de temas relacionados con la Liberación Animal, de la Tierra, Revolución Social y demás.
 * [Poetas](https://pumprock.net/poetas): De cuando en cuando, pequeños versos de famosos poetas. Esta cuenta no es un bot, y tampoco garantiza responder a los comentarios.
+* [gnulinuxvagos](https://hotpump.net/gnulinuxvagos): Comunidad Española de usuarios GNU/Linux donde podrás informarte, compartir experiencias, recibir soporte, estar al tanto de las últimas noticias y más.
+* [Colectivo Montaraz](https://identi.ca/fundamontaraz): Colectivo de trabajo revolucionario.
+* [GILA Grupo de Intervención](https://pumpdog.me/intervienegila): Analista de agujeros financieros y teleoperadora en mis ratos libres. Lo que más me gusta es enredar, siempre que no haya un buen cocido a mano, por supuesto.
 * [Panko](https://identi.ca/panko): Hey! babe, take a walk on De-bian side!
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 
