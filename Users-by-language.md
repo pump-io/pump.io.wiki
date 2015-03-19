@@ -41,6 +41,8 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Fair Vote Canada Waterloo Region Chapter](https://identi.ca/fairvotewrc): The aims and objectives of the Chapter are to support the goals of Fair Vote Canada and its multi-partisan, citizen-based campaign, to provide a means for people in Waterloo Region to...
 * [TOL](https://microca.st/tol): Free and Open-Source Multiplayer FPS game. Follow to be informed about events and new releases.
 * [DAVdroid](https://fmrl.me/davdroid): Android app.
+* [The Linux Foundation](https://identi.ca/linuxfoundation): The Linux Foundation is a nonprofit consortium dedicated to fostering the growth of Linux.
+* [AndStatus Project](https://identi.ca/andstatus): Open Source community based project, creating AndStatus application.
 
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user...
 
@@ -101,6 +103,10 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Colectivo Montaraz](https://identi.ca/fundamontaraz): Colectivo de trabajo revolucionario.
 * [GILA Grupo de Intervención](https://pumpdog.me/intervienegila): Analista de agujeros financieros y teleoperadora en mis ratos libres. Lo que más me gusta es enredar, siempre que no haya un buen cocido a mano, por supuesto.
 * [Linux Spain](https://identi.ca/linuxspain): Info, Noticias y Recursos.
+* [KDE España](https://microca.st/kde-espana): Asociación KDE España.
+* [ElOtroLado.net](https://identi.ca/elotrolado): Consolas, videojuegos, nuevas tecnologías y actualidad internauta.
+* [Bitácora Digital de Vídeos de Libre Distribución](https://hotpump.net/bdvld): Vídeos con licencia tipo copyleft.
+* [Blogdrake](https://identi.ca/blogdrake): Blog sobre Mandriva/Mageia.
 
 * [Panko](https://identi.ca/panko): Hey! babe, take a walk on De-bian side!
 * [Adrián Perales](https://pumprock.net/aperalesf): Hablo de educación, cultura e informática, entre otros temas.
