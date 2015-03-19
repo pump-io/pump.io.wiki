@@ -46,6 +46,10 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 
 
+# Finnish - Suomi (?)
+
+
+
 # French - Français
 * [April.org](https://identi.ca/aprilorg): L'April est un acteur majeur de la promotion et de la défense du Logiciel Libre.
 * [FSFE - France](https://identi.ca/fsfefrance): Équipe française de la Free Software Foundation Europe.
@@ -56,6 +60,7 @@ If you know of some organization, such as the FSF or April.org, you can add them
 
 
 # Galician - Galego
+* [PiratasdeGalicia](https://pumpity.net/PiratasdeGalicia): Piratas de Galicia (PIRATA.GAL) é un partido político herdeiro do Partido Pirata de Suecia.
 * [equopiratasvigo](https://mipump.es/equopiratasvigo): Equo Pontevedra.
 
 
@@ -102,6 +107,9 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [Ezeq](https://identi.ca/tioeze): Usuario de Software libre desde hace mucho.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 
+
+
+# Swedish - Svenska
 
 
 (WIP...)
