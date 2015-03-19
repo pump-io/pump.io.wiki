@@ -95,9 +95,11 @@ If you know of some organization, such as the FSF or April.org, you can add them
 * [gnulinuxvagos](https://hotpump.net/gnulinuxvagos): Comunidad Española de usuarios GNU/Linux donde podrás informarte, compartir experiencias, recibir soporte, estar al tanto de las últimas noticias y más.
 * [Colectivo Montaraz](https://identi.ca/fundamontaraz): Colectivo de trabajo revolucionario.
 * [GILA Grupo de Intervención](https://pumpdog.me/intervienegila): Analista de agujeros financieros y teleoperadora en mis ratos libres. Lo que más me gusta es enredar, siempre que no haya un buen cocido a mano, por supuesto.
+* [Linux Spain](https://identi.ca/linuxspain): Info, Noticias y Recursos.
 
 * [Panko](https://identi.ca/panko): Hey! babe, take a walk on De-bian side!
 * [Adrián Perales](https://pumprock.net/aperalesf): Hablo de educación, cultura e informática, entre otros temas.
+* [Ezeq](https://identi.ca/tioeze): Usuario de Software libre desde hace mucho.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 
 
