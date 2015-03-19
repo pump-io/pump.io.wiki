@@ -48,7 +48,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user...
 
-
+* [Laura Arjona](https://identi.ca/larjona): Free software, free networks, free culture. More in my bio. I write in Spanish and English
 
 # Finnish - Suomi (?)
 
@@ -114,7 +114,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [Adrián Perales](https://pumprock.net/aperalesf): Hablo de educación, cultura e informática, entre otros temas.
 * [Ezeq](https://identi.ca/tioeze): Usuario de Software libre desde hace mucho.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
-
+* [Laura Arjona](https://identi.ca/larjona): Software libre, redes libres, cultura libre. Más en mi bio. Escribo en español e inglés.
 
 
 # Swedish - Svenska
