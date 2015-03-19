@@ -1,7 +1,9 @@
 This is a manually crafted list of some Pump.io users grouped by their (main) language.
 You can add yourself, or ask someone (via Pump.io, jabber, IRC...) to add you.
 
-If you know of some organization, such as the FSF or April.org, you can add them without asking, since they're public entities ;)
+There are other means of searching for users, of course, such as [this user search utility in a PPump service](https://www.inventati.org/ppump/usuarios/).
+
+If you know of some organization, such as the FSF or April.org, with a Pump account, you can add them to this list without asking, since they're public entities ;)
 
 
 # Catalan - Català
