@@ -47,7 +47,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [AndStatus Project](https://identi.ca/andstatus): Open Source community based project, creating AndStatus application.
 
 * [Laura Arjona](https://identi.ca/larjona): Free software, free networks, free culture. More in my bio. I write in Spanish and English.
-* [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese.
+* [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
 
 
@@ -83,7 +83,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 
 # Japanese - 日本語
-* [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese.
+* [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
 
 
 
