@@ -46,9 +46,11 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [The Linux Foundation](https://identi.ca/linuxfoundation): The Linux Foundation is a nonprofit consortium dedicated to fostering the growth of Linux.
 * [AndStatus Project](https://identi.ca/andstatus): Open Source community based project, creating AndStatus application.
 
-* [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user...
+* [Laura Arjona](https://identi.ca/larjona): Free software, free networks, free culture. More in my bio. I write in Spanish and English.
+* [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese.
+* [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
 
-* [Laura Arjona](https://identi.ca/larjona): Free software, free networks, free culture. More in my bio. I write in Spanish and English
+
 
 # Finnish - Suomi (?)
 
@@ -77,6 +79,11 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 
 # Italian - Italiano
+
+
+
+# Japanese - 日本語
+* [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese.
 
 
 
