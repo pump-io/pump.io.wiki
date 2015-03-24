@@ -48,6 +48,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 * [Laura Arjona](https://identi.ca/larjona): Free software, free networks, free culture. More in my bio. I write in Spanish and English.
 * [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
+* [XRevan86](https://microca.st/xrevan86): I post also in Russian.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
 
 
@@ -95,7 +96,9 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [COLIVRE - Cooperativa de Tecnologias Livres](https://identi.ca/colivre): A COLIVRE é uma empresa cooperativa que presta serviços de formação e desenvolvimento de novas soluções web com softwares livres.
 
 
+
 # Russian - русский
+* [XRevan86](https://microca.st/xrevan86): I post in English and Russian.
 
 
 
