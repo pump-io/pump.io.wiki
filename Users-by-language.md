@@ -51,6 +51,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [XRevan86](https://microca.st/xrevan86): I post also in Russian.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
 * [debexpert] (https://identi.ca/debexpert): GNU/Linux and Linux Mobile
+* [rsd](https://pumpdog.me/rsd): rsiddharth
 
 
 # Finnish - Suomi 
