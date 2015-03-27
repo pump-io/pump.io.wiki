@@ -81,8 +81,8 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 # Italian - Italiano
 
-* [@debexpert] (https://identi.ca/debexpert). GNU/Linux and Linux Mobile
-* [@fravaccato] (https://fravaccaro@microca.st). GNU/Linux and Linux Mobile
+* [debexpert] (https://identi.ca/debexpert). GNU/Linux and Linux Mobile
+* [fravaccato] (https://fravaccaro@microca.st). GNU/Linux and Linux Mobile
 * [Jolla Community Italia] (http://jollacommunity.it/) Jolla news Blog in italiano
 
 # Japanese - 日本語
