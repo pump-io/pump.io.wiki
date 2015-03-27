@@ -50,7 +50,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
 * [XRevan86](https://microca.st/xrevan86): I post also in Russian.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
-
+* [debexpert] (https://identi.ca/debexpert): GNU/Linux and Linux Mobile
 
 
 # Finnish - Suomi (?)
@@ -81,9 +81,9 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 # Italian - Italiano
 
-* [debexpert] (https://identi.ca/debexpert). GNU/Linux and Linux Mobile
-* [fravaccato] (https://fravaccaro@microca.st). GNU/Linux and Linux Mobile
-* [Jolla Community Italia] (http://jollacommunity.it/) Jolla news Blog in italiano
+* [debexpert] (https://identi.ca/debexpert): GNU/Linux e Linux Mobile
+* [fravaccato] (https://fravaccaro@microca.st): GNU/Linux e Linux Mobile
+* [Jolla Community Italia] (http://jollacommunity.it/): Jolla news Blog in italiano
 
 # Japanese - 日本語
 * [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
