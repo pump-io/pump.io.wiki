@@ -53,7 +53,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [debexpert] (https://identi.ca/debexpert): GNU/Linux and Linux Mobile
 
 
-# Finnish - Suomi (?)
+# Finnish - Suomi 
 *[Jolla] (https://jolla.com/fi/jolla/) Jolla Oy on suomalainen startup-yritys, joka kehittää matkapuhelimia. Yrityksen henkilökunta koostuu pääosin Nokian entisistä työntekijöistä. Jolla kehittää matkapuhelimiin omaa Sailfish-matkapuhelinohjelmistoa ja julkaisi siihen perustuvan puhelimen 20.5.2013. Sailfish perustuu Nokian hylkäämään MeeGo-nimiseen GNU/Linux-käyttöjärjestelmään. Lokakuussa 2013 kerrottiin, että Jolla on valittu Millennium Distinction Awards -tunnustuspalkinnon saajaksi. (http://fi.wikipedia.org/wiki/Jolla_(yritys))
 
 
