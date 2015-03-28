@@ -1,5 +1,6 @@
 This is a manually crafted list of some Pump.io users grouped by their (main) language.
 You can add yourself, or ask someone (via Pump.io, jabber, IRC...) to add you.
+The names are links to the corresponding Pump profile.
 
 There are other means of searching for users, of course, such as [this user search utility in a PPump service](https://www.inventati.org/ppump/usuarios/).
 
@@ -50,12 +51,14 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
 * [XRevan86](https://microca.st/xrevan86): I post also in Russian.
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
-* [debexpert] (https://identi.ca/debexpert): GNU/Linux and Linux Mobile
-* [rsd](https://pumpdog.me/rsd): rsiddharth
+* [debexpert](https://identi.ca/debexpert): GNU/Linux and Linux Mobile.
+* [rsd](https://pumpdog.me/rsd): rsiddharth.
+
 
 
 # Finnish - Suomi 
-*[Jolla] (https://jolla.com/fi/jolla/) Jolla Oy on suomalainen startup-yritys, joka kehittää matkapuhelimia. Yrityksen henkilökunta koostuu pääosin Nokian entisistä työntekijöistä. Jolla kehittää matkapuhelimiin omaa Sailfish-matkapuhelinohjelmistoa ja julkaisi siihen perustuvan puhelimen 20.5.2013. Sailfish perustuu Nokian hylkäämään MeeGo-nimiseen GNU/Linux-käyttöjärjestelmään. Lokakuussa 2013 kerrottiin, että Jolla on valittu Millennium Distinction Awards -tunnustuspalkinnon saajaksi. (http://fi.wikipedia.org/wiki/Jolla_(yritys))
+* [Jolla](https://identi.ca/jolla): Jolla Oy on suomalainen startup-yritys, joka kehittää matkapuhelimia. Yrityksen henkilökunta koostuu pääosin Nokian entisistä työntekijöistä. (?: Pump profile only uses English ATM)
+
 
 
 # French - Français
@@ -81,10 +84,11 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 
 # Italian - Italiano
+* [debexpert](https://identi.ca/debexpert): GNU/Linux e Linux Mobile.
+* [fravaccato](https://microca.st/fravaccaro): GNU/Linux e Linux Mobile.
+* [Jolla Community Italia](https://identi.ca/jolla): Jolla news Blog in italiano. (?: Pump profile only uses English ATM)
 
-* [debexpert] (https://identi.ca/debexpert): GNU/Linux e Linux Mobile
-* [fravaccato] (https://fravaccaro@microca.st): GNU/Linux e Linux Mobile
-* [Jolla Community Italia] (http://jollacommunity.it/): Jolla news Blog in italiano
+
 
 # Japanese - 日本語
 * [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
