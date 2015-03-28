@@ -85,7 +85,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 # Italian - Italiano
 * [debexpert](https://identi.ca/debexpert): GNU/Linux e Linux Mobile.
-* [fravaccato](https://microca.st/fravaccaro): GNU/Linux e Linux Mobile.
+* [fravaccaro](https://microca.st/fravaccaro): GNU/Linux e Linux Mobile.
 * [Jolla Community Italia](https://identi.ca/jolla): Jolla news Blog in italiano. (?: Pump profile only uses English ATM)
 
 
