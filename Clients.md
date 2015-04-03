@@ -32,7 +32,7 @@ See also: [[Libraries]]
 * [Muon](https://github.com/xray7224/Muon) - Command line pump.io client inspired in Mutt, and using urwid, a curses library. 
 * [PumpTweet](https://github.com/dper/PumpTweet) - Find notes from your pump account, shorten them, make a URL to the original note, and post the short version as a tweet on Twitter. It can also be used for GNU Social (StatusNet).
 * [PumpMigrate](https://gitorious.org/pumpmigrate) - Move or sync contacts between pump.io accounts
-* [Choqok](http://quickgit.kde.org/?p=choqok.git) - KDE micro-blogging client
+* [Choqok](http://choqok.gnufolks.org/) - KDE micro-blogging client
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
 * [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts. ALPHA release.
