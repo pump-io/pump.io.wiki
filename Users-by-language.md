@@ -53,6 +53,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [JanKusanagi](https://identi.ca/jankusanagi): GNU, Plasma, jabber, pump.io user.
 * [debexpert](https://identi.ca/debexpert): GNU/Linux and Linux Mobile.
 * [rsd](https://pumpdog.me/rsd): rsiddharth.
+* [sirgazil](https://microca.st/sirgazil): Drawing, languages, programming and freedom.
 
 
 
@@ -132,6 +133,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [Ezeq](https://identi.ca/tioeze): Usuario de Software libre desde hace mucho.
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 * [Laura Arjona](https://identi.ca/larjona): Software libre, redes libres, cultura libre. Más en mi bio. Escribo en español e inglés.
+* [sirgazil](https://microca.st/sirgazil): Dibujo, idiomas, programación y libertad.
 
 
 # Swedish - Svenska
