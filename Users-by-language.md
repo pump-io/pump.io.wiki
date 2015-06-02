@@ -54,6 +54,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [debexpert](https://identi.ca/debexpert): GNU/Linux and Linux Mobile.
 * [rsd](https://pumpdog.me/rsd): rsiddharth.
 * [sirgazil](https://microca.st/sirgazil): Drawing, languages, programming and freedom.
+* [Alberto Moshpirit](https://1realtime.net/AlbertoAru): ArchLinux user, student of physics, vegan and metalhead. I write in Spanish and English.
 
 
 
@@ -134,6 +135,8 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [JanKusanagi](https://identi.ca/jankusanagi): Usuario de GNU, Plasma, jabber, pump.io...
 * [Laura Arjona](https://identi.ca/larjona): Software libre, redes libres, cultura libre. Más en mi bio. Escribo en español e inglés.
 * [sirgazil](https://microca.st/sirgazil): Dibujo, idiomas, programación y libertad.
+* [Alberto Moshpirit](https://1realtime.net/AlbertoAru): Usuario de ArchLinux, estudiante de física, vegano y metalero. Escribo en español e inglés.
+
 
 
 # Swedish - Svenska
