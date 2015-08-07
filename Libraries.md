@@ -6,7 +6,7 @@ These are libraries for different programming languages.
 
 ## PHP
 
-* [ConectorPump](http://wiki.redaustral.tk/wikka.php?wakka=ConectorPump)
+* [ConectorPump](https://gitlab.com/sotitrox/conectorpump)
 * See #[154](https://github.com/e14n/pump.io/issues/154) for more info.
 
 ## Python
