@@ -16,10 +16,10 @@ See also: [[Libraries]]
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
 * https://rss.io.jpope.org/ - Alternate for pump2rss.com
 * http://pumpiostatus.website - Check the status and uptime of all registered Pump servers
-* https://www.autistici.org/granada/acerca.php - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish. Other deployments: http://granada.mamalibre.com.ar/
+* https://gitlab.com/sotitrox/granada - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish. Other deployments: http://granada.mamalibre.com.ar/
 * http://hubub.e43.eu/ - View the Firehose aka what's happening in pump.io, in real time. Source code in https://github.com/oshepherd/hubub . Other deployments: https://hubub.polari.us/
 * https://pumpbridge.me/ - Connects pump.io to facebook and googleplus. Source code at https://wald.intevation.org/projects/pumpbridge/
-* https://gitorious.org/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instances at https://pump.mamalibre.com.ar/ and https://www.inventati.org/ppump/
+* https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instances at https://pump.mamalibre.com.ar/ and https://www.inventati.org/ppump/
 
 ## Desktop
 
@@ -35,7 +35,7 @@ See also: [[Libraries]]
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
 * [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts. ALPHA release.
-* [Manivela](http://wiki.redaustral.tk/wikka.php?wakka=Manivela) - command line client written in PHP. Documentation in Spanish. Source code in [https://gitorious.org/manivela](https://gitorious.org/manivela)
+* [Manivela](https://gitlab.com/sotitrox/manivela) - command line client written in PHP. Documentation in Spanish. Source code in [https://gitlab.com/sotitrox/manivela](https://gitlab.com/sotitrox/manivela)
 
 
 ## Android
