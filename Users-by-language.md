@@ -69,6 +69,8 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [RegardsCitoyens.org](https://identi.ca/regardscitoyens): Le collectif Regards Citoyens est une association constituée de citoyens de tous âges et régions qui se sont rencontrés sur Internet dans un désir commun de proposer un accès simplifié au fonctionnement de nos institutions démocratiques à partir des informations publiques.
 * [Association Oisux](https://identi.ca/oisux): promotion des logiciels et systèmes d'exploitation libres dans l'Oise.
 * [openSUSE_FR](https://identi.ca/opensusefr): openSUSE français.
+* [Candidats.fr](https://identi.ca/candidatsfr): Initiative Candidats.fr de l'April.
+* [Parti Pirate Bourgogne](https://identi.ca/ppbourgogne).
 
 
 
