@@ -107,7 +107,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 
 # Portuguese - Português
 * [COLIVRE - Cooperativa de Tecnologias Livres](https://identi.ca/colivre): A COLIVRE é uma empresa cooperativa que presta serviços de formação e desenvolvimento de novas soluções web com softwares livres.
-
+* [TICs em Educação](https://identi.ca/ticseducacao): TICs em Contextos Educacionais. Seguindo conversas e não pessoas! ICT in Education.
 
 
 # Russian - русский
