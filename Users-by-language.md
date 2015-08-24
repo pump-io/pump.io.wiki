@@ -46,6 +46,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [DAVdroid](https://fmrl.me/davdroid): Android app.
 * [The Linux Foundation](https://identi.ca/linuxfoundation): The Linux Foundation is a nonprofit consortium dedicated to fostering the growth of Linux.
 * [AndStatus Project](https://identi.ca/andstatus): Open Source community based project, creating AndStatus application.
+* [PumpCast](https://hub.polari.us/pumpcast): An account that shares the contents of external feeds from internet content creators.
 
 * [Laura Arjona](https://identi.ca/larjona): Free software, free networks, free culture. More in my bio. I write in Spanish and English.
 * [Douglas Perkins](https://pump.nd.dperkins.org/dper): I post in English and Japanese. Backup account at <https://microca.st/dper>.
@@ -91,6 +92,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [debexpert](https://identi.ca/debexpert): GNU/Linux e Linux Mobile.
 * [fravaccaro](https://microca.st/fravaccaro): GNU/Linux e Linux Mobile.
 * [Jolla Community Italia](https://identi.ca/jolla): Jolla news Blog in italiano. (?: Pump profile only uses English ATM)
+* [Gruppo Linux Como](https://identi.ca/glcomo): Il GL-Como ( Gruppo Linux Como ) è il Lug di Como e provincia, impegnato nella diffusione di linux e del free software.
 
 
 
