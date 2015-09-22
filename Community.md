@@ -53,48 +53,49 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 @cwebber
 
 
-## Pumpmins (pump nodes admins)
+## Pumpmins (pump node admins)
 
 ### People that may be interested in adopting E14N nodes 
 
 #### Pump.io servers:
-*1realtime.net
-*fmrl.me
-*hotpump.net
-*identi.ca
-*microca.st
-*pumpbuddy.us
-*pumpdog.me
-*pumpit.info
-*pumpity.net
-*pumprock.net
-*pumpyourself.com
-*urmf.net
+* 1realtime.net
+* fmrl.me
+* hotpump.net
+* identi.ca
+* microca.st
+* pumpbuddy.us
+* pumpdog.me
+* pumpit.info
+* pumpity.net
+* pumprock.net
+* pumpyourself.com
+* urmf.net
 
 #### Additional services:
-*hip2.it
-*ih8.it
-*ofirehose.com
-*openfarmgame.com
-*pump2rss.com
-*pump2status.net
-*pump2tweet.com
-*pumplive.com
-*spamicity.info
+* hip2.it
+* ih8.it
+* ofirehose.com
+* openfarmgame.com
+* pump2rss.com
+* pump2status.net
+* pump2tweet.com
+* pumplive.com
+* spamicity.info
 
 
-### People running a pump node (open registration)
+### People running a public pump node (open registration)
 If you want to appear in this list, add your host and name.
 Ideally, with time, all the nodes above (the E14N ones) will find somebody willing to maintain them, and jump from that list into this list.
 
-mipump.es - @luisgf
-i.rationa.li - Mark Jaroski
+* mipump.es - @luisgf
+* i.rationa.li - Mark Jaroski
 
 
 ### Selfhosting (personal use)
 If you want to appear in this list, add your host and name.
-
 It's possible to view a list of some pump.io nodes in http://pumpiostatus.website/dashboard/checks 
+
+* e14n.com - @evan
 
 
 ## Welcome team (welcoming users, contributors)
