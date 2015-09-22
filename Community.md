@@ -26,3 +26,6 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 
 
 ## Internationalization
+@larjona
+
+@jankusanagi
