@@ -1,4 +1,5 @@
 Seldomly asked questions. By real users. Not those clever developers.
+Here's also a [user guide](https://github.com/e14n/pump.io/wiki/User-Guide).
 
 * [How do I follow a user on a remote instance ?] (#remotesub)
 * [Why isn't my post available on the Internet ?] (#invisible)
