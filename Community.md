@@ -61,7 +61,7 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 * 1realtime.net
 * fmrl.me
 * hotpump.net
-* identi.ca
+* identi.ca  -- @jxself, maybe
 * microca.st
 * pumpbuddy.us
 * pumpdog.me
