@@ -78,7 +78,9 @@ You can send/CC to the people you follow.
 If you are following somebody and you cannot find him/her when you type the name in the To: or CC: box, maybe you are experiencing this issue:
 https://github.com/e14n/pump.io/issues/805
 
+Some of the [[clients]] will also allow you to address a post to certain people just by typing @ and selecting the user from a pop-up list. It's just another way to automatically fill the To: or CC: fields.
+
 
 ## <a name="emailaddress">How can I set or change my e-mail address?</a>
 
-While the web interface doesn't provide a way to do this yet, the Dianara client has an option for this, since version 1.3.1.
+While the web interface doesn't provide a way to do this yet, the [Dianara client](https://github.com/e14n/pump.io/wiki/Clients) has an option for this, since version 1.3.1.
