@@ -9,6 +9,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [What is the visibility of comments ?] (#commentvisibility)
 * [What is the visibility of a shared post ?] (#sharevisibility)
 * [Why I cannot find a certain person when fulfilling the To: or CC: boxes?] (#findrecipients)
+* [How can I set or change my e-mail address?] (#emailaddress)
 
 ***
 ## <a name="remotesub">How do I follow a user on a remote instance ?</a>
@@ -72,3 +73,8 @@ You can send/CC to the people you follow.
 
 If you follow somebody and you cannot find him/her when you type the name in the To: or CC: box, maybe you are experiencing this issue:
 https://github.com/e14n/pump.io/issues/805
+
+
+## <a name="emailaddress">How can I set or change my e-mail address?</a>
+
+While the web interface doesn't provide a way to do this yet, the Dianara client has an option for this, since version 1.3.1.
