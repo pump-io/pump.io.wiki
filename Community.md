@@ -96,7 +96,7 @@ If you want to appear in this list, add your host and name.
 It's possible to view a list of some pump.io nodes in http://pumpiostatus.website/dashboard/checks 
 
 * e14n.com - @evan
-
+* anarres.info - @shevek
 
 ## Welcome team (welcoming users, contributors)
 @larjona
