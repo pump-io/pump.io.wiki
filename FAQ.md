@@ -27,6 +27,8 @@ Click 'Authorize' when asked 'Do you want to authorize fmrl.me to access your ac
 
 Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may surprise a few people at first.
 
+As a start, you might want to check the [Users by language](https://github.com/e14n/pump.io/wiki/Users-by-language) list.
+
 ## <a name="invisible">Why isn't my post available on the Internet?</a>
 
 If you have spent hours lovingly crafting a note on Pump and proudly posted the link to all your friends and family, there's nothing worse than people telling you 'That link you sent doesn't work'.
@@ -38,9 +40,9 @@ There are enhancement requests ([#364](https://github.com/e14n/pump.io/issues/36
 Many of the other [[clients]] already have the option to always post to Public.
 
 
-## <a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
+## <a name="markup">Can I include HTML markup in the WYSIWYG post editor?</a>
 
-No. However, some [[clients]] support Markdown.
+In the web interface, no. However, some other [[clients]] support Markdown.
 
 ## <a name="publictimeline">Is there a public timeline?</a>
 
