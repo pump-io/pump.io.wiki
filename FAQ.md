@@ -11,7 +11,7 @@ Seldomly asked questions. By real users. Not those clever developers.
 * [Why I cannot find a certain person when fulfilling the To: or CC: boxes?] (#findrecipients)
 
 ***
-<a name="remotesub">How do I follow a user on a remote instance ?</a>
+## <a name="remotesub">How do I follow a user on a remote instance ?</a>
 
 OK - so you now have your new, shiny identi.ca account migrated to the wonderful Pump platform. Obviously, all your existing Friends/Followers subscriptions from identi.ca have been seamlessly migrated, but sooner or later, you will make a new friend. Honest, you will. No, you will.
 
@@ -25,7 +25,7 @@ Click 'Authorize' when asked 'Do you want to authorize fmrl.me to access your ac
 
 Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may surprise a few people at first.
 
-<a name="invisible">Why isn't my post available on the Internet ?</a>
+## <a name="invisible">Why isn't my post available on the Internet ?</a>
 
 If you have spent hours lovingly crafting a note on Pump and proudly posted the link to all your friends and family, there's nothing worse than people telling you 'That link you sent doesn't work'.
 
@@ -33,39 +33,42 @@ Pump has strict controls on privacy and publishing. By default, a note will only
 
 There are enhancement requests ([#364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([#431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
 
-<a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
+## <a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
 
 No. However, some [[clients]] support Markdown.
 
-<a name="publictimeline">Is there a public timeline ?</a>
+## <a name="publictimeline">Is there a public timeline ?</a>
 
 Well, yes and no. The web interface does not show a public timeline. Pump.io servers post the public notes from their users to [OFireHose](https://ofirehose.com/) and it is possible to obtain [a feed from there, in ActivityStreams format (JSON)](https://ofirehose.com/doc/subscribe). So [[clients]] may present a public timeline using that feed. At this moment, Puma (client for Android) and Pumpa (desktop client) show the Firehose timeline. Web interfaces to the public timeline are in the 'Hubub' deployments (see [[Clients]]]): http://hubub.e43.eu/ , http://hubub.jpope.org/ and http://ppump.redaustral.tk/rss.php (RSS feed).
 For more information, you can visit [OFirehose.com](https://ofirehose.com/), or track [issue #656](https://github.com/e14n/pump.io/issues/656).
 
-<a name="groups">Are there groups like in StatusNet ?</a>
+## <a name="groups">Are there groups like in StatusNet ?</a>
 
 Not yet. There is an open issue about group support ([#299](https://github.com/e14n/pump.io/issues/299)), you can track it to know when/how it will be implemented (you can help to make it happen, too!).
 
-<a name="commentstocomments">Why can't I see comments in threaded view ?</a>
+Support for groups is partially implemented at the moment. Though the web interface doesn't have anything for it, it's possible to create, join and delete groups. The Dianara client has experimental support for this, but posting to a group requires manually keeping track of group ID's, and the comments to notes posted to the groups are not well distributed to all members. This still needs some work before groups are usable.
+
+
+## <a name="commentstocomments">Why can't I see comments in threaded view ?</a>
 
 By now, it's technically possible to reply to a comment, and it is displayed in the minor inbox feed (the "Meanwhile..." column), and the original poster and commenter receive a notification. However, it's not clear if it is the intended behavior, or only comments to the original post should be allowed. You can track [issue #497](https://github.com/e14n/pump.io/issues/497) and participate in the discussion about this topic.
 https://github.com/e14n/pump.io/issues/497
 
-<a name="commentvisibility">What is the visibility of comments ?</a>
+## <a name="commentvisibility">What is the visibility of comments ?</a>
 
 If I comment on someone else's post, how public is my comment ?
 
 If you comment on somebody's post, it depends on the original posts audience. If it's a public post, your comment will be public. If the post was to a limited audience, only the original author will be able to see your comment. Some of this may change a little in the future...
 
-<a name="sharevisibility">What is the visibility of a shared post ?</a>
+## <a name="sharevisibility">What is the visibility of a shared post ?</a>
 
 If I share someone else's post, how public is my share ?  Is it only shared to my followers ?
 
-If you share someone else's post, again it depends on the original authors audience. If the original post was public, the reshare will be public. If the original post was to a limited audience, the reshare is supposed to only be visible to the original authors audience, but, currently, it goes out to your followers. Honestly, if the original author posts something to a limited audience, maybe it shouldn't be able to be reshared at all. 
+If you share someone else's post, again it depends on the original author's audience. If the original post was public, the reshare will be public. If the original post was to a limited audience, the reshare is supposed to only be visible to the original authors audience, but, currently, it goes out to your followers. Honestly, if the original author posts something to a limited audience, maybe it shouldn't be able to be reshared at all. 
 
-<a name="findrecipients">Why I cannot find somebody when fulfilling the To: or CC: boxes?</a>
+## <a name="findrecipients">Why I cannot find somebody when fulfilling the To: or CC: boxes?</a>
 
 You can send/CC to the people you follow.
 
-If you follow somebody and you cannot find him/her when you type the name in the To: or CC: box, maybe you are experience this issue:
+If you follow somebody and you cannot find him/her when you type the name in the To: or CC: box, maybe you are experiencing this issue:
 https://github.com/e14n/pump.io/issues/805
