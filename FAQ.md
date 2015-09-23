@@ -14,15 +14,15 @@ Seldomly asked questions. By real users. Not those clever developers.
 ***
 ## <a name="remotesub">How do I follow a user on a remote instance ?</a>
 
-OK - so you now have your new, shiny identi.ca account migrated to the wonderful Pump platform. Obviously, all your existing Friends/Followers subscriptions from identi.ca have been seamlessly migrated, but sooner or later, you will make a new friend. Honest, you will. No, you will.
+OK - so you now have your new, shiny identi.ca account migrated to the wonderful Pump platform, or a new Pump account on any other server. In the former case, obviously all your existing Friends/Followers subscriptions from identi.ca have been seamlessly migrated, but sooner or later, you will make a new friend. Honest, you will. No, you will.
 
-If your new mate is also on identi.ca, then it's easy enough, Very similar to identi.ca, in fact, just click 'Follow'. The 'Follow' button should magically transform to 'Following'.
+If your new mate is also on your same server, then it's easy enough, Very similar to how it used to be on identi.ca in StatusNet times, in fact, just click 'Follow'. The 'Follow' button should magically transform to 'Following'.
 
-Let's imagine you want to follow a user on a remote Pump instance. For example, you see an interesting note from 'david@fmrl.me'. Ensure you are logged in to your identi.ca account. Then visit David's Pump page at https://fmrl.me/david
+Let's imagine you want to follow a user on a remote Pump instance. For example, you see an interesting note from 'david@fmrl.me'. Ensure you are logged in to your Pump account. Then visit David's Pump page at https://fmrl.me/david
 
-Click 'Follow' as before but instead of entering your login credentials on the remote instance, click 'Account on another server ?' and type in your Webfinger identifier 'harry@identi.ca'.
+Click 'Follow' as before but instead of entering your login credentials on the remote instance, click 'Account on another server ?' and type in your Webfinger identifier, such as 'harry@identi.ca'.
 
-Click 'Authorize' when asked 'Do you want to authorize fmrl.me to access your account ?' and then click 'Follow' when the users home page is displayed.
+Click 'Authorize' when asked 'Do you want to authorize fmrl.me to access your account?' and then click 'Follow' when the user's home page is displayed.
 
 Again, this isn't too far removed for the process for subscribing to a remote StatusNet user, but the GUI may surprise a few people at first.
 
@@ -33,6 +33,9 @@ If you have spent hours lovingly crafting a note on Pump and proudly posted the 
 Pump has strict controls on privacy and publishing. By default, a note will only be posted (and visible) to your 'Followers'. If you want a note to be visible to everyone on the Internet, ensure you include 'Public' in the 'To:' or 'CC:' list.
 
 There are enhancement requests ([#364](https://github.com/e14n/pump.io/issues/364)) for Pump to set defaults for your preferred distribution list or, alternatively, to remember ([#431](https://github.com/e14n/pump.io/issues/431)) the settings used on your last post.
+
+Many of the other [[clients]] already have the option to always post to Public.
+
 
 ## <a name="markup">Can I include HTML markup in the WYSIWYG post editor ?</a>
 
