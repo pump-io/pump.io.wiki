@@ -11,6 +11,7 @@ Here's also a [user guide](https://github.com/e14n/pump.io/wiki/User-Guide).
 * [What is the visibility of a shared post?] (#sharevisibility)
 * [Why I cannot find a certain person when fulfilling the To: or CC: boxes?] (#findrecipients)
 * [How can I set or change my e-mail address?] (#emailaddress)
+* [Why can't I post a comment to a certain post?] (#cantpostcomment)
 
 ***
 ## <a name="remotesub">How do I follow a user on a remote instance?</a>
@@ -86,3 +87,11 @@ Some of the [[clients]] will also allow you to address a post to certain people 
 ## <a name="emailaddress">How can I set or change my e-mail address?</a>
 
 While the web interface doesn't provide a way to do this yet, the [Dianara client](https://github.com/e14n/pump.io/wiki/Clients) has an option for this, since version 1.3.1.
+
+## <a name="cantpostcomment">Why can't I post a comment to a certain post?</a>
+
+You're probably suffering from [this issue](https://github.com/e14n/pump.io/issues/1027) ([#1027](https://github.com/e14n/pump.io/issues/1027)).
+
+This basically happens when you are on server A, and post to a note from a user on server B that no one (including you) on server A is following. You might be seeing this because someone you follow shared it, but since nobody on your server follows the author of the post, the post was never really "delivered" to your server, and that results in the "no original post" error.
+
+This error is especially unclear in the web interface. There's not really a workaround for this yet, but if you follow the author of that post, you'll be able to comment on their **future** posts.
