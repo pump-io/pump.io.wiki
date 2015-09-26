@@ -58,21 +58,24 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 ### People that may be interested in adopting E14N nodes 
 
 #### Pump.io servers:
-* 1realtime.net
-* fmrl.me
-* hotpump.net
-* identi.ca
- * @jxself, maybe
-* microca.st
- * @BenCook, maybe
-* pumpbuddy.us
-* pumpdog.me
-* pumpit.info
-* pumpity.net
-* pumprock.net
-* pumpyourself.com
-* urmf.net
+|Host|Users|Active*|Date|Mainainer|
+|----|-----:|------:|----|---------|
+|[1realtime.net](https://1realtime.net)|4619|216|`26-09-2015`||
+|[fmrl.me](https://fmrl.me)|4912|?|`26-09-2015`||
+|[hotpump.net](https://hotpump.net)|?|?|`26-09-2015`||
+|[identi.ca](https://identi.ca)|21712|?|`26-09-2015`|_@jxself, maybe_|
+|[microca.st](https://microca.st)|5071|?|`26-09-2015`|_@BenCook, maybe_|
+|[pumpbuddy.us](https://pumpbuddy.us)|?|?|`26-09-2015`||
+|[pumpdog.me](https://pumpdog.me)|4814|?|`26-09-2015`||
+|[pumpit.info](https://pumpit.info)|5087|?|`26-09-2015`||
+|[pumpity.net](https://pumpity.net)|4653|?|`26-09-2015`||
+|[pumprock.net](https://pumprock.net)|4356|?|`26-09-2015`||
+|[pumpyourself.com](https://pumpyourself.com)|?|?|`26-09-2015`||
+|[urmf.net](https://urmf.net)|?|?|`26-09-2015`||
 
+> \* followers>0 or following>0  
+> Not really representative, but a good indication for ghost accounts.
+  
 #### Additional services:
 * hip2.it
 * ih8.it
