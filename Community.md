@@ -44,7 +44,7 @@ and product a reference implementation to test against.
 # Meetings
 
 Add here links to wiki pages for next meetings.
-
+* 2015/10/08
 
 # Roles
 
