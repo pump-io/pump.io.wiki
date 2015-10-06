@@ -44,7 +44,7 @@ and product a reference implementation to test against.
 # Meetings
 
 Add here links to wiki pages for next meetings.
-* [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-09)
+* [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-08)
 
 # Roles
 
