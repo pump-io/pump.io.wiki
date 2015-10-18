@@ -47,6 +47,12 @@ Add here links to wiki pages for next meetings.
 * [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-08)
 * [2015/10/15](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-15)
 
+# Community accounts
+
+There is an official Pump.io community account at [pumpio@pumpit.info](https://pumpit.info/pumpio). This account will broadcast community meeting times and updates.
+
+There is also a Twitter mirror, [@pumpdotio](https://twitter.com/pumpdotio).
+
 # Roles
 
 Add here some useful roles/tasks and maybe your availability to contribute in those roles or tasks.
