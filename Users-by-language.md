@@ -110,6 +110,14 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [TICs em Educação](https://identi.ca/ticseducacao): TICs em Contextos Educacionais. Seguindo conversas e não pessoas! ICT in Education.
 
 
+
+# Romanian - Română
+* [GNU Linux Romania](https://microca.st/gnulinuxromania): GNU Linux România este un sit online care va publica diverse articole și tutoriale despre gnu, linux, programe libere și programe cu sursă deschisă.
+* [gnuvideoro](https://microca.st/gnuvideoro): Proiect independent, de activism pentru tehnologii libere și drepturi civile în societatea digitală.
+* [Scriu românește pe net](https://microca.st/scriuromaneste): Promovăm scrierea corectă în limba română pe internet.
+
+
+
 # Russian - русский
 * [XRevan86](https://microca.st/xrevan86): I post in English and Russian.
 
