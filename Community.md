@@ -71,7 +71,7 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 ### People that may be interested in adopting E14N nodes 
 
 #### Pump.io servers:
-|Host|Users|Active*|Date|Mainainer|
+|Host|Users|Active*|Date|Maintainer|
 |----|-----:|------:|----|---------|
 |[1realtime.net](https://1realtime.net)|4619|216|`26-09-2015`||
 |[fmrl.me](https://fmrl.me)|4912|?|`26-09-2015`||
