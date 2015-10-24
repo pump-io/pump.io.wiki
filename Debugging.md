@@ -28,7 +28,7 @@ See http://stackoverflow.com/a/15578045/782168
 
 # node debug 
 
-Alternative is to use node debug
+Alternative is to use [node debug](https://nodejs.org/api/debugger.html)
 
     node  bin/pump -c pump.io.json
     Debugger listening on port 5859
