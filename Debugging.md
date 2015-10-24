@@ -25,3 +25,14 @@ Connect to the debugger http://127.0.0.1:8080/?ws=127.0.0.1:8080&port=5858
 Wait for the fork and switch to the child process http://127.0.0.1:8080/?ws=127.0.0.1:8080&port=5859
 
 See http://stackoverflow.com/a/15578045/782168
+
+# node debug 
+
+Alternative is to use node debug
+
+    node  bin/pump -c pump.io.json
+    Debugger listening on port 5859
+
+and then in a different window:
+
+    node debug localhost:5859 
