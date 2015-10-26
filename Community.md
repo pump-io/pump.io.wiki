@@ -117,6 +117,7 @@ It's possible to view a list of some pump.io nodes in http://pumpiostatus.websit
 
 * e14n.com - @evan
 * anarres.info - @shevek
+* io.mndet.net - @mnd
 
 ## Welcome team (welcoming users, contributors)
 @larjona
