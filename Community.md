@@ -80,7 +80,7 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 |[identi.ca](https://identi.ca)|21712|?|`26-09-2015`|_@jxself, maybe_|
 |[microca.st](https://microca.st)|5071|?|`26-09-2015`|_@BenCook, maybe_|
 |[pumpbuddy.us](https://pumpbuddy.us)|?|?|`26-09-2015`||
-|[pumpdog.me](https://pumpdog.me)|4814|?|`26-09-2015`||
+|[pumpdog.me](https://pumpdog.me)|4814|?|`26-09-2015`|_@almereyda via @ecobytes, if requested_|
 |[pumpit.info](https://pumpit.info)|5087|?|`26-09-2015`||
 |[pumpity.net](https://pumpity.net)|4653|?|`26-09-2015`||
 |[pumprock.net](https://pumprock.net)|4356|?|`26-09-2015`||
