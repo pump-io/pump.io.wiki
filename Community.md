@@ -86,7 +86,6 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 |[pumprock.net](https://pumprock.net)|4356|?|`26-09-2015`||
 |[pumpyourself.com](https://pumpyourself.com)|?|?|`26-09-2015`||
 |[urmf.net](https://urmf.net)|?|?|`26-09-2015`||
-|[pump.hajaan.nu](https://pump.hajaan.nu)|4|4|`19-10-2015`|@he1kki|
 
 > \* followers>0 or following>0  
 > Not really representative, but a good indication for ghost accounts.
@@ -118,6 +117,8 @@ It's possible to view a list of some pump.io nodes in http://pumpiostatus.websit
 * e14n.com - @evan
 * anarres.info - @shevek
 * io.mndet.net - @mnd
+* pump.hajaan.nu - @he1kki
+
 
 ## Welcome team (welcoming users, contributors)
 @larjona
