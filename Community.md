@@ -47,6 +47,7 @@ Add here links to wiki pages for next meetings.
 * [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-08)
 * [2015/10/15](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-15)
 * [2015/10/22](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-22)
+* [2015/10/29](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-29)
 
 # Community accounts
 
