@@ -108,6 +108,11 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 # Portuguese - Português
 * [COLIVRE - Cooperativa de Tecnologias Livres](https://identi.ca/colivre): A COLIVRE é uma empresa cooperativa que presta serviços de formação e desenvolvimento de novas soluções web com softwares livres.
 * [TICs em Educação](https://identi.ca/ticseducacao): TICs em Contextos Educacionais. Seguindo conversas e não pessoas! ICT in Education.
+* [Paulo Henrique de Lima Santana](https://identi.ca/phls00).
+* [FISL - Fórum Internacional Software Livre](https://identi.ca/fisl): Principal evento de Software Livre do Brasil e um dos principais do mundo.
+* [SLCampusParty](https://identi.ca/slcampusparty): Área de Software Livre da Campus Party Brasil.
+* [Debian Brasil](https://identi.ca/debianbrasil): Grupo de Usuário Debian Brasil.
+
 
 
 
