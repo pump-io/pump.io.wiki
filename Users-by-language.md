@@ -72,7 +72,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [openSUSE_FR](https://identi.ca/opensusefr): openSUSE français.
 * [Candidats.fr](https://identi.ca/candidatsfr): Initiative Candidats.fr de l'April.
 * [Parti Pirate Bourgogne](https://identi.ca/ppbourgogne).
-
+* [Nos oignons](https://identi.ca/nosoignons): Association de transformation de dons en nœuds de sortie Tor
 
 
 # Galician - Galego
