@@ -1,5 +1,7 @@
 We are trying to grow the Pump.io community and maybe transition to a community-governed model of development.
 
+Feel free to get in touch! We hang out in #pump.io on Freenode, and there's an XMPP conference room (with an IRC bridge) at [pump.io@muc.jappix.com](xmpp:pump.io@muc.jappix.com).
+
 # Origin
 
 On 2015-09-21 there was an informal ad-hoc meeting in #pump.io IRC channel, copying the summary that Chris Webber made here: https://identi.ca/cwebber/note/1YADzufsQ_29LCJWTA-K_g
