@@ -70,6 +70,7 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 
 @cwebber
 
+@strugee
 
 ## Pumpmins (pump node admins)
 
@@ -122,7 +123,7 @@ It's possible to view a list of some pump.io nodes in http://pumpiostatus.websit
 * anarres.info - @shevek
 * io.mndet.net - @mnd
 * pump.hajaan.nu - @he1kki
-
+* pump.strugee.net - @strugee
 
 ## Welcome team (welcoming users, contributors)
 @larjona
