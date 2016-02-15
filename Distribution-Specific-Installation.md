@@ -6,5 +6,6 @@ Here you will find more specific tutorials based around the Linux Distribution o
 * [[Arch Installation]]
 * [[OpenSUSE Installation]]
 * [[CentOS Installation]]
+* [[NixOS Installation]]
 
 Please feel free to edit, or add more distributions as required.
