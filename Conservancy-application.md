@@ -23,6 +23,8 @@ Conservancy Application Questions:
     pending with any other non-profit homes?  What do you see as the pros
     and cons of the various organizations you've applied to?
 
+No, this project does not have applications pending with any other non-profit homes.
+
 *** Please give a detailed description of the project.
 
 *** What FLOSS License(s) does your project use?  Please include the
@@ -32,22 +34,32 @@ Conservancy Application Questions:
     license").  Please be sure to include information on documentation
     licensing as well as software licensing.
 
+The project software is licensed Apache License 2.0.
+
 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
 
 *** Please give us the main link to the projects primary website.
 
+http://pump.io/
+
 *** Please give us a URL to a code repository we can clone and/or
     checkout.
+
+https://github.com/e14n/pump.io
 
 *** Have you ever had funds held by the project, or by any individual on
     behalf of the project?  How and for what did you spend those funds?
     Are there funds remaining?  If so, who is holding them now?
 
+No.
+
 *** Do you have any ongoing fundraising programs for your project?  How do
     they operate, and how much funding is brought in through these mechanisms
     currently?  Where do you expect most of your donor base to be
     geographically?
+
+No, there are no ongoing fundraising projects currently.  Our donor base is expected to be based in {insert localities here}.  This expectation is based upon {insert justification here}.
 
 *** Going forward, once inside Conservancy, how do you expect to spend funds
     that you raise?  What types of activity do you want to ask Conservancy to
@@ -99,6 +111,8 @@ Conservancy Application Questions:
     distributions, please tell us why you believe your project hasn't been
     packaged yet.
 
+The software is not currently packaged for any major distribution due to its reliance on node.js and some private dependencies that are not fully packaged yet.
+ 
 *** Does your project have any existing for-profit or non-profit
     affiliations, funding relationships, or other agreements between the
     project and/or key leaders of your project and other organizations?
