@@ -1,10 +1,14 @@
 We are trying to grow the Pump.io community and maybe transition to a community-governed model of development.
 
+# Community accounts, and communication
+
+There is an official Pump.io community account at [pumpio@pumpit.info](https://pumpit.info/pumpio). This account will broadcast community meeting times and updates.
+
+There is also a Twitter mirror, [@pumpdotio](https://twitter.com/pumpdotio).
+
 Feel free to get in touch! We hang out in #pump.io on Freenode, and there's an XMPP conference room (with an IRC bridge) at [pump.io@muc.jappix.com](xmpp:pump.io@muc.jappix.com).
 
-You can follow the pump.io account pumpio@pumpit.info to get updates about the community (call for meetings, meeting logs, and other news).
-
-# Origin
+# Origin (first 'community meeting')
 
 On 2015-09-21 there was an informal ad-hoc meeting in #pump.io IRC channel, the summary that Chris Webber made here: https://identi.ca/cwebber/note/1YADzufsQ_29LCJWTA-K_g is also copied here: [2015/09/21](https://github.com/e14n/pump.io/wiki/Meeting-2015-09-21)
 
@@ -19,12 +23,10 @@ Add here links to wiki pages for next meetings.
 * [2015/11/10](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-10)
 * [2015/11/19](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-19)
 * [2016/01/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-01-15)
+* [2016/02/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-02-19)
 
-# Community accounts
-
-There is an official Pump.io community account at [pumpio@pumpit.info](https://pumpit.info/pumpio). This account will broadcast community meeting times and updates.
-
-There is also a Twitter mirror, [@pumpdotio](https://twitter.com/pumpdotio).
+# Next meeting
+* [2016/03/18](https://github.com/e14n/pump.io/wiki/Meeting-2016-03-18)
 
 # Roles
 
