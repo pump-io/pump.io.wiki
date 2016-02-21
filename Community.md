@@ -1,6 +1,8 @@
 We are trying to grow the Pump.io community and maybe transition to a community-governed model of development.
+We are preparing our application for Conservancy membership:
+[Conservancy application](https://github.com/e14n/pump.io/wiki/Conservancy-application)
 
-# Community accounts, and communication
+# Community accounts, communication
 
 There is an official Pump.io community account at [pumpio@pumpit.info](https://pumpit.info/pumpio). This account will broadcast community meeting times and updates.
 
