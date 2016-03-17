@@ -18,6 +18,8 @@ Conservancy Application Questions:
     benefits do you expect to take advantage of immediately and within a
     few years?
 
+STATUS: DONE, PLEASE REVIEW
+
 The project was born lead by Evan Prodromou and his company E14N. 
 We are transitioning now to a community governance:
 * Several people have commit access to the codebase now
@@ -47,6 +49,9 @@ making process.
 No, this project does not have applications pending with any other non-profit homes.
 
 *** Please give a detailed description of the project.
+
+STATUS: DONE, PLEASE REVIEW
+
 Pump.io is a social network engine, designed to be decentralized, and built entirely 
 on free (FLOSS) software. The license is Apache 2.0 and the programming language
 is Node.js. The source code is hosted in https://github.com/e14n/pump.io
@@ -81,32 +86,41 @@ users).
     license").  Please be sure to include information on documentation
     licensing as well as software licensing.
 
+STATUS: DONE, PLEASE REVIEW
+
 The project software is licensed Apache License 2.0.
 
 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
 
-FIXME-PENDING
+STATUS: PENDING
 
 *** Please give us the main link to the projects primary website.
 
-https://pump.io/ (FIXME-down at the moment)
-https://github.com/e14n/pump.io
+STATUS: DONE, PLEASE REVIEW
+
+https://pump.io/ 
 
 *** Please give us a URL to a code repository we can clone and/or
     checkout.
+
+STATUS: DONE, PLEASE REVIEW
+
 https://github.com/e14n/pump.io
 
 *** Have you ever had funds held by the project, or by any individual on
     behalf of the project?  How and for what did you spend those funds?
     Are there funds remaining?  If so, who is holding them now?
 
+STATUS: DONE, PLEASE REVIEW
 No.
 
 *** Do you have any ongoing fundraising programs for your project?  How do
     they operate, and how much funding is brought in through these mechanisms
     currently?  Where do you expect most of your donor base to be
     geographically?
+
+STATUS: DONE, PLEASE REVIEW
 
 No, there are no ongoing fundraising projects currently.  
 Our donor base is expected to be distributed geographically all around the world.
@@ -116,7 +130,9 @@ Our donor base is expected to be distributed geographically all around the world
     take on your behalf?  Where geographically do you want those activities
     to take place?
 
-Funds would go mainly to: (FIXME-agreement needed)
+STATUS: PROPOSAL, PLEASE REVIEW (FIXME-agreement needed)
+
+Funds would go mainly to: 
 * cover the costs of the community infrastructure (domain 
 names and virtual machines hosting pump.io nodes)
 * fund developer time so certain bugs are fixed or certain features developed
@@ -125,19 +141,29 @@ names and virtual machines hosting pump.io nodes)
 *** Is your project able and willing to participate in fundraising
     campaigns with Conservancy on an annual or perhaps more frequent
     basis?
+
+STATUS: DONE, PLEASE REVIEW
 We still don't know.
 
 *** Does your project owe funds to anyone?
+STATUS: DONE, PLEASE REVIEW
 No.
 
 *** Who currently holds your projects' trademarks, if any?  When was your
     projects' name first used, and who used it?
-
+STATUS: DONE, PLEASE REVIEW
+E14N Inc.
+4690 rue Pontiac - Montreal, Quebec H2J 2T5 - Canada
++1-855-946-3675
+info@e14n.com
 https://e14n.com/
 
 *** Does you project have a logo?  If so, who drew it, when did they draw
     it, where is it displayed and what is its license? 
 
+STATUS: DONE, PLEASE REVIEW
+
+Yes:
 https://commons.wikimedia.org/wiki/File:Pump.io-logo.svg
 
 2014/04/17, by Mathias Gebbe <mathias.gebbe@gmail.com>, CC-By-3.0
@@ -148,11 +174,13 @@ in public domain.
 *** Are you aware of anyone in your project, individual or company,
     holding a patent in any jurisdiction that are in any way related to
     your project?
+STATUS: DONE, PLEASE REVIEW
 No.
 
 *** Has your project ever had legal trouble, been involved in legal
     proceedings or received a letter accusing your project of patent,
     copyright, trademark or other types of infringement?
+STATUS: DONE, PLEASE REVIEW
 No.
 
 *** Please give a brief history of the project, focusing on how the
@@ -160,21 +188,87 @@ No.
     to include information on any forks or other disputes that have
     occurred in the community.
 
+STATUS: NEEDS WORK. Add W3C Social Group stuff, and other aspects
 
+In 2008, Evan Prodromou launched StatusNet, a decentralized, federated networking tool whose public face, identi.ca, became the microblogging service of choice for many free software advocates and open enthusiasts.
+
+In 2012 he develops Pump.io: a leaner, simpler, more efficient, social networking server with simple APIs. 
+
+In December 2012 Evan Prodromou announces the close of StatusNet (the project's code has since become part of the GNU Social project) and the migration to the servers that he was handling (identi.ca among them) to use the new Pump.io software.
+
+Evan Prodromou deployed 10 pump.io servers open to public registration.
+
+On July 11 2013, Prodromou finished migrating identi.ca from StatusNet to pump.io. Identi.ca became another pump.io node, and closed registration because it was already crowded (more than 21,000 accounts used in 2012).
+
+During 2014-2014-2015:
+ 
+* New users registered their accounts in the E14N pump.io servers (pump.io/tryit automatically redirects to a random server among the 10 handled by E14N).
+* Some of the existing identi.ca users kept on using the social network with their existing accounts, now with the new engine (pump.io)
+* Some of the existing identi.ca users created additional pump.io accounts in other servers, or deployed their own servers
+* Some of the existing identi.ca users abandoned their accounts (went to the GNU Social network, or other networks).
+* Some people deployed pump.io servers open to public registration: https://mipump.es https://i.rationa.li/ or https://pump.supervacuo.com/ are some examples
+
+About the code development, many people got interested and began to open issues, propose fixes and new features. During 2014 and 2015 the development stagnated, and pull requests were not merged. 
+
+In 2015/09/21 Evan proposed to transition to a community-governed project [1] and Chris Webber (GNU MediaGoblin lead developer, and pump.io user) hosted the first community meeting. Then other people were granted commit rights into the codebase and work has been done to put the code in shape to make tests pass, and begin to merge the easier bugfix pull requests that were pending. The community wiki page [2] summarizes the status of the community and includes the logs of the meetings.
+
+[1] https://e14n.com/evan/note/PfncqpQ4TpWliZTQo-jjCQ
+[2] https://github.com/e14n/pump.io/wiki/Community
+
+Controversial aspects to be taken into account
+
+* The decision to migrate identi.ca to pump.io created a fork in the community: people willing to use and develop the pump.io network, and people willing to stay in StatusNet/GNU Social.
+Although some bridges for sending notes from pump.io to GNU Social were developed, the cism stays. 
+
+* There is work being done in the W3C Social Group in order to develop a protocol and tools that allow a common federated social web. Pump.io participates in this group.
 
 *** Please explain how your project is governed.  Who makes the decisions
     in the project?  How do you resolve disputes, particularly about
     non-code issues?
+
+STATUS: NEEDS WORK. Review lists of people, particularly.
+
+We have monthly IRC meetings where anybody can show up and propose anything.
+https://pumpit.info/pumpio
+We try to reach consensus by dialog. We still didn't developed decision-making processes in the community.
+When there are disputes, for now, we trust Evan's Prodromou voice, since we didn't developed community governance yet.
+We have agreed to use the Contributor Covenant Code of Conduct https://github.com/e14n/pump.io/blob/master/CODE_OF_CONDUCT.md
+
+List of people with commit rights:
+Evan Prodromou
+Chris Webber
+Alex Jordan
+Laura Arjona (@larjona)
+
+List of people with OP rights in the #pump.io channel
+Evan Prodromou 
+Laura Arjona (larjona)
+
+List of people handling the community account pumpio@pumpit.info
+Laura Arjona (larjona@identi.ca )
+Jan Kusanagi (jankusanagi@identi.ca)
+Chris Webber
+Alex Jordan
 
 *** Does your project currently offer, or wish to offer any consulting or
     training services (such as deployment, administration or other such
     services of the software for users) to your user base?  If so, how do
     you structure (or seek to structure) this work?
 
+STATUS: DONE, PLEASE REVIEW
+
+We don't offer that service.
+There is community user-to-user help for users, sysadmins and developers
+
 *** Is anyone in the project currently offering a Software as a Service
     system based on project?  If so, how is that offering governed,
     coordinated and is the software that runs the service made fully
     available to your users?
+
+STATUS: DONE, PLEASE REVIEW
+
+All the pump.io servers are Software as a Service.
+Each pump.io server should provide a contact point for its users in the homepage.
 
 *** If your project runs on Linux-based systems, please list all the
     distributions that include your project, and what "repository area"
@@ -182,7 +276,18 @@ No.
     distributions, please tell us why you believe your project hasn't been
     packaged yet.
 
-The software is not currently packaged for any major distribution due to its reliance on node.js and some private dependencies that are not fully packaged yet.
+STATUS: DONE, PLEASE REVIEW
+
+The software is not currently packaged for any major distribution due to its reliance on node.js and some 
+ dependencies that are not fully packaged yet or are deprecated.
+
+There is work being done in Debian:
+https://wiki.debian.org/Javascript/Nodejs/Tasks/Pump.io
+
+Other packaging efforts:
+Docker image: https://github.com/e14n/pump.io/issues/789
+
+OTOH, there is work being done in pump.io to relay on non-obsolete dependencies.
  
 *** Does your project have any existing for-profit or non-profit
     affiliations, funding relationships, or other agreements between the
@@ -192,9 +297,25 @@ The software is not currently packaged for any major distribution due to its rel
     affiliations and relationships, or potential affiliations that you
     plan to create should be included.
 
+STATUS: NEEDS WORK
+
+No official affiliations.
+
+List the affiliations with W3C, MediaGoblin, other uses of API...
+
 *** Approximately how many users does your project have, and what items
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
+
+STATUS: NEEDS WORK
+
+Server deployments, and user base:
+Some current stats: https://pumplive.com/ lists 94 hosts and 223.897 users. Among them:
+** http://pumpiostatus.website/dashboard/events can reach 48 pump.io servers
+** https://pumprock.net (one of the 11 E14N servers) has 4.187 users
+** https://identi.ca (the most crowded E14N server, with closed registrations) has 21.712 users
+** https://mipump.es (one of the public community servers) has 440 users. 
+** https://i.rationa.li (another of the public community servers) has 114 users.
 
 *** Please list the names, email addresses, and affiliations (e.g.,
     employer) of key developers and major contributors.  Include both
@@ -208,8 +329,12 @@ The software is not currently packaged for any major distribution due to its rel
     for more than five years, you need only to list such inactive
     contributors if they made substantial contributions.
 
+STATUS: NEEDS WORK
+
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
+
+STATUS: NEEDS WORK
 
 Status of the network: http://pumpstatus.jpope.org/dashboard/checks
 Community account (updates about the community, meeting calls and logs): 
