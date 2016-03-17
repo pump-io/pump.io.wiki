@@ -19,6 +19,7 @@ Conservancy Application Questions:
     few years?
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 The project was born lead by Evan Prodromou and his company E14N. 
 We are transitioning now to a community governance:
@@ -51,6 +52,7 @@ No, this project does not have applications pending with any other non-profit ho
 *** Please give a detailed description of the project.
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 Pump.io is a social network engine, designed to be decentralized, and built entirely 
 on free (FLOSS) software. The license is Apache 2.0 and the programming language
@@ -87,6 +89,7 @@ users).
     licensing as well as software licensing.
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 The project software is licensed Apache License 2.0.
 
@@ -98,6 +101,7 @@ STATUS: PENDING
 *** Please give us the main link to the projects primary website.
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 https://pump.io/ 
 
@@ -105,6 +109,7 @@ https://pump.io/
     checkout.
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 https://github.com/e14n/pump.io
 
@@ -113,6 +118,7 @@ https://github.com/e14n/pump.io
     Are there funds remaining?  If so, who is holding them now?
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 No.
 
 *** Do you have any ongoing fundraising programs for your project?  How do
@@ -121,6 +127,7 @@ No.
     geographically?
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 No, there are no ongoing fundraising projects currently.  
 Our donor base is expected to be distributed geographically all around the world.
@@ -131,6 +138,7 @@ Our donor base is expected to be distributed geographically all around the world
     to take place?
 
 STATUS: PROPOSAL, PLEASE REVIEW (FIXME-agreement needed)
+CHECKS: larjona - Ok
 
 Funds would go mainly to: 
 * cover the costs of the community infrastructure (domain 
@@ -143,15 +151,21 @@ names and virtual machines hosting pump.io nodes)
     basis?
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
+
 We still don't know.
 
 *** Does your project owe funds to anyone?
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
+
 No.
 
 *** Who currently holds your projects' trademarks, if any?  When was your
     projects' name first used, and who used it?
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
+
 E14N Inc.
 4690 rue Pontiac - Montreal, Quebec H2J 2T5 - Canada
 +1-855-946-3675
@@ -162,6 +176,7 @@ https://e14n.com/
     it, where is it displayed and what is its license? 
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 Yes:
 https://commons.wikimedia.org/wiki/File:Pump.io-logo.svg
@@ -175,12 +190,16 @@ in public domain.
     holding a patent in any jurisdiction that are in any way related to
     your project?
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
+
 No.
 
 *** Has your project ever had legal trouble, been involved in legal
     proceedings or received a letter accusing your project of patent,
     copyright, trademark or other types of infringement?
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
+
 No.
 
 *** Please give a brief history of the project, focusing on how the
@@ -256,6 +275,7 @@ Alex Jordan
     you structure (or seek to structure) this work?
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 We don't offer that service.
 There is community user-to-user help for users, sysadmins and developers
@@ -266,6 +286,7 @@ There is community user-to-user help for users, sysadmins and developers
     available to your users?
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 All the pump.io servers are Software as a Service.
 Each pump.io server should provide a contact point for its users in the homepage.
@@ -277,6 +298,7 @@ Each pump.io server should provide a contact point for its users in the homepage
     packaged yet.
 
 STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
 
 The software is not currently packaged for any major distribution due to its reliance on node.js and some 
  dependencies that are not fully packaged yet or are deprecated.
