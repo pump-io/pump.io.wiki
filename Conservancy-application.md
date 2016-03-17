@@ -335,6 +335,7 @@ Server deployments, and user base:
 Some current stats: https://pumplive.com/ lists 94 hosts and 223.897 users. Among them:
 ** http://pumpiostatus.website/dashboard/events can reach 48 pump.io servers
 ** https://pumprock.net (one of the 11 E14N servers) has 4.187 users
+** https://pumpit.info has 6,009 users, https://microca.st has 5,526 users
 ** https://identi.ca (the most crowded E14N server, with closed registrations) has 21.712 users
 ** https://mipump.es (one of the public community servers) has 440 users. 
 ** https://i.rationa.li (another of the public community servers) has 114 users.
