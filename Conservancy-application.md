@@ -14,7 +14,9 @@ answering the question.
 
 Conservancy Application Questions:
 
-*** Why does your project want to join Conservancy?  Specifically, what
+(Numbering them to ease reference or discussion)
+
+1 *** Why does your project want to join Conservancy?  Specifically, what
     benefits do you expect to take advantage of immediately and within a
     few years?
 
@@ -42,14 +44,14 @@ nodes.
 making process.
 * Fundraising assistance and legal entity
 
-*** Conservancy does encourage projects to apply to multiple non-profit
+2 *** Conservancy does encourage projects to apply to multiple non-profit
     homes to find the best fit.  Does your project have an application
     pending with any other non-profit homes?  What do you see as the pros
     and cons of the various organizations you've applied to?
 
 No, this project does not have applications pending with any other non-profit homes.
 
-*** Please give a detailed description of the project.
+3 *** Please give a detailed description of the project.
 
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
@@ -81,7 +83,7 @@ identi.ca with thousands of active users), some people selfhosted their personal
 and others deployed public servers with open registration (for example https://mipump.es with +400
 users).
 
-*** What FLOSS License(s) does your project use?  Please include the
+4 *** What FLOSS License(s) does your project use?  Please include the
     primary license, and list other licenses for code that is included.
     (e.g., "The project as a whole is GPLv3-or-later, but about a dozen
     files in the directory src/external/ are under the Apache-2.0
@@ -93,19 +95,19 @@ CHECKS: larjona - Ok
 
 The project software is licensed Apache License 2.0.
 
-*** Please give us your roadmap and plans for future development of the
+5 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
 
 STATUS: PENDING
 
-*** Please give us the main link to the projects primary website.
+6 *** Please give us the main link to the projects primary website.
 
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
 https://pump.io/ 
 
-*** Please give us a URL to a code repository we can clone and/or
+7 *** Please give us a URL to a code repository we can clone and/or
     checkout.
 
 STATUS: DONE, PLEASE REVIEW
@@ -113,7 +115,7 @@ CHECKS: larjona - Ok
 
 https://github.com/e14n/pump.io
 
-*** Have you ever had funds held by the project, or by any individual on
+8 *** Have you ever had funds held by the project, or by any individual on
     behalf of the project?  How and for what did you spend those funds?
     Are there funds remaining?  If so, who is holding them now?
 
@@ -121,7 +123,7 @@ STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 No.
 
-*** Do you have any ongoing fundraising programs for your project?  How do
+9 *** Do you have any ongoing fundraising programs for your project?  How do
     they operate, and how much funding is brought in through these mechanisms
     currently?  Where do you expect most of your donor base to be
     geographically?
@@ -132,7 +134,7 @@ CHECKS: larjona - Ok
 No, there are no ongoing fundraising projects currently.  
 Our donor base is expected to be distributed geographically all around the world.
 
-*** Going forward, once inside Conservancy, how do you expect to spend funds
+10 *** Going forward, once inside Conservancy, how do you expect to spend funds
     that you raise?  What types of activity do you want to ask Conservancy to
     take on your behalf?  Where geographically do you want those activities
     to take place?
@@ -146,7 +148,7 @@ names and virtual machines hosting pump.io nodes)
 * fund developer time so certain bugs are fixed or certain features developed
 * promotion of the project to increase adoption
 
-*** Is your project able and willing to participate in fundraising
+11 *** Is your project able and willing to participate in fundraising
     campaigns with Conservancy on an annual or perhaps more frequent
     basis?
 
@@ -155,13 +157,13 @@ CHECKS: larjona - Ok
 
 We still don't know.
 
-*** Does your project owe funds to anyone?
+12 *** Does your project owe funds to anyone?
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
 No.
 
-*** Who currently holds your projects' trademarks, if any?  When was your
+13 *** Who currently holds your projects' trademarks, if any?  When was your
     projects' name first used, and who used it?
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
@@ -172,7 +174,7 @@ E14N Inc.
 info@e14n.com
 https://e14n.com/
 
-*** Does you project have a logo?  If so, who drew it, when did they draw
+14 *** Does you project have a logo?  If so, who drew it, when did they draw
     it, where is it displayed and what is its license? 
 
 STATUS: DONE, PLEASE REVIEW
@@ -186,7 +188,7 @@ https://commons.wikimedia.org/wiki/File:Pump.io-logo.svg
 Idea taken from the pump symbol https://commons.wikimedia.org/wiki/File:Pump.svg
 in public domain.
 
-*** Are you aware of anyone in your project, individual or company,
+15 *** Are you aware of anyone in your project, individual or company,
     holding a patent in any jurisdiction that are in any way related to
     your project?
 STATUS: DONE, PLEASE REVIEW
@@ -194,7 +196,7 @@ CHECKS: larjona - Ok
 
 No.
 
-*** Has your project ever had legal trouble, been involved in legal
+16 *** Has your project ever had legal trouble, been involved in legal
     proceedings or received a letter accusing your project of patent,
     copyright, trademark or other types of infringement?
 STATUS: DONE, PLEASE REVIEW
@@ -202,7 +204,7 @@ CHECKS: larjona - Ok
 
 No.
 
-*** Please give a brief history of the project, focusing on how the
+17 *** Please give a brief history of the project, focusing on how the
     community developed and the general health of the community.  Be sure
     to include information on any forks or other disputes that have
     occurred in the community.
@@ -239,9 +241,9 @@ Controversial aspects to be taken into account
 * The decision to migrate identi.ca to pump.io created a fork in the community: people willing to use and develop the pump.io network, and people willing to stay in StatusNet/GNU Social.
 Although some bridges for sending notes from pump.io to GNU Social were developed, the cism stays. 
 
-* There is work being done in the W3C Social Group in order to develop a protocol and tools that allow a common federated social web. Pump.io participates in this group.
+* There is work being done in the W3C Social Group in order to develop a protocol and tools that allow a common federated social web. Pump.io participates in this group and we're willing to adopt the proposed standard: https://www.w3.org/TR/activitypub/
 
-*** Please explain how your project is governed.  Who makes the decisions
+18 *** Please explain how your project is governed.  Who makes the decisions
     in the project?  How do you resolve disputes, particularly about
     non-code issues?
 
@@ -269,7 +271,7 @@ Jan Kusanagi (jankusanagi@identi.ca)
 Chris Webber
 Alex Jordan
 
-*** Does your project currently offer, or wish to offer any consulting or
+19 *** Does your project currently offer, or wish to offer any consulting or
     training services (such as deployment, administration or other such
     services of the software for users) to your user base?  If so, how do
     you structure (or seek to structure) this work?
@@ -280,7 +282,7 @@ CHECKS: larjona - Ok
 We don't offer that service.
 There is community user-to-user help for users, sysadmins and developers
 
-*** Is anyone in the project currently offering a Software as a Service
+20 *** Is anyone in the project currently offering a Software as a Service
     system based on project?  If so, how is that offering governed,
     coordinated and is the software that runs the service made fully
     available to your users?
@@ -291,7 +293,7 @@ CHECKS: larjona - Ok
 All the pump.io servers are Software as a Service.
 Each pump.io server should provide a contact point for its users in the homepage.
 
-*** If your project runs on Linux-based systems, please list all the
+21 *** If your project runs on Linux-based systems, please list all the
     distributions that include your project, and what "repository area"
     the package appears in.  If you aren't packaged for any major
     distributions, please tell us why you believe your project hasn't been
@@ -311,7 +313,7 @@ Docker image: https://github.com/e14n/pump.io/issues/789
 
 OTOH, there is work being done in pump.io to relay on non-obsolete dependencies.
  
-*** Does your project have any existing for-profit or non-profit
+22 *** Does your project have any existing for-profit or non-profit
     affiliations, funding relationships, or other agreements between the
     project and/or key leaders of your project and other organizations?
     Has the project had such affiliations in the past?  Please list of all
@@ -325,7 +327,7 @@ No official affiliations.
 
 List the affiliations with W3C, MediaGoblin, other uses of API...
 
-*** Approximately how many users does your project have, and what items
+23 *** Approximately how many users does your project have, and what items
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
 
@@ -340,7 +342,7 @@ Some current stats: https://pumplive.com/ lists 94 hosts and 223.897 users. Amon
 ** https://mipump.es (one of the public community servers) has 440 users. 
 ** https://i.rationa.li (another of the public community servers) has 114 users.
 
-*** Please list the names, email addresses, and affiliations (e.g.,
+24 *** Please list the names, email addresses, and affiliations (e.g.,
     employer) of key developers and major contributors.  Include both
     current and past contributors and developers.  Please include date
     ranges of when those developers/contributors were active.
@@ -354,7 +356,7 @@ Some current stats: https://pumplive.com/ lists 94 hosts and 223.897 users. Amon
 
 STATUS: NEEDS WORK
 
-*** Please include any other pertinent information not given above that
+25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
 
 STATUS: NEEDS WORK
