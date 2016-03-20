@@ -14,21 +14,24 @@ Feel free to get in touch! We hang out in #pump.io on Freenode, and there's an X
 
 On 2015-09-21 there was an informal ad-hoc meeting in #pump.io IRC channel, the summary that Chris Webber made here: https://identi.ca/cwebber/note/1YADzufsQ_29LCJWTA-K_g is also copied here: [2015/09/21](https://github.com/e14n/pump.io/wiki/Meeting-2015-09-21)
 
-# Meetings
-
-Add here links to wiki pages for next meetings.
-* [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-08)
-* [2015/10/15](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-15)
-* [2015/10/22](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-22)
-* [2015/10/29](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-29)
-* [2015/11/05](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-05)
-* [2015/11/10](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-10)
-* [2015/11/19](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-19)
-* [2016/01/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-01-15)
-* [2016/02/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-02-19)
-
 # Next meeting
+Pump.io Community meetings happen, usually, the third Friday of the month, at 20:00 UTC.
+
+* [2016/04/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-04-15)
+
+# Former Meetings
+
+Add here links to wiki pages for old meetings.
 * [2016/03/18](https://github.com/e14n/pump.io/wiki/Meeting-2016-03-18)
+* [2016/02/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-02-19)
+* [2016/01/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-01-15)
+* [2015/11/19](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-19)
+* [2015/11/10](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-10)
+* [2015/11/05](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-05)
+* [2015/10/29](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-29)
+* [2015/10/22](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-22)
+* [2015/10/15](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-15)
+* [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-08)
 
 # Roles
 
