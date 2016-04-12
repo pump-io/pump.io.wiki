@@ -43,7 +43,8 @@ Install the JavaScript runtime node.js
 Try the Node.js packages from the NodeSource Debian and Ubuntu repos following
 the instructions from https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 
-Note that there are also versions for Node.js versions 0.10 and 0.12 which pump.io may require.
+Note that there are also versions for Node.js versions 0.10 and 0.12 which pump.io may require,
+just check their servers, e.g. https://deb.nodesource.com/setup_0.10 .
 
 TODO: Testing and adding a set of example command lines.
 
