@@ -38,27 +38,15 @@ You'll need a few things to get started:
 
 Install the JavaScript runtime node.js
 
-#### For Debian jessie
+#### For Debian jessie and wheezy
 
-In Debian jessie node.js and npm are available in the standard repositories:
+Try the Node.js packages from the NodeSource Debian and Ubuntu repos following
+the instructions from https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 
-    apt-get install nodejs-legacy npm
+Note that there are also versions for Node.js versions 0.10 and 0.12 which pump.io may require.
 
-(We use `nodejs-legacy` instead of `nodejs` because it creates a symlink so that
-the executable is "node" which is what pump.io expects.)
+TODO: Testing and adding a set of example command lines.
 
-#### For Debian wheezy and older
-
-For older versions of Debian you need to compile the packages yourself:
-(from https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
-
-    apt-get install python g++ make checkinstall
-    mkdir ~/src && cd $_
-    wget -N http://nodejs.org/dist/node-latest.tar.gz
-    tar xzvf node-latest.tar.gz && cd node-v*
-    ./configure
-    checkinstall #(remove the "v" in front of the version number in the dialog)
-    sudo dpkg -i node_*
 
 ### Install mongodb; graphicsmagick; screen and git-core
 
