@@ -43,7 +43,7 @@ See also: [[Libraries]]
 * [Impeller](http://impeller.e43.eu/) - ICS (4.0) or above - [Google Play](https://play.google.com/store/apps/details?id=eu.e43.impeller) / [Download APK](https://dl.dropboxusercontent.com/u/64151759/Impeller.apk)
 * [PumpFM](https://gitorious.org/pumpfm) - a simple app that scrobbles the music listened on your Android phone to a pump.io instance ([Link to binary .apk](https://static.jpope.org/files/Pumpfm.apk))
 * [Puma](https://gitorious.org/puma-droid) - [Download APK](http://macno.org/puma/)
-* [AndStatus](https://github.com/andstatus/andstatus/wiki) - Multiple pump.io and Twitter accounts. Can work offline.
+* [AndStatus](http://andstatus.org) -  Tree-like threaded conversations. Can work offline. Multiple pump.io, GNU Social and Twitter accounts.
 
 ## iOS
 
