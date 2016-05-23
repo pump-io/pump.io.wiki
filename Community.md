@@ -56,7 +56,7 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 |Host|Users|Active*|Date|Maintainer|
 |----|-----:|------:|----|---------|
 |[1realtime.net](https://1realtime.net)|4619|216|`26-09-2015`||
-|[fmrl.me](https://fmrl.me)|4912|?|`26-09-2015`||
+|[fmrl.me](https://fmrl.me)|4912|?|`26-09-2015`|_@grdryn, maybe_|
 |[hotpump.net](https://hotpump.net)|?|?|`26-09-2015`||
 |[identi.ca](https://identi.ca)|21712|?|`26-09-2015`|_@jxself, maybe_|
 |[microca.st](https://microca.st)|5071|?|`26-09-2015`|_@BenCook, maybe_|
