@@ -2,7 +2,7 @@ These are libraries for different programming languages.
 
 ## Ruby
 
-* [laraib](https://gitorious.org/laraib) - Visit the Wiki for updates.
+* [laraib](https://gitorious.org/laraib) - Visit the Wiki for updates. (no longer maintained.  I'll host this elsewhere once I get the chance.  -cmhobbs)
 
 ## PHP
 
