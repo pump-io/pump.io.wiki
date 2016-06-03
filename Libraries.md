@@ -2,7 +2,7 @@ These are libraries for different programming languages.
 
 ## Ruby
 
-* [laraib](https://gitorious.org/laraib) - Visit the Wiki for updates. (no longer maintained.  I'll host this elsewhere once I get the chance.  -cmhobbs)
+* laraib - Hosted at `git@summernight.libernil.net:lariab`.  No web interface is available.  Bug reports and feature requests can be found on [jpope's flyspray instance](https://bugs.jpope.org/laraib). 
 
 ## PHP
 
