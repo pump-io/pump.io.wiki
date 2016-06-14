@@ -89,7 +89,7 @@ Ideally, with time, all the nodes above (the E14N ones) will find somebody willi
 
 * mipump.es - @luisgf
 * i.rationa.li - Mark Jaroski
-* status.qua.nam - @mrb
+* status.qua.name - @mrb
 
 
 ### Selfhosting (personal use)
