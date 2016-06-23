@@ -22,6 +22,8 @@ Pump.io Community meetings happen, usually, the third Friday of the month, at 20
 # Former Meetings
 
 Add here links to wiki pages for old meetings.
+* [2016/06/24](https://github.com/e14n/pump.io/wiki/Meeting-2016-06-24)
+* [2016/05/20](https://github.com/e14n/pump.io/wiki/Meeting-2016-05-20)
 * [2016/04/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-04-15)
 * [2016/03/18](https://github.com/e14n/pump.io/wiki/Meeting-2016-03-18)
 * [2016/02/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-02-19)
