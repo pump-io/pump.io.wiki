@@ -98,7 +98,12 @@ The project software is licensed Apache License 2.0.
 5 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
 
-STATUS: PENDING
+STATUS: DONE, PLEASE REVIEW
+CHECKS: larjona - Ok
+* Version 1.0 to be released on Summer 2016: mainly fixing bugs and updating dependencies
+* 1.1 will upgrade some other dependencies (Express) and rewrite of the templates in a language that is maintained (the current language of the templates is unmaintained).
+* The community will set a roadmap for 1.x or 2.x versions after 1.0 is released
+* The short-term milestones in the community roadmap are: setting a Code of Conduct (done), applying to Conservancy, set an adoption plan for current pump.io servers that are administered by E14N (some of them are pump nodes, some other host pump services), improve documentation, agree in methods and logistics of fundraising to help the sustainability of the project and the network.
 
 6 *** Please give us the main link to the projects primary website.
 
@@ -209,7 +214,8 @@ No.
     to include information on any forks or other disputes that have
     occurred in the community.
 
-STATUS: NEEDS WORK. Add W3C Social Group stuff, and other aspects
+STATUS: DONE, NEEDS REVIEW
+CHECKS: larjona - ok
 
 In 2008, Evan Prodromou launched StatusNet, a decentralized, federated networking tool whose public face, identi.ca, became the microblogging service of choice for many free software advocates and open enthusiasts.
 
@@ -236,6 +242,8 @@ In 2015/09/21 Evan proposed to transition to a community-governed project [1] an
 [1] https://e14n.com/evan/note/PfncqpQ4TpWliZTQo-jjCQ
 [2] https://github.com/e14n/pump.io/wiki/Community
 
+In 2016 we have stabilized in monthly community meetings, taking place usually the third Friday of the month, in the public IRC channel. During 2016 most of the work is being centered in finishing this application to Conservancy and releasing 1.0, as well as defining the plan for pump.io node/services adoptions for the E14N servers.
+
 Controversial aspects to be taken into account
 
 * The decision to migrate identi.ca to pump.io created a fork in the community: people willing to use and develop the pump.io network, and people willing to stay in StatusNet/GNU Social.
@@ -247,7 +255,8 @@ Although some bridges for sending notes from pump.io to GNU Social were develope
     in the project?  How do you resolve disputes, particularly about
     non-code issues?
 
-STATUS: NEEDS WORK. Review lists of people, particularly.
+STATUS: DONE. NEEDS REVIEW
+CHECKS: larjona - OK
 
 We have monthly IRC meetings where anybody can show up and propose anything.
 https://pumpit.info/pumpio
@@ -259,11 +268,12 @@ List of people with commit rights:
 Evan Prodromou
 Chris Webber
 Alex Jordan
-Laura Arjona (@larjona)
+Laura Arjona 
 
 List of people with OP rights in the #pump.io channel
 Evan Prodromou 
 Laura Arjona (larjona)
+Chris Webber
 
 List of people handling the community account pumpio@pumpit.info
 Laura Arjona (larjona@identi.ca )
@@ -321,26 +331,43 @@ OTOH, there is work being done in pump.io to relay on non-obsolete dependencies.
     affiliations and relationships, or potential affiliations that you
     plan to create should be included.
 
-STATUS: NEEDS WORK
+STATUS: DONE, NEEDS REVIEW
+CHECKS: larjona - OK
 
 No official affiliations.
 
-List the affiliations with W3C, MediaGoblin, other uses of API...
-
+Pump.io lead developer, Evan Prodromou, is member of the W3C Social Group.
+Chris Webber, main GNU MediaGoblin developer, is also member of the W3C Social Group.
+The GNU MediaGoblin software uses the Pump.io API for their implementation of federation.
+The developers of 3rd party clients and servers are generally active members in the "core" pump.io community:
+https://github.com/e14n/pump.io/wiki/Clients
+Some active members of the GNU Social community are also members of the Pump.io community (from the old StatusNet times).
+ 
 23 *** Approximately how many users does your project have, and what items
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
 
-STATUS: NEEDS WORK
+STATUS: DONE, NEEDS REVIEW
+CHECKS: larjona -ok
 
 Server deployments, and user base:
-Some current stats: https://pumplive.com/ lists 94 hosts and 223.897 users. Among them:
+Some current stats: https://pumplive.com/ lists 95 hosts and 227,590 users. Among them:
 ** http://pumpiostatus.website/dashboard/events can reach 48 pump.io servers
 ** https://pumprock.net (one of the 11 E14N servers) has 4.187 users
 ** https://pumpit.info has 6,009 users, https://microca.st has 5,526 users
 ** https://identi.ca (the most crowded E14N server, with closed registrations) has 21.712 users
 ** https://mipump.es (one of the public community servers) has 440 users. 
 ** https://i.rationa.li (another of the public community servers) has 114 users.
+
+To take into account:
+* The users of identi.ca (21.712) were accounts with at least some activity during 2013, prior to the migration from statusnet to pump.io. Since then, we suppose many accounts left "idle", but we cannot say how many.
+* We can talk about an average of 5,000 users per E14N server, and there are 10 of them, hence, at least, 50,000 more users. We cannot say how many of them are spam or idle accounts.
+* 94 hosts minus the 10 of E14N can lead us to think about "dozens of pump.io sysadmins" (people that took care to deploy a server and register it into the network).
+* The community meetings (developers, core members) usually list more than 5 people actively participating, plus some more lurking (say hello at the beginning).
+* Github statistics:
+https://github.com/e14n/pump.io/network/members lists 267 community members (committers, issue reporters...)
+https://github.com/e14n/pump.io/graphs/contributors lists 17 contributors (Aug 28, 2011 – Jun 24, 2016, contributions to master, excluding merge commits)
+https://github.com/e14n/pump.io/graphs/traffic lists: 22 Clones, 18 Unique cloners, 1,065 Views, 265 Unique visitors
 
 24 *** Please list the names, email addresses, and affiliations (e.g.,
     employer) of key developers and major contributors.  Include both
@@ -355,6 +382,13 @@ Some current stats: https://pumplive.com/ lists 94 hosts and 223.897 users. Amon
     contributors if they made substantial contributions.
 
 STATUS: NEEDS WORK
+
+Laura Arjona Reina
+User, issue reporter, issue triager, wiki editor, community manager
+From Jan 2013 on.
+larjona@larjona.net
+
+
 
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
