@@ -90,8 +90,8 @@ users).
     license").  Please be sure to include information on documentation
     licensing as well as software licensing.
 
-STATUS: DONE, PLEASE REVIEW
-CHECKS: larjona - Ok
+STATUS: NEEDS WORK
+CHECKS: larjona - Ok, strugee - inaccurate
 
 The project software is licensed Apache License 2.0.
 
@@ -110,7 +110,7 @@ CHECKS: larjona - Ok
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
-https://pump.io/ 
+http://pump.io/ 
 
 7 *** Please give us a URL to a code repository we can clone and/or
     checkout.
