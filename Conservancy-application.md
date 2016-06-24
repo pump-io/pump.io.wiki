@@ -388,6 +388,10 @@ User, issue reporter, issue triager, wiki editor, community manager
 From Jan 2013 on.
 larjona@larjona.net
 
+JanKusanagi
+User, issue reporter, wiki editor, documentation, API client developer.
+Since March 2013.
+jancoding@gmx.com
 
 
 25 *** Please include any other pertinent information not given above that
