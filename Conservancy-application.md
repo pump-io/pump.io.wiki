@@ -393,6 +393,10 @@ User, issue reporter, wiki editor, documentation, API client developer.
 Since March 2013.
 jancoding@gmx.com
 
+Alex Jordan (AJ)
+(Self-administered) user, issue reporter/triager, programmer, code reviewer
+Since September 2015
+alex@strugee.net
 
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
