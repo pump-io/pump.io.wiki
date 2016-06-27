@@ -23,8 +23,8 @@ Conservancy Application Questions:
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
-The project was born lead by Evan Prodromou and his company E14N. 
-We are transitioning now to a community governance:
+The project was born led by Evan Prodromou and his company E14N. 
+We are transitioning now to a community governance model:
 * Several people have commit access to the codebase now
 * We are having monthly community meetings and logs are published 
 * E14N is willing to allow others to adopt the pump.io nodes and services
@@ -93,7 +93,7 @@ users).
 STATUS: DONE
 CHECKS: larjona - Ok, strugee - Ok
 
-The project software is licensed Apache License 2.0.
+The project software is licensed under Apache License 2.0.
 
 However, there are several popular JavaScript libraries under the `public/javascript/libs` directory which are under various licenses:
 
@@ -115,7 +115,7 @@ However, there are several popular JavaScript libraries under the `public/javasc
 * JQuery-spin.js: Apache 2.0
 * Underscore.js: MIT
 
-The project also installs numerous dependencies automatically via npm. There are too many to enumerate here, but they're all licensed under licenses compatible with the FSF free software definition and the OSI open source definition.
+The project also installs numerous dependencies automatically via npm (i.e. not included directly in the repository). There are too many to enumerate here, but they're all licensed under licenses compatible with the FSF free software definition and the OSI open source definition.
 
 5 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
@@ -126,8 +126,9 @@ CHECKS: larjona - Ok
 * 1.1 will upgrade some other dependencies (Express) and rewrite of the templates in a language that is maintained (the current language of the templates is unmaintained).
 * The community will set a roadmap for 1.x or 2.x versions after 1.0 is released
 * The short-term milestones in the community roadmap are: setting a Code of Conduct (done), applying to Conservancy, set an adoption plan for current pump.io servers that are administered by E14N (some of them are pump nodes, some other host pump services), improve documentation, agree in methods and logistics of fundraising to help the sustainability of the project and the network.
+* Long-term, we would like to migrate to newer standards being developed in the W3C SocialWG - specifically, ActivityStreams 2.0 and ActivityPub. There are also a lot of improvements to the Web UI's usability that we'd like to do.
 
-6 *** Please give us the main link to the projects primary website.
+6 *** Please give us the main link to the project's primary website.
 
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
@@ -158,7 +159,7 @@ No.
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
-No, there are no ongoing fundraising projects currently.  
+No, there are currently no ongoing fundraising projects.  
 Our donor base is expected to be distributed geographically all around the world.
 
 10 *** Going forward, once inside Conservancy, how do you expect to spend funds
@@ -241,9 +242,9 @@ CHECKS: larjona - ok
 
 In 2008, Evan Prodromou launched StatusNet, a decentralized, federated networking tool whose public face, identi.ca, became the microblogging service of choice for many free software advocates and open enthusiasts.
 
-In 2012 he develops Pump.io: a leaner, simpler, more efficient, social networking server with simple APIs. 
+In 2012 he developed Pump.io: a leaner, simpler, more efficient, social networking server with simple APIs. 
 
-In December 2012 Evan Prodromou announces the close of StatusNet (the project's code has since become part of the GNU Social project) and the migration to the servers that he was handling (identi.ca among them) to use the new Pump.io software.
+In December 2012 Evan Prodromou announced the close of StatusNet (the project's code has since become part of the GNU Social project) and the migration of the servers that he was handling (identi.ca among them) to use the new Pump.io software.
 
 Evan Prodromou deployed 10 pump.io servers open to public registration.
 
@@ -282,8 +283,8 @@ CHECKS: larjona - OK
 
 We have monthly IRC meetings where anybody can show up and propose anything.
 https://pumpit.info/pumpio
-We try to reach consensus by dialog. We still didn't developed decision-making processes in the community.
-When there are disputes, for now, we trust Evan's Prodromou voice, since we didn't developed community governance yet.
+We try to reach consensus by dialog. We still haven't developed decision-making processes in the community.
+When there are disputes, for now, we trust Evan Prodromou's voice, since we haven't developed community governance yet.
 We have agreed to use the Contributor Covenant Code of Conduct https://github.com/e14n/pump.io/blob/master/CODE_OF_CONDUCT.md
 
 List of people with commit rights:
@@ -292,16 +293,16 @@ Chris Webber
 Alex Jordan
 Laura Arjona 
 
-List of people with OP rights in the #pump.io channel
+List of people with OP rights in the #pump.io channel:
 Evan Prodromou 
 Laura Arjona (larjona)
 Chris Webber
 
-List of people handling the community account pumpio@pumpit.info
+List of people handling the community account pumpio@pumpit.info:
 Laura Arjona (larjona@identi.ca )
 Jan Kusanagi (jankusanagi@identi.ca)
 Chris Webber
-Alex Jordan
+Alex Jordan (alex@pump.strugee.net)
 
 19 *** Does your project currently offer, or wish to offer any consulting or
     training services (such as deployment, administration or other such
@@ -312,7 +313,7 @@ STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
 We don't offer that service.
-There is community user-to-user help for users, sysadmins and developers
+There is community user-to-user help for users, sysadmins and developers.
 
 20 *** Is anyone in the project currently offering a Software as a Service
     system based on project?  If so, how is that offering governed,
@@ -343,7 +344,7 @@ https://wiki.debian.org/Javascript/Nodejs/Tasks/Pump.io
 Other packaging efforts:
 Docker image: https://github.com/e14n/pump.io/issues/789
 
-OTOH, there is work being done in pump.io to relay on non-obsolete dependencies.
+OTOH, there is work being done in pump.io to upgrade to non-obsolete dependencies.
  
 22 *** Does your project have any existing for-profit or non-profit
     affiliations, funding relationships, or other agreements between the
@@ -386,7 +387,7 @@ To take into account:
 * We can talk about an average of 5,000 users per E14N server, and there are 10 of them, hence, at least, 50,000 more users. We cannot say how many of them are spam or idle accounts.
 * 94 hosts minus the 10 of E14N can lead us to think about "dozens of pump.io sysadmins" (people that took care to deploy a server and register it into the network).
 * The community meetings (developers, core members) usually list more than 5 people actively participating, plus some more lurking (say hello at the beginning).
-* Github statistics:
+* GitHub statistics:
 https://github.com/e14n/pump.io/network/members lists 267 community members (committers, issue reporters...)
 https://github.com/e14n/pump.io/graphs/contributors lists 17 contributors (Aug 28, 2011 – Jun 24, 2016, contributions to master, excluding merge commits)
 https://github.com/e14n/pump.io/graphs/traffic lists: 22 Clones, 18 Unique cloners, 1,065 Views, 265 Unique visitors
@@ -417,6 +418,7 @@ jancoding@gmx.com
 
 Alex Jordan (AJ)
 (Self-administered) user, issue reporter/triager, programmer, code reviewer
+No afmodeltions (student)
 Since September 2015
 alex@strugee.net
 
@@ -428,7 +430,7 @@ STATUS: NEEDS WORK
 Status of the network: http://pumpstatus.jpope.org/dashboard/checks
 Community account (updates about the community, meeting calls and logs): 
 https://pumpit.info/pumpio
-The project in github hosts the source code, wiki (documentation) and 
+The project in GitHub hosts the source code, wiki (documentation) and 
 bug tracker.
 A new documentation project is being built here: 
 http://pumpio.readthedocs.org/en/latest/
