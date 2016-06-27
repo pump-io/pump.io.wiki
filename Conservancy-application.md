@@ -90,10 +90,32 @@ users).
     license").  Please be sure to include information on documentation
     licensing as well as software licensing.
 
-STATUS: NEEDS WORK
-CHECKS: larjona - Ok, strugee - inaccurate
+STATUS: DONE
+CHECKS: larjona - Ok, strugee - Ok
 
 The project software is licensed Apache License 2.0.
+
+However, there are several popular JavaScript libraries under the `public/javascript/libs` directory which are under various licenses:
+
+* Backbone.js: MIT
+* Bootstrap-lightbox.js: Apache 2.0
+* Bootstrap.js: Apache 2.0
+* JQuery: MIT
+* JQuery.easydate: MIT
+* JQuery.fineuploader: MIT
+* json2.js: Public Domain
+* Modernizr: MIT
+* oauth.js: MIT
+* select2.js: Apache 2.0/GPLv2 dual license
+* sha1.js: BSD 3-clause
+* sockjs: MIT
+* spin.js: MIT
+* wysihtml5.js: MIT
+* bootstrap-wysihtml5.js: MIT
+* JQuery-spin.js: Apache 2.0
+* Underscore.js: MIT
+
+The project also installs numerous dependencies automatically via npm. There are too many to enumerate here, but they're all licensed under licenses compatible with the FSF free software definition and the OSI open source definition.
 
 5 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
