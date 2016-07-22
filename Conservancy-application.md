@@ -422,6 +422,11 @@ No afmodeltions (student)
 Since September 2015
 alex@strugee.net
 
+Mats Sjöberg (sazius)
+(Self-administered) user, API client developer, documentation.
+Since May 2013.
+mats@sjoberg.fi
+
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
 
