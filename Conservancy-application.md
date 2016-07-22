@@ -183,7 +183,7 @@ names and virtual machines hosting pump.io nodes) as needed
 STATUS: DONE, PLEASE REVIEW
 CHECKS: larjona - Ok
 
-We still don't know.
+We are willing to participate in fundraising efforts.
 
 12 *** Does your project owe funds to anyone?
 STATUS: DONE, PLEASE REVIEW
