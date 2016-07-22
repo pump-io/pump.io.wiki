@@ -171,10 +171,10 @@ STATUS: PROPOSAL, PLEASE REVIEW (FIXME-agreement needed)
 CHECKS: larjona - Ok
 
 Funds would go mainly to: 
-* cover the costs of the community infrastructure (domain 
-names and virtual machines hosting pump.io nodes)
 * fund developer time so certain bugs are fixed or certain features developed
 * promotion of the project to increase adoption
+* cover the costs of the community infrastructure (domain 
+names and virtual machines hosting pump.io nodes) as needed
 
 11 *** Is your project able and willing to participate in fundraising
     campaigns with Conservancy on an annual or perhaps more frequent
