@@ -405,6 +405,12 @@ https://github.com/e14n/pump.io/graphs/traffic lists: 22 Clones, 18 Unique clone
     contributors if they made substantial contributions.
 
 STATUS: NEEDS WORK
+Evan Prodromou
+Founder of the project, main and lead developer, code reviewer
+Founder, creator and main developer of other 3rd party services (spamicity, databanks, open farm game, bridges to other networks, and other)
+Hosts more than 10 nodes in the network
+From the beginning, on.
+evan@e14n.com
 
 Laura Arjona Reina
 User, issue reporter, issue triager, wiki editor, community manager
@@ -423,9 +429,22 @@ Since September 2015
 alex@strugee.net
 
 Mats Sjöberg (sazius)
-(Self-administered) user, API client developer, documentation.
+(Self-administered) user, documentation, API client developer (Pumpa).
 Since May 2013.
 mats@sjoberg.fi
+
+James Michael DuPont
+JamesMikeDuPont@gmail.com
+https://github.com/h4ck3rm1k3
+User, issue reporter, 4 commits
+Old committer: 4 commits in October 2015. We're not sure about their current involvement.
+
+Michele Azzolari
+https://github.com/macno
+User, issue reporter, 4 commits, API client developer (Puma).
+Old committer: 4 commits in March 2013. We're not sure about their current involvement.
+
+
 
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
