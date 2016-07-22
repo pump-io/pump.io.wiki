@@ -449,6 +449,12 @@ Carlos Solís
 csolisr@riseup.net
 User, issue reporter, 3 commits.
 Old committer: 3 commits in June 2013. We're not sure about their current involvement.
+
+Diane Trout
+diane@ghic.org
+https://github.com/detrout/
+User, self-hoster, issue reporter,  2 commits.
+
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
 
