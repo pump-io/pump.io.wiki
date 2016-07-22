@@ -440,12 +440,15 @@ User, issue reporter, 4 commits
 Old committer: 4 commits in October 2015. We're not sure about their current involvement.
 
 Michele Azzolari
+macno@macno.org
 https://github.com/macno
 User, issue reporter, 4 commits, API client developer (Puma).
 Old committer: 4 commits in March 2013. We're not sure about their current involvement.
 
-
-
+Carlos Solís 
+csolisr@riseup.net
+User, issue reporter, 3 commits.
+Old committer: 3 commits in June 2013. We're not sure about their current involvement.
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
 
