@@ -455,6 +455,11 @@ diane@ghic.org
 https://github.com/detrout/
 User, self-hoster, issue reporter,  2 commits.
 
+Christopher Webber
+cwebber@dustycloud.org
+GNU MediaGoblin developer, on W3C SocialWG group (standards building off of pump.io's work)
+User, occasional community organizer
+
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
 
