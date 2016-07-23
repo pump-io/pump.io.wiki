@@ -1,7 +1,9 @@
 This is being done for 1.0.0, but it can be reused for later releases.
+
 Put your ideas in the "Brainstorming" section if you don't know when they should be done.
 If you know when, put it directly in the corresponding section.
-Eventually, everything from "Brainstorming" will be moved to the corresponding section and Brainstorming will become empty.
+Feel free to reorder items in each section (things to be done first go upper).
+Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 ## Brainstorming
 
