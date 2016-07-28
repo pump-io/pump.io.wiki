@@ -424,7 +424,7 @@ jancoding@gmx.com
 
 Alex Jordan (AJ)
 (Self-administered) user, issue reporter/triager, programmer, code reviewer
-No afmodeltions (student)
+No affiliations (student)
 Since September 2015
 alex@strugee.net
 
