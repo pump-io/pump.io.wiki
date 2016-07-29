@@ -477,7 +477,7 @@ https://pumpit.info/pumpio
 The project in GitHub hosts the source code, wiki (documentation) and 
 bug tracker.
 A new documentation project is being built here: 
-http://pumpio.readthedocs.org/en/latest/
+https://pumpio.readthedocs.io/en/latest/
 
 Please note that your answers will be shared with Conservancy's Board of
 Directors, its Evaluation Committee (the membership of which is
