@@ -461,7 +461,8 @@ GNU MediaGoblin developer, on W3C SocialWG group (standards building off of pump
 User, occasional community organizer
 
 Stephen Sekula
-https://github.com/stephensekula
+steve@polari.us
+http://www.physics.smu.edu/sekula
 User, selfhoster, developer of 3rd party client-bridge, content creator.
 Since 2013.
 
