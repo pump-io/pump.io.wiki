@@ -460,6 +460,12 @@ cwebber@dustycloud.org
 GNU MediaGoblin developer, on W3C SocialWG group (standards building off of pump.io's work)
 User, occasional community organizer
 
+Stephen Sekula
+***somemail@... (TODO)
+User, selfhoster, developer of 3rd party client-bridge, content creator.
+Since 2013.
+
+
 25 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
 
