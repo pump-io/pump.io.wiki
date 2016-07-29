@@ -406,32 +406,32 @@ https://github.com/e14n/pump.io/graphs/traffic lists: 22 Clones, 18 Unique clone
 
 STATUS: NEEDS WORK
 Evan Prodromou
+evan@e14n.com
 Founder of the project, main and lead developer, code reviewer
 Founder, creator and main developer of other 3rd party services (spamicity, databanks, open farm game, bridges to other networks, and other)
 Hosts more than 10 nodes in the network
 From the beginning, on.
-evan@e14n.com
 
 Laura Arjona Reina
+larjona@larjona.net
 User, issue reporter, issue triager, wiki editor, community manager
 From Jan 2013 on.
-larjona@larjona.net
 
 JanKusanagi
+jancoding@gmx.com
 User, issue reporter, wiki editor, documentation, API client developer.
 Since March 2013.
-jancoding@gmx.com
 
 Alex Jordan (AJ)
+alex@strugee.net
 (Self-administered) user, issue reporter/triager, programmer, code reviewer
 No affiliations (student)
 Since September 2015
-alex@strugee.net
 
 Mats Sjöberg (sazius)
+mats@sjoberg.fi
 (Self-administered) user, documentation, API client developer (Pumpa).
 Since May 2013.
-mats@sjoberg.fi
 
 James Michael DuPont
 JamesMikeDuPont@gmail.com
@@ -461,7 +461,7 @@ GNU MediaGoblin developer, on W3C SocialWG group (standards building off of pump
 User, occasional community organizer
 
 Stephen Sekula
-***somemail@... (TODO)
+https://github.com/stephensekula
 User, selfhoster, developer of 3rd party client-bridge, content creator.
 Since 2013.
 
