@@ -1,3 +1,9 @@
+This page is frozen and it's kept as is for archive purposes.
+The text below is going to be sent to Software Freedom Conservancy for applying as project member.
+Date of freeze: 2016/07/31
+Date of application:
+
+
 ```
 ######################################################################
 
