@@ -17,12 +17,13 @@ On 2015-09-21 there was an informal ad-hoc meeting in #pump.io IRC channel, the 
 # Next meeting
 Pump.io Community meetings happen, usually, the third Friday of the month, at 20:00 UTC.
 
-* [2016/08/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-08-19)
+* [2016/09/16](https://github.com/e14n/pump.io/wiki/Meeting-2016-09-16)
 
 # Former Meetings
 
 Add here links to wiki pages for old meetings.
 
+* [2016/08/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-08-19)
 * [2016/07/22](https://github.com/e14n/pump.io/wiki/Meeting-2016-07-15)
 * [2016/06/24](https://github.com/e14n/pump.io/wiki/Meeting-2016-06-24)
 * [2016/05/20](https://github.com/e14n/pump.io/wiki/Meeting-2016-05-20)
