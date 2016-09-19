@@ -12,7 +12,6 @@ See also: [[Libraries]]
 * https://openfarmgame.com/ - A farming game for the pump network
 * http://pumplive.com/ - Stats server
 * https://ofirehose.com/ - The pump network firehose
-* http://brdcst.it/ - Broadcast your blog, µblog, etc feeds to your social networks, including pump.io
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
 * https://rss.io.jpope.org/ - Alternate for pump2rss.com
 * http://pumpiostatus.website - Check the status and uptime of all registered Pump servers
@@ -34,7 +33,7 @@ See also: [[Libraries]]
 * [Choqok](http://choqok.gnufolks.org/) - KDE micro-blogging client
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
-* [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts. ALPHA release.
+* [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts.
 * [Manivela](https://gitlab.com/sotitrox/manivela) - command line client written in PHP. Documentation in Spanish. Source code in [https://gitlab.com/sotitrox/manivela](https://gitlab.com/sotitrox/manivela)
 
 
