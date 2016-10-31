@@ -2,11 +2,17 @@ This page documents how to run Pump.io from Git master, as opposed to the versio
 
 # Installation
 
-Installation is super easy. Run:
+Installation is super easy if you have an npm-based install (recommended). Run:
 
     $ [sudo] npm install -g e14n/pump.io
 
 This will work even if you already have the npm version installed.
+
+If you have a source-based install (i.e. you cloned via git and ran `npm install`), you can do:
+
+    $ git checkout master # Only needed the first time
+    $ git pull
+    $ npm install
 
 # Considerations
 
