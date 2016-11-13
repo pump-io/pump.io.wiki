@@ -21,7 +21,8 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 * Bump package.json version
 * Update the README.md file (version, pre-requisites, colophon) (_must_ be done before publishing)
-* Make sure the change log is up-to-date
+* Update manpage version and date
+* Make sure the change log is up-to-date (including latest version number)
 * Tag the release
 * Publish to npm
 * Update http://pump.io 
