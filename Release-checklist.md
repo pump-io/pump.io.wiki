@@ -39,6 +39,8 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 ## Release channel notes
 
+**tl;dr:** `master` is considered the latest alpha, the latest beta is on the `beta` branch, and each stable release gets its own maintenance branch. Changes are propagated with merges when it makes sense, otherwise cherry-picks are used. Change log entries are always added on `master` and then merged/cherry-picked into other branches; version number bumps happen only on the relevant branch.
+
 ### Alpha/nightlies
 
 * Push to `master`
