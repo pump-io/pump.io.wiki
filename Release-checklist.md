@@ -19,10 +19,13 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 ## Things to do when the code is ready for release
 
-* Update the README.md file (version, prerequisites, colophon) (_must_ be done before publishing)
-* Update manpage version and date
-* Make sure the change log is up-to-date (including latest version number)
-* Run `npm version` (bumps `package.json` `version`, commits, and tags)
+* Update docs' prose, if necessary
+  * README.md prerequisites
+  * README.md colophon
+  * Manpage text
+  * Change log
+* Run `npm version` (updates all version numbers and the manpage timestamp, then commits and tags)
+* Git push
 * `npm publish`
 * Update http://pump.io 
 * Update relevant parts of the wiki (install instructions) or move them to readthedocs
