@@ -26,6 +26,7 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
   * Change log
 * Run `npm version` (updates all version numbers and the manpage timestamp, then commits and tags)
 * Git push
+* `npm run fullbuild`
 * `npm publish`
 * Update http://pump.io 
 * Update relevant parts of the wiki (install instructions) or move them to readthedocs
