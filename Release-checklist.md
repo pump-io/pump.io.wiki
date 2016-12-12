@@ -8,6 +8,7 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 ## Brainstorming
 
 * Instructions how to install from scratch
+* Is the cherry-picking advice for beta releases the best idea?
 
 ## Things that need to happen *before* the release can be made
 
@@ -36,3 +37,48 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 * Upgrade E14N nodes
 * Contact maintainers of prominent nodes?
 
+## Release channel notes
+
+### Alpha/nightlies
+
+* Push to `master`
+* Have `package.json` `version` end with `-alpha.0`
+* Bump semver-major as necessary
+* Don't ever publish to npm
+
+### Beta
+
+#### All releases
+
+* Prepare change log entries on `master`
+* Have `package.json` `version` end with `-beta.N` where `N` is the beta iteration (starting at zero)
+* When resolving `package.json` conflicts keep the `"version":` line that came from `master` (this is because if you modify it to have the desired version number, `npm version` will refuse to run)
+* Run `npm version` with the exact desired version number
+* Run `npm version` on the `beta` branch
+* When `npm publish`ing, make sure to publish to the `beta` dist-tag
+
+#### Initial beta releases
+
+* To release, checkout `beta` and perform a merge from `master`
+
+#### Beta updates
+
+* Prepare fixes on `master`
+* If it's possible to merge `master` to `beta` without introducing unwanted changes, then do so - otherwise cherry-pick relevant commits (including the change log update)
+
+### Release
+
+#### All releases
+
+* Before release, prepare change log entries on `master` and cherry-pick to `beta`
+* Commit version number changes (i.e. dropping the `-beta.N` suffix/bumping the semver patch number) on the release branch
+
+#### Initial releases
+
+* To release, branch `A.B.x` off the `beta` branch, where `A` is the major version and `B` is the minor version (do not indicate patch version in the branch name)
+* Bump semver-minor on `master` (don't use `npm version`)
+
+#### Patch releases
+
+* When pushing patch releases, commit the fix to `master` then cherry-pick the commit to the release branch
+* Cherry-pick the change log update to the release branch in addition to `beta`
