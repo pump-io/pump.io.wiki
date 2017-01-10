@@ -1,6 +1,6 @@
 pump.io follows a time-based release schedule; this page documents exactly how that schedule functions. The high-level overview is that releases are made every month, switching between beta and stable releases.
 
-For the technical implementation of these policies, see [[Release checklist]].
+For the technical implementation of these policies, see [[Release checklist]]; for security support information, see [[Security]].
 
 # Stable releases
 
