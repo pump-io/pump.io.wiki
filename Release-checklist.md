@@ -29,7 +29,8 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 * Git push
 * `npm run fullbuild`
 * `npm publish`
-* Update http://pump.io 
+* Update http://pump.io
+* Update GitHub Releases (TODO: this should be automated)
 * Update relevant parts of the wiki (install instructions) or move them to readthedocs
 * Update installation instructions in readthedocs (or version it?)
 
