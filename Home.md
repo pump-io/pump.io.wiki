@@ -5,6 +5,13 @@ This is documentation for the pump.io social server.
 * [API](https://github.com/e14n/pump.io/blob/master/API.md)
 * [[Community]]
 
+Project policies
+----------------
+
+* [[Security]]
+* [[Release cycle]]
+* [[Release checklist]]
+
 Cookbook
 --------
 
