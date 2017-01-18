@@ -1,7 +1,7 @@
 
 Status of the network (for now, rudimentary, just check if the servers are up or down).
 
-*** Status of Pump.io servers...
+## Status of Pump.io servers...
 
 
 > identi.ca: [92mServer: pump.io/1.0.0 express/2.5.11 node.js/v4.2.6[0m
@@ -37,5 +37,5 @@ Status of the network (for now, rudimentary, just check if the servers are up or
 > e14n.com: [91m-- FAILED --[0m
 
 *** Check complete! ****** 11 failed! (5 were OK)
-Last check: 
+Last check: 2017-01-18 18:24
 
