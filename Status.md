@@ -1,6 +1,9 @@
 
 Status of the network (for now, rudimentary, just check if the servers are up or down).
 
+A better status page, in pumpstatus.strugee.net, coming soon
+
+If this is empty or outdated, you can also check https://sjoberg.fi/pumpcheck.txt
 ## Status of Pump.io servers...
 
 
@@ -38,5 +41,5 @@ Status of the network (for now, rudimentary, just check if the servers are up or
 
 *** Check complete! ****** 11 failed! (5 were OK)
 
-Last check: 2017-01-18 18:28
+Last check: 2017-01-18 18:44
 
