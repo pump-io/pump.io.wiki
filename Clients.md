@@ -4,21 +4,10 @@ See also: [[Libraries]]
 
 ## Web
 
-* https://ih8.it/ - Hate button for the web
-* https://hip2.it/ - Like button
-* https://lurve.jpope.org/ - Love button
-* https://pump2status.net/ - Find your StatusNet friends on the pump network
-* https://pump2tweet.com/ - Send activities from the pump network to Twitter
-* https://openfarmgame.com/ - A farming game for the pump network
-* http://pumplive.com/ - Stats server
 * https://ofirehose.com/ - The pump network firehose
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
-* https://rss.io.jpope.org/ - Alternate for pump2rss.com
-* http://pumpiostatus.website - Check the status and uptime of all registered Pump servers
 * https://gitlab.com/sotitrox/granada - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish. Other deployments: http://granada.mamalibre.com.ar/
-* http://hubub.e43.eu/ - View the Firehose aka what's happening in pump.io, in real time. Source code in https://github.com/oshepherd/hubub . Other deployments: https://hubub.polari.us/
-* https://pumpbridge.me/ - Connects pump.io to facebook and googleplus. Source code at https://wald.intevation.org/projects/pumpbridge/
-* https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instances at https://pump.mamalibre.com.ar/ and https://www.inventati.org/ppump/
+* https://wald.intevation.org/projects/pumpbridge/ - source code to connect pump.io to facebook and googleplus. * https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instance at https://www.inventati.org/ppump/
 
 ## Desktop
 
