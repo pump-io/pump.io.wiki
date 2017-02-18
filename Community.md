@@ -2,13 +2,15 @@ We are trying to grow the Pump.io community and maybe transition to a community-
 We are preparing our application for Conservancy membership:
 [Conservancy application](https://github.com/e14n/pump.io/wiki/Conservancy-application)
 
-# Community accounts, communication
+# Communication channels
+
+We hang out in #pump.io on the [Freenode](https://freenode.net) IRC network, and there's an XMPP conference room (with an IRC bridge) at [pump.io@muc.jappix.com](xmpp:pump.io@muc.jappix.com?join). Feel free to get in touch!
+
+# Community accounts
 
 There is an official Pump.io community account at [pumpio@pumpit.info](https://pumpit.info/pumpio). This account will broadcast community meeting times and updates.
 
 There is also a Twitter mirror, [@pumpdotio](https://twitter.com/pumpdotio).
-
-Feel free to get in touch! We hang out in #pump.io on Freenode, and there's an XMPP conference room (with an IRC bridge) at [pump.io@muc.jappix.com](xmpp:pump.io@muc.jappix.com).
 
 # Origin (first 'community meeting')
 
