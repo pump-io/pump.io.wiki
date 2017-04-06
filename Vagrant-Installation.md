@@ -1,6 +1,6 @@
-# Vagrant Installation
-
 **Note:** the instructions in this page are outdated and not officially supported or recommended by the pump.io project. See [#1302](https://github.com/pump-io/pump.io/issues/1302) which tracks official Vagrant support.
+
+# Vagrant Installation
 
 Document Version 0.1 (Jan 28th, 2015)
 
