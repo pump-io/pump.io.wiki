@@ -1,5 +1,7 @@
 # Vagrant Installation
 
+**Note:** the instructions in this page are outdated and not officially supported or recommended by the pump.io project. See [#1302](https://github.com/pump-io/pump.io/issues/1302) which tracks official Vagrant support.
+
 Document Version 0.1 (Jan 28th, 2015)
 
 The intention of this document is to give prospective administrators more information on developing and testing VM builds running Pump.io.
