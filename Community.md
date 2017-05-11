@@ -4,7 +4,7 @@ We are preparing our application for Conservancy membership:
 
 # Communication channels
 
-We hang out in #pump.io on the [Freenode](https://freenode.net) IRC network, and there's an XMPP conference room (with an IRC bridge) at [pump.io@muc.jappix.com](xmpp:pump.io@muc.jappix.com?join). Feel free to get in touch!
+We hang out in #pump.io on the [Freenode](https://freenode.net) IRC network, and there's an XMPP conference room (with an IRC bridge) at [pump.io@conference.movim.eu](xmpp:pump.io@conference.movim.eu?join). Feel free to get in touch!
 
 # Community accounts
 
