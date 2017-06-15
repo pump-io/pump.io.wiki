@@ -21,7 +21,7 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
   * README.md colophon
   * Manpage text
   * Change log
-* Run `npm version` (updates all version numbers and the manpage timestamp, then commits and tags)
+* Run `npm version` (updates all version numbers and the manpage timestamp, then commits, tags and pushes)
 * `npm publish`
 * Update GitHub Releases (TODO: this should be automated)
 * Update installation instructions in readthedocs (or version it?)
