@@ -16,7 +16,7 @@ If you have a source-based install (i.e. you cloned via git and ran `npm install
 
 # Considerations
 
-pump.io's git master is, generally-speaking, suitable for daily use. A fair amount of effort is put into making sure that this remains the case, and that things aren't merged to `master` unless they're stable and ready. Additionally, at least as of 2016-06-07 (with npm's `pump.io@latest` being `0.3.0`), git master is actually more stable, because a lot of bugfixes, etc. have gone in since the last npm release.
+pump.io's git master is, generally-speaking, suitable for daily use. A fair amount of effort is put into making sure that this remains the case, and that things aren't merged to `master` unless they're stable and ready. 
 
 That being said, running from git master is not for the faint of heart. At the very least, you should have a basic understanding of how npm works (e.g. how npm resolves dependencies and how those dependencies are organized on the filesystem), how to read Node.js stack traces, and be willing and able to file good bug reports, because things _will_ break from time to time.
 
