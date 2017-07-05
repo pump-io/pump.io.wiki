@@ -8,6 +8,8 @@ Some more notes:
 
 If the version of Node.js shipped by your distribution of choice is too old, you could consider using [NodeSource's binary packages][nodesource]. We will also be introducing a Docker image soon, which will allow running pump.io regardless of the underlying distribution's Node.js version.
 
+Running pump.io on any JavaScript engine other than V8 is unsupported.
+
 Questions can be directed to the [[community]].
 
  [Node.js support schedule]: https://github.com/nodejs/LTS#lts-schedule1
