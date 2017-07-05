@@ -4,7 +4,7 @@ This page documents how to run pump.io from Git master, as opposed to the stable
 
 Unlike the versions published to the registry, npm 5 or better is **required** to install pump.io from git master. The installation will detect if you have an outdated npm and abort until you upgrade.
 
-See 90e0d36df5ca268131b8bea1ac83d7c54d8989eb for the gory details.
+See commit [90e0d3][] for the gory details.
 
 # Installation
 
@@ -35,5 +35,6 @@ That being said, running from git master is not for the faint of heart. At the v
 * Glance through the logs once and a while for errors (or even better, practice [artificial ignorance][2])
 * File any and all bugs you encounter (but search for duplicates first!)
 
+ [90e0d3]: https://github.com/pump-io/pump.io/commit/90e0d36df5ca268131b8bea1ac83d7c54d8989eb
  [1]: https://github.com/e14n/pump.io/wiki/Community#community-accounts-communication
  [2]: http://www.ranum.com/security/computer_security/papers/ai/index.html
