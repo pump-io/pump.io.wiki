@@ -66,11 +66,11 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 #### All releases
 
-* Before release, prepare change log entries on `master` and cherry-pick to `beta`
 * Commit version number changes (i.e. dropping the `-beta.N` suffix/bumping the semver patch number) on the release branch
 
 #### Initial releases
 
+* Before release, prepare change log entries on `master` and cherry-pick to `beta`
 * To release, branch `A.B.x` off the `beta` branch, where `A` is the major version and `B` is the minor version (do not indicate patch version in the branch name)
 * Bump semver-minor on `master` (don't use `npm version`)
 
