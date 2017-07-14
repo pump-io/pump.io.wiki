@@ -74,10 +74,9 @@ To merge:
   * Change log
 * Follow release-dependent instructions (see below)
 * Run `npm version` (updates all version numbers and the manpage timestamp, then commits, tags and pushes)
+  * Do this _on the release branch_
 * `npm publish`
 * Update GitHub Releases (TODO: this should be automated)
-
-* Commit version number changes (i.e. dropping the `-beta.N` suffix/bumping the semver patch number) on the release branch
 
 #### Initial releases
 
