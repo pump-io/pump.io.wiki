@@ -7,24 +7,15 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 * Is the cherry-picking advice for beta releases the best idea?
 
-## Things that need to happen *before* the release can be made
+## Pre-release tasks
 
 * Testing
  * Put out a call for testing on pumpio@pumpit.info
  * Possibly upgrade one or two E14N nodes?
 * Write instructions for upgrading for semver-major releases
-
-## Things to do when the code is ready for release
-
-* Update docs' prose, if necessary
-  * README.md prerequisites
-  * README.md colophon
-  * Manpage text
-  * Change log
-* Run `npm version` (updates all version numbers and the manpage timestamp, then commits, tags and pushes)
-* `npm publish`
-* Update GitHub Releases (TODO: this should be automated)
 * Update installation instructions in readthedocs (or version it?)
+
+## Post-release tasks
 
 * Pumpit.info/pumpio note about the release
 * Tweet about the release
@@ -46,18 +37,28 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 #### All releases
 
+* Update docs' prose, if necessary
+  * README.md prerequisites
+  * README.md colophon
+  * Manpage text
+  * Change log
 * Prepare change log entries on `master`
-* Have `package.json` `version` end with `-beta.N` where `N` is the beta iteration (starting at zero)
-* When resolving `package.json` conflicts keep the `"version":` line that came from `master` (this is because if you modify it to have the desired version number, `npm version` will refuse to run)
-* Run `npm version` with the exact desired version number
-* Run `npm version` on the `beta` branch
-* When `npm publish`ing, make sure to publish to the `beta` dist-tag
+* Merge
+  * See below - this depends on the type of release
+  * When resolving `package.json` conflicts keep the `"version":` line that came from `master` (this is because if you modify it to have the desired version number, `npm version` will refuse to run)
+* Run `npm version` (updates all version numbers and the manpage timestamp, then commits, tags and pushes) - have `package.json` `version` end with `-beta.N` where `N` is the beta iteration (starting at zero)
+  * Run `npm version` with the exact desired version number
+  * Run `npm version` on the `beta` branch* `npm publish`
+* `npm publish --tag beta`
+* Update GitHub Releases (TODO: this should be automated)
 
 #### Initial beta releases
 
-* To release, checkout `beta` and perform a merge from `master`
+* To merge, checkout `beta` and perform a merge from `master`
 
 #### Beta updates
+
+To merge:
 
 * Prepare fixes on `master`
 * If it's possible to merge `master` to `beta` without introducing unwanted changes, then do so - otherwise cherry-pick relevant commits (including the change log update)
@@ -66,15 +67,25 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 
 #### All releases
 
+* Update docs' prose, if necessary
+  * README.md prerequisites
+  * README.md colophon
+  * Manpage text
+  * Change log
+* Follow release-dependent instructions (see below)
+* Run `npm version` (updates all version numbers and the manpage timestamp, then commits, tags and pushes)
+* `npm publish`
+* Update GitHub Releases (TODO: this should be automated)
+
 * Commit version number changes (i.e. dropping the `-beta.N` suffix/bumping the semver patch number) on the release branch
 
 #### Initial releases
 
-* Before release, prepare change log entries on `master` and cherry-pick to `beta`
-* To release, branch `A.B.x` off the `beta` branch, where `A` is the major version and `B` is the minor version (do not indicate patch version in the branch name)
+* Prepare change log entries on `master` and cherry-pick to `beta`
+* Branch `A.B.x` off the `beta` branch, where `A` is the major version and `B` is the minor version (do not indicate patch version in the branch name)
 * Bump semver-minor on `master` (don't use `npm version`)
 
 #### Patch releases
 
 * When pushing patch releases, commit the fix to `master` then cherry-pick the commit to the release branch
-* Cherry-pick the change log update to the release branch in addition to `beta`
+* Cherry-pick the change log update to the release branch
