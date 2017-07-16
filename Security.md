@@ -2,7 +2,7 @@ This page exists to document pump.io's security policies.
 
 # Reporting security vulnerabilities
 
-Security disclosures can be sent to alex@strugee.net (in the future, this will change to security@pump.io). Please do not use GitHub Issues for serious security problems, as there is no way to make a GitHub issue private.
+Security disclosures can be sent to pumpsecurity@strugee.net (in the future, this will change to security@pump.io). Please do not use GitHub Issues for serious security problems, as there is no way to make a GitHub issue private. Do **not** report security vulnerabilities to any other address, otherwise they won't be routed to the right mailbox and the maintainers may not see them.
 
 # Security support timelines
 
