@@ -48,7 +48,8 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
   * When resolving `package.json` conflicts keep the `"version":` line that came from `master` (this is because if you modify it to have the desired version number, `npm version` will refuse to run)
 * Run `npm version` (updates all version numbers and the manpage timestamp, then commits, tags and pushes) - have `package.json` `version` end with `-beta.N` where `N` is the beta iteration (starting at zero)
   * Run `npm version` with the exact desired version number
-  * Run `npm version` on the `beta` branch* `npm publish`
+  * Run `npm version` on the `beta` branch
+  * `npm publish`
 * `npm publish --tag beta`
 * Update GitHub Releases (TODO: this should be automated)
 
