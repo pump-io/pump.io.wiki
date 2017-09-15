@@ -7,7 +7,8 @@ See also: [[Libraries]]
 * https://ofirehose.com/ - The pump network firehose
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
 * https://gitlab.com/sotitrox/granada - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy). Website in Spanish. Other deployments: http://granada.mamalibre.com.ar/
-* https://wald.intevation.org/projects/pumpbridge/ - source code to connect pump.io to facebook and googleplus. * https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instance at https://www.inventati.org/ppump/
+* https://wald.intevation.org/projects/pumpbridge/ - source code to connect pump.io to facebook and googleplus. 
+* https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. Live instance at https://www.inventati.org/ppump/
 
 ## Desktop
 
