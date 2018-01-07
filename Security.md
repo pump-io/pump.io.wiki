@@ -1,4 +1,6 @@
-This page exists to document pump.io's security policies.
+<!-- WARNING: make sure to update the in-repo copy if you update this page. -->
+
+This page exists to document pump.io's security policies. Since the wiki is publicly editable, you can find this document mirrored [in the repository](https://github.com/pump-io/pump.io/blob/master/doc/SECURITY.md), where there is also a detached GPG signature.
 
 # Reporting security vulnerabilities
 
