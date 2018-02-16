@@ -1,6 +1,7 @@
-This is documentation for the pump.io social server.
+This is documentation for the pump.io social server. Nowadays the wiki is mostly used for project policies, but there's a lot of old documentation floating around.
 
-* [[Basic Installation]]
+For up-to-date technical documentation, please see [ReadTheDocs](https://pumpio.readthedocs.io/en/latest/).
+
 * [[Distribution Specific Installation]]
 * [API](https://github.com/e14n/pump.io/blob/master/API.md)
 * [[Community]]
