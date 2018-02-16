@@ -2,6 +2,8 @@ We are trying to grow the Pump.io community and maybe transition to a community-
 We are preparing our application for Conservancy membership:
 [Conservancy application](https://github.com/e14n/pump.io/wiki/Conservancy-application)
 
+See also [[bus factor]] for a more recent, comprehensive list of which community members are responsible for what things.
+
 # Communication channels
 
 We hang out in #pump.io on the [Freenode](https://freenode.net) IRC network, and there's an XMPP conference room (with an IRC bridge) at [pump.io@conference.movim.eu](xmpp:pump.io@conference.movim.eu?join). Feel free to get in touch!
