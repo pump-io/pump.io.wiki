@@ -11,7 +11,7 @@ This page exists to document who is responsible for different parts of the pump.
 | pump.io domain email          | @evanp          | None                               |
 | npm package                   | @strugee        | @evanp                             |
 | http://pump.io webserver      | GitHub          | None                               |
-| `#pump.io` on Freenode        | ?               | ?                                  |
+| `#pump.io` on Freenode        | @larjona        | @cwebber or @evanp                 |
 | XMPP bridge                   | @strugee        | None                               |
 | XMPP room                     | @jankusanagi    | @strugee                           |
 | nodesecurity.io account       | @strugee        | @evanp                             |
