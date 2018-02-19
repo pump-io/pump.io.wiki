@@ -1,19 +1,21 @@
 This page exists to document who is responsible for different parts of the pump.io project, and who has backup access in case something happens to the primary contact.
 
-| Component                     | Primary contact | Backup contact(s)    |
-| ----------------------------- | --------------- | -------------------- |
-| pump-io GitHub org            | @strugee        | @cwebber or @evanp   |
-| e14n GitHub org               | @evanp          | @cwebber             |
-| pump.io GitLab org            | ?               | ?                    |
-| Production pumabot deployment | @strugee        | @jpwall              |
-| pump.io domain ownership      | @evanp          | None                 |
-| pump.io domain DNS            | @evanp          | None                 |
-| pump.io domain email          | @evanp          | None                 |
-| npm package                   | @strugee        | @evanp               |
-| http://pump.io webserver      | GitHub          | None                 |
-| `#pump.io` on Freenode        | ?               | ?                    |
-| XMPP bridge                   | @strugee        | None                 |
-| XMPP room                     | @jankusanagi    | @strugee             |
-| nodesecurity.io account       | @strugee        | @evanp               |
+| Component                     | Primary contact | Backup contact(s)                  |
+| ----------------------------- | --------------- | ---------------------------------- |
+| pump-io GitHub org            | @strugee        | @cwebber or @evanp                 |
+| e14n GitHub org               | @evanp          | @cwebber                           |
+| pump.io GitLab org            | @jankusanagi    | @strugee, [@sazius][], or @larjona |
+| Production pumabot deployment | @strugee        | @jpwall                            |
+| pump.io domain ownership      | @evanp          | None                               |
+| pump.io domain DNS            | @evanp          | None                               |
+| pump.io domain email          | @evanp          | None                               |
+| npm package                   | @strugee        | @evanp                             |
+| http://pump.io webserver      | GitHub          | None                               |
+| `#pump.io` on Freenode        | ?               | ?                                  |
+| XMPP bridge                   | @strugee        | None                               |
+| XMPP room                     | @jankusanagi    | @strugee                           |
+| nodesecurity.io account       | @strugee        | @evanp                             |
+
+ [@sazius]: https://gitlab.com/sazius
 
 Note that the pump-io GitHub org also includes access to the website _contents_ and pumabot's code - "production pumabot deployment" refers to the actual live Node process that runs the bot that sits in `#pump.io`. The pump-io org also grants access to Travis CI and Coveralls.
