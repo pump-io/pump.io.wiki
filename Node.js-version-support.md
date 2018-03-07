@@ -12,5 +12,5 @@ Running pump.io on any JavaScript engine other than V8 is unsupported.
 
 Questions can be directed to the [[community]].
 
- [Node.js support schedule]: https://github.com/nodejs/LTS#lts-schedule1
+ [Node.js support schedule]: https://github.com/nodejs/Release#release-schedule
  [nodesource]: https://github.com/nodesource/distributions
