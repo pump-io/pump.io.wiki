@@ -6,7 +6,7 @@ To start debugging, run pump.io with the --inspect flag
   
     node --inspect bin/pump -c pump.io.json
 
-Next, open “about:inspect” in and Chromium-based browser, if you don't like Chromium you can use the CLI inspector to [debugging](https://nodejs.org/api/debugger.html).
+Next, open “about:inspect” in an Chromium-based browser, if you don't like Chromium you can use the CLI inspector to [debugging](https://nodejs.org/api/debugger.html).
 
     node --inspect bin/pump -c pump.io.json
 
