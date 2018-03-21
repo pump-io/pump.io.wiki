@@ -26,29 +26,11 @@ If you have problems with cluster mode you can try setting the child processes t
 
     "children":  1,
 
-Also, you can see this patch https://github.com/e14n/pump.io/pull/1119 if the error persists
-
-This enables debugging for the forked processes.
-
-Usage :
-
-In your `pump.io.json` add the following
-
-    "debug" : "--debug-brk=5859",
-
-also set the child processes to one
-
-    "children":  1,
-
-Then run
-
-    node-debug bin/pump -c pump.io.json
+Also, you can try this patch https://github.com/e14n/pump.io/pull/1119 if the error persists.
 
 Any [Blink-based](https://en.wikipedia.org/wiki/List_of_web_browsers#Blink-based) browser should work to connect to the debugger on http://127.0.0.1:8080/?ws=127.0.0.1:8080&port=5858
 
 Wait for the fork and switch to the child process http://127.0.0.1:8080/?ws=127.0.0.1:8080&port=5859
-
-See http://stackoverflow.com/a/15578045/782168
 
 # Node debug 
 
