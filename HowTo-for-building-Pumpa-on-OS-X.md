@@ -3,12 +3,12 @@ If you'd like to build [Pumpa](http://saz.im/software/pumpa.html) for yourself o
 * Install [Homebrew](http://mxcl.github.io/homebrew/), it's basically one command you have to paste into Terminal.app.
   This will take a while, so go and grab a coffee.
 * To build Pumpa, you need [QT](http://qt-project.org), [QJson](http://qjson.sourceforge.net), [GNU Aspell](http://aspell.net) and [Tidy](http://tidy.sourceforge.net).
-  Those are installed via home-brew if you enter `brew install qt qjson aspell homebrew/dupes/tidy` in Terminal.app.
+  Those are installed via Homebrew if you enter `brew install qt qjson aspell homebrew/dupes/tidy` in Terminal.app.
   Finish your coffee, this will take a (shorter) while.
 * According to [Stephen Sekula](https://hub.polari.us/steve/note/nZwTcxqRQH6tJmA2p70NDA), one needs to set an environment variable for a successful build.
   Add `export LIBRARY_PATH=/usr/local/lib/` to your `.bashrc`-file. Then restart Terminal.app.
 * After you re-open Terminal.app, `cd` to the directory where you want to save the pumpa source code.
-* Clone the Pumpa repository with `git clone git://gitorious.org/pumpa/pumpa.git`
+* Clone the Pumpa repository with `git clone git://pumpa.branchable.com pumpa`
 * Enter `cd pumpa;qmake;make;open .` to build Pumpa from source and to open the directory in Finder.app.
 * Should pumpa fail to build with [an error about something gone amiss with TidyBuffer](http://cl.ly/WwyM), you can disable tidy (you'll loose the ability to post raw HTML) with `qmake CONFIG+=notidy` and build again with `make`.
 * You should now have a pumpa.app in the directory of your choice.
