@@ -15,6 +15,7 @@ This page exists to document who is responsible for different parts of the pump.
 | XMPP bridge                   | @strugee        | None                               |
 | XMPP room                     | @jankusanagi    | @strugee                           |
 | nodesecurity.io account       | @strugee        | @evanp                             |
+| ReadTheDocs account           | ???             | ???                                |
 
  [@sazius]: https://gitlab.com/sazius
 
