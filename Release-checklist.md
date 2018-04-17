@@ -84,6 +84,7 @@ To merge:
 * Prepare change log entries on `master` and cherry-pick to `beta`
 * Branch `A.B.x` off the `beta` branch, where `A` is the major version and `B` is the minor version (do not indicate patch version in the branch name)
 * Bump semver-minor on `master` (don't use `npm version`)
+* Enable Travis branch cronjob for Docker
 
 #### Patch releases
 
