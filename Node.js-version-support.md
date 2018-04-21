@@ -6,7 +6,7 @@ Some more notes:
 * Releases that completely drop support for any Node.js version will _always_ be marked as semver-major.
 * We reserve the right to make exceptions to this policy for technical reasons, but any such decision will be communicated far enough in advance for folks to plan for it.
 
-If the version of Node.js shipped by your distribution of choice is too old, you could consider using [NodeSource's binary packages][nodesource]. We will also be introducing a Docker image soon, which will allow running pump.io regardless of the underlying distribution's Node.js version.
+If the version of Node.js shipped by your distribution of choice is too old, you could consider using [NodeSource's binary packages][nodesource]. You could also use a [Docker image][docker] if your host is Docker-capable.
 
 Running pump.io on any JavaScript engine other than V8 is unsupported.
 
@@ -14,3 +14,4 @@ Questions can be directed to the [[community]].
 
  [Node.js support schedule]: https://github.com/nodejs/Release#release-schedule
  [nodesource]: https://github.com/nodesource/distributions
+ [docker]: https://pumpio.readthedocs.io/en/latest/installation/about-docker-images.html
