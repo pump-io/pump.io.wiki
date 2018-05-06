@@ -52,6 +52,7 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
   * `npm publish`
 * `npm publish --tag beta`
 * Update GitHub Releases (TODO: this should be automated)
+* Announcement mailing list post
 
 #### Initial beta releases
 
@@ -78,6 +79,7 @@ To merge:
   * Do this _on the release branch_
 * `npm publish`
 * Update GitHub Releases (TODO: this should be automated)
+* Announcement mailing list post
 
 #### Initial releases
 
