@@ -55,7 +55,7 @@ If you know of some organization, such as the FSF or April.org, with a Pump acco
 * [debexpert](https://identi.ca/debexpert): GNU/Linux and Linux Mobile.
 * [rsd](https://pumpdog.me/rsd): rsiddharth.
 * [sirgazil](https://microca.st/sirgazil): Drawing, languages, programming and freedom.
-* [Alberto Moshpirit](https://1realtime.net/AlbertoAru): ArchLinux user, student of physics, vegan and metalhead. I write in Spanish and English.
+* [Alberto Moshpirit](https://mipump.es/Aru): Veganism, FLOSS and more in Spanish and English
 * [Alex Jordan](https://pump.strugee.net/alex): Free software, free network services. Arch Linux, git, Node.js and Emacs. System administration. Self-hosting. [#userops](http://mediagoblin.org/news/userops.html). Pump.io core developer.
 
 
