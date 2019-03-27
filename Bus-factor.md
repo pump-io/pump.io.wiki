@@ -14,7 +14,7 @@ This page exists to document who is responsible for different parts of the pump.
 | `#pump.io` on Freenode        | @larjona        | @cwebber or @evanp                 |
 | XMPP bridge                   | @strugee        | None                               |
 | XMPP room                     | @jankusanagi    | @strugee                           |
-| nodesecurity.io account       | @strugee        | @evanp                             |
+| Snyk account                  | @strugee        | None                               |
 | ReadTheDocs account           | ???             | ???                                |
 
  [@sazius]: https://gitlab.com/sazius
