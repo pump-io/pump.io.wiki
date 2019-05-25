@@ -1,6 +1,6 @@
 We are trying to grow the Pump.io community and maybe transition to a community-governed model of development.
 We are preparing our application for Conservancy membership:
-[Conservancy application](https://github.com/e14n/pump.io/wiki/Conservancy-application)
+[Conservancy application](https://github.com/pump-io/pump.io/wiki/Conservancy-application)
 
 See also [[bus factor]] for a more recent, comprehensive list of which community members are responsible for what things.
 
@@ -16,7 +16,7 @@ There is also a Twitter mirror, [@pumpdotio](https://twitter.com/pumpdotio).
 
 # Origin (first 'community meeting')
 
-On 2015-09-21 there was an informal ad-hoc meeting in #pump.io IRC channel, the summary that Chris Webber made here: https://identi.ca/cwebber/note/1YADzufsQ_29LCJWTA-K_g is also copied here: [2015/09/21](https://github.com/e14n/pump.io/wiki/Meeting-2015-09-21)
+On 2015-09-21 there was an informal ad-hoc meeting in #pump.io IRC channel, the summary that Chris Webber made here: https://identi.ca/cwebber/note/1YADzufsQ_29LCJWTA-K_g is also copied here: [2015/09/21](https://github.com/pump-io/pump.io/wiki/Meeting-2015-09-21)
 
 # Next meeting
 Pump.io Community meetings happen, usually, the third Friday of the month, at 20:00 UTC.
@@ -33,25 +33,25 @@ Add here links to wiki pages for old meetings.
 * [2017/01/20](https://github.com/pump-io/pump.io/wiki/Meeting-2017-01-20)
 * [2016/12/16](https://github.com/pump-io/pump.io/wiki/Meeting-2016-12-16)
 * [2016/11/18](https://github.com/pump-io/pump.io/wiki/Meeting-2016-11-18)
-* [2016/10/21](https://github.com/e14n/pump.io/wiki/Meeting-2016-10-21) which was postponed to [2016/10/28](https://github.com/e14n/pump.io/wiki/Meeting-2016-10-28)
-* [2016/09/16](https://github.com/e14n/pump.io/wiki/Meeting-2016-09-16) which was postponed to [2016/09/23](https://github.com/pump-io/pump.io/wiki/Meeting-2016-09-23)
-* [2016/08/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-08-19)
-* [2016/07/22](https://github.com/e14n/pump.io/wiki/Meeting-2016-07-15)
-* [2016/06/24](https://github.com/e14n/pump.io/wiki/Meeting-2016-06-24)
-* [2016/05/20](https://github.com/e14n/pump.io/wiki/Meeting-2016-05-20)
-* [2016/06/24](https://github.com/e14n/pump.io/wiki/Meeting-2016-06-24)
-* [2016/05/20](https://github.com/e14n/pump.io/wiki/Meeting-2016-05-20)
-* [2016/04/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-04-15)
-* [2016/03/18](https://github.com/e14n/pump.io/wiki/Meeting-2016-03-18)
-* [2016/02/19](https://github.com/e14n/pump.io/wiki/Meeting-2016-02-19)
-* [2016/01/15](https://github.com/e14n/pump.io/wiki/Meeting-2016-01-15)
-* [2015/11/19](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-19)
-* [2015/11/10](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-10)
-* [2015/11/05](https://github.com/e14n/pump.io/wiki/Meeting-2015-11-05)
-* [2015/10/29](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-29)
-* [2015/10/22](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-22)
-* [2015/10/15](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-15)
-* [2015/10/08](https://github.com/e14n/pump.io/wiki/Meeting-2015-10-08)
+* [2016/10/21](https://github.com/pump-io/pump.io/wiki/Meeting-2016-10-21) which was postponed to [2016/10/28](https://github.com/pump-io/pump.io/wiki/Meeting-2016-10-28)
+* [2016/09/16](https://github.com/pump-io/pump.io/wiki/Meeting-2016-09-16) which was postponed to [2016/09/23](https://github.com/pump-io/pump.io/wiki/Meeting-2016-09-23)
+* [2016/08/19](https://github.com/pump-io/pump.io/wiki/Meeting-2016-08-19)
+* [2016/07/22](https://github.com/pump-io/pump.io/wiki/Meeting-2016-07-15)
+* [2016/06/24](https://github.com/pump-io/pump.io/wiki/Meeting-2016-06-24)
+* [2016/05/20](https://github.com/pump-io/pump.io/wiki/Meeting-2016-05-20)
+* [2016/06/24](https://github.com/pump-io/pump.io/wiki/Meeting-2016-06-24)
+* [2016/05/20](https://github.com/pump-io/pump.io/wiki/Meeting-2016-05-20)
+* [2016/04/15](https://github.com/pump-io/pump.io/wiki/Meeting-2016-04-15)
+* [2016/03/18](https://github.com/pump-io/pump.io/wiki/Meeting-2016-03-18)
+* [2016/02/19](https://github.com/pump-io/pump.io/wiki/Meeting-2016-02-19)
+* [2016/01/15](https://github.com/pump-io/pump.io/wiki/Meeting-2016-01-15)
+* [2015/11/19](https://github.com/pump-io/pump.io/wiki/Meeting-2015-11-19)
+* [2015/11/10](https://github.com/pump-io/pump.io/wiki/Meeting-2015-11-10)
+* [2015/11/05](https://github.com/pump-io/pump.io/wiki/Meeting-2015-11-05)
+* [2015/10/29](https://github.com/pump-io/pump.io/wiki/Meeting-2015-10-29)
+* [2015/10/22](https://github.com/pump-io/pump.io/wiki/Meeting-2015-10-22)
+* [2015/10/15](https://github.com/pump-io/pump.io/wiki/Meeting-2015-10-15)
+* [2015/10/08](https://github.com/pump-io/pump.io/wiki/Meeting-2015-10-08)
 
 # Roles
 
