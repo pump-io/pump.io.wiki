@@ -72,43 +72,45 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 ### People that may be interested in adopting E14N nodes 
 
 #### Pump.io servers:
-|Host|Users|Active*|Date|Maintainer|
-|----|-----:|------:|----|---------|
-|[1realtime.net](https://1realtime.net)|4619|216|`26-09-2015`||
-|[fmrl.me](https://fmrl.me)|4912|?|`26-09-2015`|_@grdryn, maybe_|
-|[hotpump.net](https://hotpump.net)|?|?|`26-09-2015`||
-|[identi.ca](https://identi.ca)|21712|?|`26-09-2015`|_@jxself, maybe_|
-|[microca.st](https://microca.st)|5071|?|`26-09-2015`|_@BenCook, maybe_|
-|[pumpbuddy.us](https://pumpbuddy.us)|?|?|`26-09-2015`||
-|[pumpdog.me](https://pumpdog.me)|4814|?|`26-09-2015`|_@almereyda via @ecobytes, if requested_|
-|[pumpit.info](https://pumpit.info)|5087|?|`26-09-2015`||
-|[pumpity.net](https://pumpity.net)|4653|?|`26-09-2015`||
-|[pumprock.net](https://pumprock.net)|4356|?|`26-09-2015`||
-|[pumpyourself.com](https://pumpyourself.com)|?|?|`26-09-2015`||
-|[urmf.net](https://urmf.net)|?|?|`26-09-2015`||
+|Host|Users|Active*|Date|Maintainer|Status|
+|----|-----:|------:|----|---------|------|
+|1realtime.net|4619|216|`26-09-2015`||down|
+|fmrl.me|4912|?|`26-09-2015`|_@grdryn, maybe_|down|
+|hotpump.net|?|?|`26-09-2015`||down|
+|[identi.ca](https://identi.ca)|21712|?|`26-09-2015`|_@jxself, maybe_|active|
+|microca.st|5071|?|`26-09-2015`|_@BenCook, maybe_|down|
+|pumpbuddy.us|?|?|`26-09-2015`||down|
+|pumpdog.me|4814|?|`26-09-2015`|_@almereyda via @ecobytes, if requested_|down|
+|pumpit.info|5087|?|`26-09-2015`||down|
+|pumpity.net|4653|?|`26-09-2015`||down|
+|pumprock.net|4356|?|`26-09-2015`||down|
+|pumpyourself.com|?|?|`26-09-2015`||down|
+|urmf.net|?|?|`26-09-2015`||down|
 
 > \* followers>0 or following>0  
 > Not really representative, but a good indication for ghost accounts.
   
 #### Additional services:
-* hip2.it
-* ih8.it
-* ofirehose.com
-* openfarmgame.com
-* pump2rss.com
-* pump2status.net
-* pump2tweet.com
-* pumplive.com
-* spamicity.info
+* hip2.it (down)
+* ih8.it (down)
+* ofirehose.com (?)
+* openfarmgame.com (down)
+* pump2rss.com (Active but SSL problems)
+* pump2status.net (Inactive - 403 error)
+* pump2tweet.com (Down - Spam)
+* pumplive.com (Down)
+* spamicity.info (Active)
 
 
 ### People running a public pump node (open registration)
 If you want to appear in this list, add your host and name.
 Ideally, with time, all the nodes above (the E14N ones) will find somebody willing to maintain them, and jump from that list into this list.
 
-* mipump.es - @luisgf
-* i.rationa.li - Mark Jaroski
-* status.qua.name - @mrb
+* (datamost.com)[http://datamost.com] - @jxself  
+* (http://awkwardly.social)[awkwardly.social] - ?
+* (i.rationa.li)[http://i.rationa.li] - Mark Jaroski (SSL Expired)
+* mipump.es - @luisgf (Down)
+* status.qua.name - @mrb (Down)
 
 
 ### Selfhosting (personal use)
@@ -120,16 +122,15 @@ It's possible to view a list of some pump.io nodes in http://pumpiostatus.websit
 * io.mndet.net - @mnd
 * pump.hajaan.nu - @he1kki
 * pump.strugee.net - @strugee
+* activity.distopico.info - @distopico
 
 ## Welcome team (welcoming users, contributors)
 @larjona
-
+@distopico
 @jankusanagi
-
 
 ## Documentation
 @jankusanagi
-
 
 ## Internationalization
 @larjona
