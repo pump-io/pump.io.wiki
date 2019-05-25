@@ -106,16 +106,16 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 If you want to appear in this list, add your host and name.
 Ideally, with time, all the nodes above (the E14N ones) will find somebody willing to maintain them, and jump from that list into this list.
 
-* (datamost.com)[http://datamost.com] - @jxself  
-* (http://awkwardly.social)[awkwardly.social] - ?
-* (i.rationa.li)[http://i.rationa.li] - Mark Jaroski (SSL Expired)
+* [datamost.com](http://datamost.com) - @jxself  
+* [http://awkwardly.social](awkwardly.social) - ?
+* [i.rationa.li](http://i.rationa.li) - Mark Jaroski (SSL Expired)
 * mipump.es - @luisgf (Down)
 * status.qua.name - @mrb (Down)
 
 
 ### Selfhosting (personal use)
 If you want to appear in this list, add your host and name.
-It's possible to view a list of some pump.io nodes in http://pumpiostatus.website/dashboard/checks 
+It's possible to view a list of some pump.io nodes in http://pumpiostatus.website/dashboard/checks (down) 
 
 * e14n.com - @evan
 * anarres.info - @shevek
