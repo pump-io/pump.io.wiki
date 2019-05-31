@@ -4,7 +4,7 @@ See also: [[Libraries]]
 
 ## Web
 
-* https://ofirehose.com/ - The pump network firehose
+* https://ofirehose.com/ - The pump network firehose. SOurce code: https://github.com/e14n/ofirehose
 * https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
 * https://gitlab.com/sotitrox/granada - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy).
 * https://wald.intevation.org/projects/pumpbridge/ - source code to connect pump.io to facebook and googleplus. 
@@ -30,10 +30,10 @@ See also: [[Libraries]]
 
 ## Android
 
-* [Impeller](http://impeller.e43.eu/) - ICS (4.0) or above - [Google Play](https://play.google.com/store/apps/details?id=eu.e43.impeller) / [Download APK](https://dl.dropboxusercontent.com/u/64151759/Impeller.apk)
-* [PumpFM](https://gitorious.org/pumpfm) - a simple app that scrobbles the music listened on your Android phone to a pump.io instance ([Link to binary .apk](https://static.jpope.org/files/Pumpfm.apk))
-* [Puma](https://gitorious.org/puma-droid) - [Download APK](http://macno.org/puma/)
 * [AndStatus](http://andstatus.org) -  Tree-like threaded conversations. Can work offline. Multiple pump.io, GNU Social and Twitter accounts.
+* [Impeller](https://github.com/erincandescent/Impeller) - ICS (4.0) or above
+* [Puma](https://gitorious.org/puma-droid) - [Download APK](http://macno.org/puma/)
+* [PumpFM](https://gitorious.org/pumpfm) - a simple app that scrobbles the music listened on your Android phone to a pump.io instance ([Link to binary .apk](https://static.jpope.org/files/Pumpfm.apk))
 
 ## iOS
 
