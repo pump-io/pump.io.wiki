@@ -4,8 +4,13 @@ See also: [[Libraries]]
 
 ## Web
 
-* https://ofirehose.com/ - The pump network firehose. SOurce code: https://github.com/e14n/ofirehose
-* https://pump2rss.com/ - Generates an RSS (Atom) feed of the activity stream
+* [ofirehose](https://github.com/e14n/ofirehose) - The pump network firehose.
+* [pump2rss](https://github.com/e14n/pump2rss) - Generates an RSS (Atom) feed of the activity stream.
+* [pump2tweet](https://github.com/e14n/pump2tweet) - Push Pump notes to Twitter.
+* [pump2status](https://github.com/e14n/pump2status) - Service for finding your StatusNet friends.
+* [openfamrgame](https://github.com/e14n/openfarmgame) - Social networking game.
+* [ragtag](https://github.com/e14n/ragtag.io) - tag search server for the pump network .
+* [pumplive](https://github.com/e14n/pumplive) - Public dashboard showing stats for the pump.io network.
 * https://gitlab.com/sotitrox/granada - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy).
 * https://wald.intevation.org/projects/pumpbridge/ - source code to connect pump.io to facebook and googleplus. 
 * https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. 
