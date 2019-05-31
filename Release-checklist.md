@@ -10,16 +10,16 @@ Eventually, Brainstorming will become empty and the list will be time-ordered :)
 ## Pre-release tasks
 
 * Testing
- * Put out a call for testing on pumpio@pumpit.info
- * Possibly upgrade one or two E14N nodes?
+* Put out a call for testing on your personal instance
+* Possibly upgrade one or two public nodes?
 * Write instructions for upgrading for semver-major releases
 * Update installation instructions in readthedocs (or version it?)
 
 ## Post-release tasks
 
-* Pumpit.info/pumpio note about the release
-* Tweet about the release
-* Upgrade E14N nodes
+* Send a note about the release
+* Tweet about the release?
+* Invite to upgrade public nodes
 * Contact maintainers of prominent nodes?
 
 ## Release channel notes
