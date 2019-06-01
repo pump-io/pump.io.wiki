@@ -10,7 +10,7 @@ We hang out in #pump.io on the [Freenode](https://freenode.net) IRC network, and
 
 # Community accounts
 
-There is an official Pump.io community account at [pumpio@pumpit.info](https://pumpit.info/pumpio). This account will broadcast community meeting times and updates.
+[@larjona](https://identi.ca/larjona), [@strugee](https://pump.strugee.net/alex), [@distopico](https://activity.distopico.info/distopico) or [@jankusanagi](https://datamost.com/jankusanagi) those accounts will broadcast community meeting times and updates.
 
 There is also a Twitter mirror, [@pumpdotio](https://twitter.com/pumpdotio).
 
@@ -63,9 +63,7 @@ Add here some useful roles/tasks and maybe your availability to contribute in th
 
 @strugee
 
-@jpope777
-
-@cwebber
+@distopico
 
 ## Pumpmins (pump node admins)
 
@@ -107,7 +105,7 @@ If you want to appear in this list, add your host and name.
 Ideally, with time, all the nodes above (the E14N ones) will find somebody willing to maintain them, and jump from that list into this list.
 
 * [datamost.com](http://datamost.com) - @jxself  
-* [http://awkwardly.social](awkwardly.social) - ?
+* [awkwardly.social](http://awkwardly.social) - ?
 * [i.rationa.li](http://i.rationa.li) - Mark Jaroski (SSL Expired)
 * mipump.es - @luisgf (Down)
 * status.qua.name - @mrb (Down)
@@ -117,16 +115,16 @@ Ideally, with time, all the nodes above (the E14N ones) will find somebody willi
 If you want to appear in this list, add your host and name.
 It's possible to view a list of some pump.io nodes in http://pumpiostatus.website/dashboard/checks (down) 
 
-* e14n.com - @evan
-* anarres.info - @shevek
-* io.mndet.net - @mnd
-* pump.hajaan.nu - @he1kki
 * pump.strugee.net - @strugee
 * activity.distopico.info - @distopico
+* pump.mills.io - @prologic
+* anarres.info - @shevek
 
 ## Welcome team (welcoming users, contributors)
 @larjona
+
 @distopico
+
 @jankusanagi
 
 ## Documentation
