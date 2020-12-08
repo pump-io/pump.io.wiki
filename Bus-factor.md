@@ -2,7 +2,7 @@ This page exists to document who is responsible for different parts of the pump.
 
 | Component                     | Primary contact | Backup contact(s)                  |
 | ----------------------------- | --------------- | ---------------------------------- |
-| pump-io GitHub org            | @strugee        | @cwebber or @evanp                 |
+| pump-io GitHub org            | @strugee        | @distopico, @cwebber or @evanp                 |
 | e14n GitHub org               | @evanp          | @cwebber                           |
 | pump.io GitLab org            | @jankusanagi    | @strugee, [@sazius][], or @larjona |
 | Production pumabot deployment | @strugee        | @jpwall                            |
