@@ -107,7 +107,7 @@ Ideally, with time, all the nodes above (the E14N ones) will find somebody willi
 
 * [datamost.com](http://datamost.com) - @jxself  
 * [awkwardly.social](http://awkwardly.social) - ?
-* [i.rationa.li](http://i.rationa.li) - Mark Jaroski (SSL Expired)
+* i.rationa.li - Mark Jaroski (Down)
 * mipump.es - @luisgf (Down)
 * status.qua.name - @mrb (Down)
 
@@ -117,7 +117,7 @@ If you want to appear in this list, add your host and name.
 It's possible to view a list of some pump.io nodes in http://pumpiostatus.website/dashboard/checks (down) 
 
 * pump.strugee.net - @strugee
-* activity.distopico.info - @distopico
+* pump.distopico.info - @distopico
 * pump.mills.io - @prologic
 * anarres.info - @shevek
 
