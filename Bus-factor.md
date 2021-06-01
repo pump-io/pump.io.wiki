@@ -11,11 +11,13 @@ This page exists to document who is responsible for different parts of the pump.
 | pump.io domain email          | @evanp          | None                               |
 | npm package                   | @strugee        | @evanp                             |
 | http://pump.io webserver      | GitHub          | None                               |
-| `#pump.io` on Freenode        | @larjona        | @cwebber or @evanp                 |
+| `#pump.io` on Freenode op     | @larjona        | @cwebber or @evanp                 |
+| `#pump.io` on Libera op       | @strugee        | None                               |
+| `#pump.io` on Libera group contact | @strugee   | None                               |
 | XMPP bridge                   | @strugee        | None                               |
 | XMPP room                     | @jankusanagi    | @strugee                           |
 | Snyk account                  | @strugee        | None                               |
-| ReadTheDocs account           | @jankusanagi    | ???                                |
+| ReadTheDocs account           | @jankusanagi    | None                               |
 
  [@sazius]: https://gitlab.com/sazius
 
