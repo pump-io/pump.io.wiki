@@ -6,7 +6,9 @@ See also [[bus factor]] for a more recent, comprehensive list of which community
 
 # Communication channels
 
-We hang out in #pump.io on the [Freenode](https://freenode.net) IRC network, and there's an XMPP conference room (with an IRC bridge) at [pump.io@conference.movim.eu](xmpp:pump.io@conference.movim.eu?join). Feel free to get in touch!
+We hang out in #pump.io on the [Libera](https://libera.chat/) IRC network, and there's an XMPP conference room with a bridge to the IRC channel at [pump.io@conference.movim.eu](xmpp:pump.io@conference.movim.eu?join). Feel free to get in touch!
+
+<sub>(For historical reasons we are also on Freenode #pump.io and as of June 2021 the Freenode and Libera channels are synchronized/bridged just like the XMPP room. But Libera is the primary place we hang out.)</sub>
 
 # Community accounts
 
