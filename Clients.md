@@ -11,9 +11,9 @@ See also: [[Libraries]]
 * [openfamrgame](https://github.com/e14n/openfarmgame) - Social networking game.
 * [ragtag](https://github.com/e14n/ragtag.io) - tag search server for the pump network .
 * [pumplive](https://github.com/e14n/pumplive) - Public dashboard showing stats for the pump.io network.
-* https://gitlab.com/sotitrox/granada - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy).
+* [Granada](https://gitlab.com/iltecsoft/granada) - Granada - Website, bookmarklet and button for publishing content from other places in pump.io ("Share in pump.io" thingy).
 * https://wald.intevation.org/projects/pumpbridge/ - source code to connect pump.io to facebook and googleplus. 
-* https://gitlab.com/sotitrox/ppump - Ppump: RSS Feed of the Firehose and public user directory. 
+* [Ppump](https://gitlab.com/iltecsoft/ppump) - Ppump: RSS Feed of the Firehose and public user directory. 
 * https://addons.mozilla.org/en-US/firefox/addon/share-freedom/ - Firefox extension: Share the current tab on the fediverse, uses Granada webapp. Source code: https://gitlab.com/mickie1/share-freedom-addon
 
 ## Desktop
@@ -30,7 +30,7 @@ See also: [[Libraries]]
 * [GPump](https://launchpad.net/gpump) - A GTK+ Pump.io client. 
 * [p](https://github.com/xray7224/p) - A pump.io version of the command line utility t.
 * [NavierStokes](http://polari.us/dokuwiki/doku.php?id=navierstokes) - Allows you to bridge between social network accounts.
-* [Manivela](https://gitlab.com/sotitrox/manivela) - command line client written in PHP. Documentation in Spanish. Source code in [https://gitlab.com/sotitrox/manivela](https://gitlab.com/sotitrox/manivela)
+* [Manivela](https://gitlab.com/iltecsoft/manivela) - command line client written in PHP. Documentation in Spanish. Source code in [https://gitlab.com/sotitrox/manivela](https://gitlab.com/sotitrox/manivela)
 
 
 ## Android
