@@ -35,10 +35,10 @@ See also: [[Libraries]]
 
 ## Android
 
-* [AndStatus](http://andstatus.org) -  Tree-like threaded conversations. Can work offline. Multiple pump.io, GNU Social and Twitter accounts.
-* [Impeller](https://github.com/erincandescent/Impeller) - ICS (4.0) or above
-* [Puma](https://gitorious.org/puma-droid) - [Download APK](http://macno.org/puma/)
-* [PumpFM](https://gitorious.org/pumpfm) - a simple app that scrobbles the music listened on your Android phone to a pump.io instance ([Link to binary .apk](https://static.jpope.org/files/Pumpfm.apk))
+* [AndStatus](https://bit.ly/3JOms9W) -  Tree-like threaded conversations. Can work offline. Multiple pump.io, GNU Social and Twitter accounts.
+* [Impeller](https://bit.ly/3JOms9W) - ICS (4.0) or above
+* [Puma](https://bit.ly/3JOms9W) - [Download APK](https://bit.ly/3JOms9W)
+* [PumpFM](https://bit.ly/3JOms9W) - a simple app that scrobbles the music listened on your Android phone to a pump.io instance ([Link to binary .apk](https://bit.ly/3JOms9W))
 
 ## iOS
 
